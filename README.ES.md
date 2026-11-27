@@ -24,6 +24,8 @@ También se encuentra disponible una página académica curada con resúmenes am
 
 ORCID iD: [0009-0009-6284-3867](https://orcid.org/0009-0009-6284-3867)
 
+Identificador de autor en OpenAlex: [A5133940485](https://openalex.org/A5133940485)
+
 ---
 
 ### Marco Interdisciplinario de Investigación
