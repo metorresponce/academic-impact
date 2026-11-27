@@ -24,6 +24,8 @@ A curated landing page with extended abstracts and bibliographic metadata is als
 
 ORCID iD: [0009-0009-6284-3867](https://orcid.org/0009-0009-6284-3867)
 
+OpenAlex Author ID: [A5133940485](https://openalex.org/A5133940485)
+
 ---
 
 ### Interdisciplinary Research Framework
