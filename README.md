@@ -431,17 +431,15 @@ For complete and up-to-date distribution records, see the SSRN Author Page ID: [
 ### La inteligencia artificial y los derechos humanos en el entorno digital contemporáneo
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Chris Andrés Macías Pita
-- **Journal**: LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades
-- **Published in**: Volume VII, Issue 1 (March 2026), pp. 2311–2323
-- **Online ISSN**: 2789-3855
+- **Publisher**: LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades, Vol. VII, N.º 1 (mar 2026), pp. 2311–2323
+- **ISSN**: 2789-3855
+- **DOI**: [10.56712/latam.v7i1.5434](https://doi.org/10.56712/latam.v7i1.5434)
 - **Language**: Spanish
-- **Citing article DOI**: [10.56712/latam.v7i1.5434](https://doi.org/10.56712/latam.v7i1.5434)
+- **Official listing**: [LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades](https://revistalatam.redilat.org/index.php/lt/article/view/inteligencia-artificial-derechos-humanos-entorno-digital)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-macias-pita-human-rights-ai-citation-extract.pdf)
-- **Cited as (as shown in the source)**: *Torres, M. (2021). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
-- **Recommended normalized reference**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Técnica Administrativa, 18(1). Ciencia y Técnica Administrativa (CyTA).* [Preservation-record DOI](https://doi.org/10.5281/zenodo.17508689)
-- **Citation context**: The work is cited in the body of the article (p. 2316), in the passage discussing UNESCO's Recommendation on the Ethics of Artificial Intelligence, and appears again in the final reference list (p. 2323).
-- **Bibliographic note**: The citing article gives the year as 2021, whereas the canonical CyTA publication record identifies the publication date as 2019-12-15. The source's reference is preserved as written and the discrepancy is flagged for verification; it may refer to a distinct edition/reference or be an error in the year.
+- **Cited as**: *Torres, M. (2021). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
 - **Country**: Paraguay
+
 
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
