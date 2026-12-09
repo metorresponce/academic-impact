@@ -178,7 +178,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: La IA media la detección del movimiento humano en medios audiovisuales, reconfigurando gesto, significado y responsabilidad legal.
 - **DOI**: [10.5281/zenodo.18463145](https://doi.org/10.5281/zenodo.18463145)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=6168410) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6168410)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6168410) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6168410)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18463145)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/CB92MbtQNIRldTU)
@@ -192,7 +192,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Extiende los marcos DORA de cumplimiento a la resiliencia operativa mediante automatización DevOps y observabilidad por diseño.
 - **DOI**: [10.5281/zenodo.17423551](https://doi.org/10.5281/zenodo.17423551)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5497878) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5497878) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5497878) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17423551)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Cloud-Native-Resilience-DevOps-DORA.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/xw5Vwd2fAfqDsdU)
@@ -207,7 +207,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Examina el impacto del Reglamento Europeo de Ciberresiliencia en el software de código abierto y propone automatización DevSecOps como modelo de gobernanza.
 - **DOI**: [10.5281/zenodo.17479259](https://doi.org/10.5281/zenodo.17479259)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5552760) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5552760) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552760) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5552760) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17479259)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Open-Source-Under-the-Cyber-Resilience-Act.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/eTJoDVZzmomzgTc)
@@ -222,7 +222,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Estudia las implicancias regulatorias y éticas de la IA en atención pediátrica en EE. UU., con énfasis en responsabilidad civil, consentimiento informado y transparencia.
 - **DOI**: [10.5281/zenodo.17344639](https://doi.org/10.5281/zenodo.17344639)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5468846) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5468846) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5468846) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5468846) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17344639)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_AI-in-US-Healthcare.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/Ptz2Jj_OZspP_6W)
@@ -236,7 +236,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Español
 - **Resumen**: Explora la transformación de la propiedad digital en regímenes de acceso bajo modelos SaaS y economías de plataformas, articulando una mirada interdisciplinaria entre el derecho, la tecnología y la economía.
 - **DOI**: [10.5281/zenodo.17278111](https://doi.org/10.5281/zenodo.17278111)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5687822) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5687822)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5687822) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5687822)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17278111)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Propiedad-en-Transicion.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/ljoP01ncD11TakK)
@@ -250,7 +250,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Análisis de cómo la burocracia digital traslada las cargas procedimentales a los ciudadanos, erosionando las garantías del debido proceso a través de la mediación tecnológica y la gobernanza basada en plataformas.
 - **DOI**: [10.5281/zenodo.17873281](https://doi.org/10.5281/zenodo.17873281)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5895782) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5895782) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5895782) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5895782) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17873281)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/c8qKPoq8LlQMyjC)
@@ -265,7 +265,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Español
 - **Resumen**: Analiza la gobernanza de la infraestructura pospandémica a través de la automatización de GitOps, la resiliencia y el cambio cultural hacia la entrega continua.
 - **DOI**: [10.5281/zenodo.17350239](https://doi.org/10.5281/zenodo.17350239)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5603512) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5603512)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5603512) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5603512)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17350239)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Kubernetes-GitOps-Gobernanza.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/BSjbWOE8yuUuunt)
@@ -279,7 +279,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Examina cómo la sobrecarga de información médica transforma el encuentro clínico, contribuyendo a la ansiedad por la salud y al sobrediagnóstico en la atención pediátrica y de adultos.
 - **DOI**: [10.5281/zenodo.18208838](https://doi.org/10.5281/zenodo.18208838)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=6056414) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6056414) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6056414) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6056414) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18208838)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/mSsMStlLvKuiu5T)
@@ -294,7 +294,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Introduce la confiabilidad como estándar jurídico y ético en la gobernanza operativa.
 - **DOI**: [10.5281/zenodo.17363577](https://doi.org/10.5281/zenodo.17363577)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5613230) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5613230)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5613230) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5613230)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17363577)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_SRE-Law-Technological-Risk.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/qQwhXKxSLr7h_qk)
@@ -309,7 +309,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Analiza la *lex sportiva* del fútbol como sistema jurídico transnacional moldeado por instituciones, tecnología y estándares procesales.
 - **DOI**: [10.5281/zenodo.17625619](https://doi.org/10.5281/zenodo.17625619)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5756542) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5756542) [(Ver distribución de eJournal)](#indice3)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5756542) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5756542) [(Ver distribución de eJournal)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17625619)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Football-Architecture-of-Global-Justice.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/Cv0Paa09bwvrjht)
@@ -322,7 +322,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Español
 - **Resumen**: Analiza la evolución desde las sociedades de vigilancia a la gobernanza algorítmica, definiendo el control como una propiedad de la propia arquitectura digital.
 - **DOI**: [10.5281/zenodo.17438436](https://doi.org/10.5281/zenodo.17438436)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5788802)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5788802)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17438436)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Del-Panoptico-al-Datapoint.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/tN2OvAlOqn0ahMy)
@@ -336,7 +336,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Analiza la transformación de la responsabilidad médica por telemedicina y salud digital.
 - **DOI**: [10.5281/zenodo.17506876](https://doi.org/10.5281/zenodo.17506876)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5695082) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5695082)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5695082) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5695082)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17506876)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_Digital-Medicine-in-Health-Emergencies.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/E6RP9zqv9_vNs03)
@@ -350,7 +350,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Español
 - **Resumen**: Analiza cómo los contratos informáticos protegen la continuidad operativa mediante garantías y responsabilidad.
 - **DOI**: [10.5281/zenodo.17783388](https://doi.org/10.5281/zenodo.17783388)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=5877403) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5877403)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5877403) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5877403)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17783388)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Contratos-Informaticos-Argentina.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/UhU2j7MhBMMDvdc)
@@ -379,7 +379,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Idioma**: Inglés
 - **Resumen**: Examina cómo la disrupción social sostenida ha reconfigurado la salud infantil a través de cambios en hábitos cotidianos, movimiento, regulación emocional y participación social, desde una perspectiva funcional e interdisciplinaria.
 - **DOI**: [10.5281/zenodo.18528025](https://doi.org/10.5281/zenodo.18528025)
-- **Versión en SSRN**: [Registro en SSRN](https://ssrn.com/abstract=6434180) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6434180)
+- **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6434180) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6434180)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18528025)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/g0-GtgAc3vTUfQb)
@@ -506,8 +506,8 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Idioma**: Francés
 - **Copia pública disponible**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
-- **Citado como (según el documento)**: *Mariano Enrique Torres Ponce. Cloud-native resilience: Devops and dora in financial services. Technical report, SSRN, 2025. Working Paper. https://ssrn.com/abstract=5497878*
-- **Cita correcta (recomendada)**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. SSRN Working Paper. https://ssrn.com/abstract=5497878*
+- **Citado como (según el documento)**: *Mariano Enrique Torres Ponce. Cloud-native resilience: Devops and dora in financial services. Technical report, SSRN, 2025. Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
+- **Cita correcta (recomendada)**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. SSRN Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
 - **Contexto de la citación**: El trabajo cita a Torres Ponce [6] de forma reiterada en la revisión de la literatura y en la evaluación experimental, incluyendo seguridad de la cadena de suministro de software mediante SLSA e in-toto, seguridad en Kubernetes, ingeniería del caos, observabilidad, el Regulatory-Technical Translation Framework (RTTF), comparación de métricas MTTR y métricas de cumplimiento de DORA. La obra citada también se utiliza para interpretar resultados experimentales y como marco de referencia para evaluar la cobertura SBOM, el escaneo automatizado en CI/CD y la ejecución de pruebas de ingeniería del caos.
 - **País**: Camerún
 
