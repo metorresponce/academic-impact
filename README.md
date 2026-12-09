@@ -180,7 +180,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: AI mediates human movement detection in audiovisual media, reshaping gesture, meaning, and legal responsibility.
 - **DOI**: [10.5281/zenodo.18463145](https://doi.org/10.5281/zenodo.18463145)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=6168410) / [SSRN DOI](https://doi.org/10.2139/ssrn.6168410)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6168410) / [SSRN DOI](https://doi.org/10.2139/ssrn.6168410)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.18463145)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/AD3ri9bsK8ifFJs)
@@ -193,7 +193,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Extends DORA-compliance frameworks to operational resilience through DevOps automation and observability-by-design.
 - **DOI**: [10.5281/zenodo.17423551](https://doi.org/10.5281/zenodo.17423551)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5497878) / [SSRN DOI](https://doi.org/10.2139/ssrn.5497878) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878) / [SSRN DOI](https://doi.org/10.2139/ssrn.5497878) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17423551)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Cloud-Native-Resilience-DevOps-DORA.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/phHbrtwdL7qIZ6o)
@@ -207,7 +207,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Analyzes how the EU Cyber Resilience Act affects open source compliance and explores DevSecOps automation as a governance solution.
 - **DOI**: [10.5281/zenodo.17479259](https://doi.org/10.5281/zenodo.17479259)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5552760) / [SSRN DOI](https://doi.org/10.2139/ssrn.5552760) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552760) / [SSRN DOI](https://doi.org/10.2139/ssrn.5552760) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17479259)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Open-Source-Under-the-Cyber-Resilience-Act.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/aOybwk4r6_snFSN)
@@ -221,7 +221,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Examines regulatory and ethical implications of AI in U.S. pediatric healthcare, focusing on liability, informed consent, and transparency.
 - **DOI**: [10.5281/zenodo.17344639](https://doi.org/10.5281/zenodo.17344639)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5468846) / [SSRN DOI](https://doi.org/10.2139/ssrn.5468846) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5468846) / [SSRN DOI](https://doi.org/10.2139/ssrn.5468846) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17344639)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_AI-in-US-Healthcare.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/DwL8kFQRw8Lj4tg)
@@ -236,7 +236,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: Spanish
 - **Abstract**: Explores the transformation of digital ownership into access regimes under SaaS and platform economies, bridging law, technology, and economics.
 - **DOI**: [10.5281/zenodo.17278111](https://doi.org/10.5281/zenodo.17278111)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5687822) / [SSRN DOI](https://doi.org/10.2139/ssrn.5687822)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5687822) / [SSRN DOI](https://doi.org/10.2139/ssrn.5687822)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17278111)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Propiedad-en-Transicion.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/CeaV4GJJE31fpxA)
@@ -249,7 +249,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Analysis of how digital bureaucracy shifts procedural burdens onto citizens, eroding due process guarantees through technological mediation and platform-based governance.
 - **DOI**: [10.5281/zenodo.17873281](https://doi.org/10.5281/zenodo.17873281)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5895782) / [SSRN DOI](https://doi.org/10.2139/ssrn.5895782) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5895782) / [SSRN DOI](https://doi.org/10.2139/ssrn.5895782) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17873281)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/uz2V7q45gTUnt1k)
@@ -265,7 +265,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: Spanish
 - **Abstract**: Discusses post-pandemic infrastructure governance through GitOps automation, resilience, and the cultural shift toward continuous delivery.
 - **DOI**: [10.5281/zenodo.17350239](https://doi.org/10.5281/zenodo.17350239)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5603512) / [SSRN DOI](https://doi.org/10.2139/ssrn.5603512)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5603512) / [SSRN DOI](https://doi.org/10.2139/ssrn.5603512)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17350239)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Kubernetes-GitOps-Gobernanza.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/nuYUqB1u5xEnzVg)
@@ -278,7 +278,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Examines how medical information overload reshapes the clinical encounter, contributing to health anxiety and overdiagnosis in pediatric and adult care.
 - **DOI**: [10.5281/zenodo.18208838](https://doi.org/10.5281/zenodo.18208838)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=6056414) / [SSRN DOI](https://doi.org/10.2139/ssrn.6056414) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6056414) / [SSRN DOI](https://doi.org/10.2139/ssrn.6056414) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.18208838)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/TqPIYxkPBRjXMmh)
@@ -292,7 +292,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Introduces the concept of reliability as a legal and ethical standard for operational governance, bridging SRE and technological accountability.
 - **DOI**: [10.5281/zenodo.17363577](https://doi.org/10.5281/zenodo.17363577)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5613230) / [SSRN DOI](https://doi.org/10.2139/ssrn.5613230)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5613230) / [SSRN DOI](https://doi.org/10.2139/ssrn.5613230)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17363577)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_SRE-Law-Technological-Risk.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/8udojP4PF9AHhqo)
@@ -306,7 +306,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Analyses football’s *lex sportiva* as a transnational legal system shaped by institutions, technology and procedural standards.
 - **DOI**: [10.5281/zenodo.17625619](https://doi.org/10.5281/zenodo.17625619)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5756542) / [SSRN DOI](https://doi.org/10.2139/ssrn.5756542) [(See eJournal Distribution)](#index3)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5756542) / [SSRN DOI](https://doi.org/10.2139/ssrn.5756542) [(See eJournal Distribution)](#index3)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17625619)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Football-Architecture-of-Global-Justice.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/IcawV4W625kAd_o)
@@ -320,7 +320,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: Spanish
 - **Abstract**: Analyzes the evolution from surveillance societies to algorithmic governance, defining control as a property of digital architecture itself.
 - **DOI**: [10.5281/zenodo.17438436](https://doi.org/10.5281/zenodo.17438436)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5788802)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5788802)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17438436)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Del-Panoptico-al-Datapoint.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/TooNB8WWHj-awee)
@@ -333,7 +333,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Examines how telemedicine and digital health transformed medical responsibility, reshaping clinical judgment, ethical accountability, and legal frameworks.
 - **DOI**: [10.5281/zenodo.17506876](https://doi.org/10.5281/zenodo.17506876)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5695082) / [SSRN DOI](https://doi.org/10.2139/ssrn.5695082)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5695082) / [SSRN DOI](https://doi.org/10.2139/ssrn.5695082)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17506876)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_Digital-Medicine-in-Health-Emergencies.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/yilnLh9JH7kQUhn)
@@ -348,7 +348,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: Spanish
 - **Abstract**: Analyzes how IT contracts protect operational continuity through safeguards and accountability.
 - **DOI**: [10.5281/zenodo.17783388](https://doi.org/10.5281/zenodo.17783388)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=5877403) / [SSRN DOI](https://doi.org/10.2139/ssrn.5877403)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5877403) / [SSRN DOI](https://doi.org/10.2139/ssrn.5877403)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17783388)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Contratos-Informaticos-Argentina.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/rJ1a8Tu5f6XB9Es)
@@ -378,7 +378,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Language**: English
 - **Abstract**: Examines how sustained social disruption has reshaped child health through changes in daily habits, movement patterns, emotional regulation, and social participation, adopting a functional and interdisciplinary perspective.
 - **DOI**: [10.5281/zenodo.18528025](https://doi.org/10.5281/zenodo.18528025)
-- **SSRN version**: [SSRN record](https://ssrn.com/abstract=6434180) / [SSRN DOI](https://doi.org/10.2139/ssrn.6434180)
+- **SSRN version**: [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6434180) / [SSRN DOI](https://doi.org/10.2139/ssrn.6434180)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.18528025)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/DwzJ6KY3LE06SYs)
