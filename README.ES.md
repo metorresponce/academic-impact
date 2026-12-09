@@ -427,6 +427,21 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Argentina
 ---
 ## Revistas Académicas (como obra citada)<a id="indice5"></a>
+### La inteligencia artificial y los derechos humanos en el entorno digital contemporáneo
+- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
+- **Autor**: Chris Andrés Macías Pita
+- **Revista**: LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades
+- **Publicado en**: Volumen VII, Número 1 (marzo de 2026), pp. 2311–2323
+- **ISSN en línea**: 2789-3855
+- **Idioma**: Español
+- **DOI del artículo citante**: [10.56712/latam.v7i1.5434](https://doi.org/10.56712/latam.v7i1.5434)
+- **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-macias-pita-human-rights-ai-citation-extract.pdf)
+- **Citado como (según el documento)**: *Torres, M. (2021). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
+- **Cita de referencia normalizada (recomendada)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Técnica Administrativa, 18(1). Ciencia y Técnica Administrativa (CyTA).* [DOI del registro de preservación](https://doi.org/10.5281/zenodo.17508689)
+- **Contexto de la citación**: La obra aparece citada en el cuerpo del artículo (p. 2316), en el pasaje dedicado a la Recomendación de la UNESCO sobre la Ética de la Inteligencia Artificial, y vuelve a figurar en la bibliografía final (p. 2323).
+- **Nota de verificación**: El artículo citante consigna el año 2021, mientras que la ficha canónica de la publicación en CyTA registra la fecha 15/12/2019. Se conserva la referencia tal como aparece en la fuente y se señala la diferencia para verificar si corresponde a una edición o referencia distinta, o a un error en el año. No se modifica la referencia original del documento citante.
+- **País**: Paraguay
+
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
 - **Obra citada**: Derechos y Desafíos de la inteligencia artificial
 - **Autor**: José Heriberto García Peña
