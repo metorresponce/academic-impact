@@ -440,6 +440,18 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Citado como**: *Torres, M. (2021). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
 - **País**: Paraguay
 
+### الذكاء الاصطناعي في القطاع العام: بين ضمان التحول الرقمي وحماية الحقوق الدستورية / Artificial Intelligence in the Public Sector: Between Ensuring Digital Transformation and Protecting Constitutional Rights
+- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
+- **Autores**: Ibrahim AITOURIGANE; Hamza ELKOUNDI
+- **Revista**: International Articles Journal
+- **Publicado en**: Número 5 (septiembre de 2025), pp. 19–42
+- **e-ISSN**: 3085-5039
+- **Idioma**: Árabe (título y resumen también en inglés)
+- **Enlace oficial**: [International Articles Journal – artículo](https://iaj.ma/wp-content/uploads/2025/08/2-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A8%D9%8A%D9%86-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9.pdf)
+- **Evidencia de citación (extracto PDF)**: [Texto citado (p. 21)](https://iaj.ma/wp-content/uploads/2025/08/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-5-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.pdf#page=22) · [Bibliografía (p. 42)](https://iaj.ma/wp-content/uploads/2025/08/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-5-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.pdf#page=43)
+- **Citado como**: *Torres, M. (2019). Derechos y desafíos de la inteligencia artificial. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm.*
+- **País**: Marruecos
+
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
 - **Obra citada**: Derechos y Desafíos de la inteligencia artificial
 - **Autor**: José Heriberto García Peña
