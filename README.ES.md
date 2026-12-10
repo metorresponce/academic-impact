@@ -442,7 +442,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 
 ### الذكاء الاصطناعي في القطاع العام: بين ضمان التحول الرقمي وحماية الحقوق الدستورية / Artificial Intelligence in the Public Sector: Between Ensuring Digital Transformation and Protecting Constitutional Rights
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
-- **Autores**: Ibrahim AITOURIGANE; Hamza ELKOUNDI
+- **Autores**: Ibrahim Aitourigane; Hamza Elkoundi
 - **Editorial**: International Articles Journal
 - **Publicado en**: International Articles Journal, Nº 5 (septiembre de 2025), pp. 19–42
 - **ISSN**: 3085-5039
