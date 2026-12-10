@@ -45,12 +45,13 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 5. [Listados académicos y selecciones bibliográficas](#indice3-5)
 6. [Capítulos de Libro (como obra citada)](#indice4)
 7. [Revistas Académicas (como obra citada)](#indice5)
-8. [Tesis, trabajos estudiantiles y referencias institucionales (como obra citada)](#indice6)
-9. [Medios Jurídicos y Profesionales](#indice7)
-10. [Menciones en Prensa](#indice8)
-11. [Citaciones en Google Scholar](#indice9)
-12. [Líneas de Investigación](#indice10)
-13. [Nota Final](#indice11)
+8. [Resoluciones judiciales (como obra citada)](#indice5-5)
+9. [Tesis, trabajos estudiantiles y referencias institucionales (como obra citada)](#indice6)
+10. [Medios Jurídicos y Profesionales](#indice7)
+11. [Menciones en Prensa](#indice8)
+12. [Citaciones en Google Scholar](#indice9)
+13. [Líneas de Investigación](#indice10)
+14. [Nota Final](#indice11)
 
 
 ---
@@ -488,6 +489,23 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Evidencia de la cita (PDF)**: [Descargar](citations/2026-fabiyi-yeboah-failure-prevention-recovery-cloud-systems-extract.pdf)
 - **Citado como**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. Available at SSRN 5497878.*
 - **País**: Estados Unidos
+
+---
+
+## Resoluciones judiciales (como obra citada)<a id="indice5-5"></a>
+
+### Acción de inconstitucionalidad 104/2024
+- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
+- **Órgano jurisdiccional**: Tribunal Pleno de la Suprema Corte de Justicia de la Nación
+- **Expediente**: Acción de inconstitucionalidad 104/2024
+- **Fecha de resolución**: 28 de abril de 2025
+- **Ministra ponente**: Loretta Ortiz Ahlf
+- **Promovente**: Poder Ejecutivo Federal, por conducto de la Consejería Jurídica
+- **Materia**: Impugnación del artículo 20 Bis del Código Penal para el Estado Libre y Soberano de Quintana Roo, relativo al uso de inteligencia artificial como herramienta o medio para la realización de hechos constitutivos de delitos.
+- **Ubicación de la cita**: Nota al pie 26, párrafo 49, apartado VI.2, “Contextualización y evolución de la inteligencia artificial”, p. 19 de la sentencia (p. 21 del PDF).
+- **Citado como (según la sentencia)**: *TORRES, M., “Derechos y desafíos de la Inteligencia Artificial”, en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [en línea]. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [última fecha de consulta: 29 de octubre de 2024].*
+- **País**: México
+
 
 ---
 

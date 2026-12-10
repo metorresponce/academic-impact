@@ -45,12 +45,13 @@ The publication strategy prioritizes established academic repositories and prese
 5. [External Academic Listings and Curated Scholarship Selections](#index3-5)
 6. [Book Chapters (as cited work)](#index4)
 7. [Academic Journals (as cited work)](#index5)
-8. [Theses, Student Papers & Institutional References (as cited work)](#index6)
-9. [Professional & Legal Media](#index7)
-10. [Press Mentions](#index8)
-11. [Google Scholar Citations](#index9)
-12. [Research Interests](#index10)
-13. [Notes](#index11)
+8. [Judicial Decisions (as cited work)](#index5-5)
+9. [Theses, Student Papers & Institutional References (as cited work)](#index6)
+10. [Professional & Legal Media](#index7)
+11. [Press Mentions](#index8)
+12. [Google Scholar Citations](#index9)
+13. [Research Interests](#index10)
+14. [Notes](#index11)
 
 ---
 ## Published Papers (Peer-Reviewed)<a id="index1"></a>
@@ -492,6 +493,23 @@ For complete and up-to-date distribution records, see the SSRN Author Page ID: [
 - **Citation evidence (PDF)**: [Download](citations/2026-fabiyi-yeboah-failure-prevention-recovery-cloud-systems-extract.pdf)
 - **Cited as**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. Available at SSRN 5497878.*
 - **Country**: United States
+
+---
+
+## Judicial Decisions (as cited work)<a id="index5-5"></a>
+
+### Constitutional Action 104/2024 (Acción de inconstitucionalidad 104/2024)
+- **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
+- **Court**: Plenary Chamber of the Supreme Court of Justice of the Nation
+- **Case**: Constitutional Action 104/2024
+- **Decision date**: 28 April 2025
+- **Reporting Justice**: Loretta Ortiz Ahlf
+- **Applicant**: Federal Executive Branch, through the Legal Counsel's Office
+- **Subject**: Challenge to Article 20 Bis of the Criminal Code for the State of Quintana Roo, concerning the use of artificial intelligence as a tool or means to commit criminal acts.
+- **Citation location**: Footnote 26, paragraph 49, section VI.2, “Contextualization and evolution of artificial intelligence,” printed p. 19 of the judgment (PDF p. 21).
+- **Cited as (as reproduced in the judgment)**: *TORRES, M., “Derechos y desafíos de la Inteligencia Artificial”, en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
+- **Country**: Mexico
+
 
 ---
 
