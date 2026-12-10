@@ -537,6 +537,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Promovente**: Poder Ejecutivo Federal, por conducto de la Consejería Jurídica
 - **Materia**: Impugnación del artículo 20 Bis del Código Penal para el Estado Libre y Soberano de Quintana Roo, relativo al uso de inteligencia artificial como herramienta o medio para la realización de hechos constitutivos de delitos.
 - **Idioma**: Español
+- **Enlace oficial**: [Suprema Corte de Justicia de la Nación](https://www2.scjn.gob.mx/juridica/engroses/3/2024/19/3_334447_7140_firmado.pdf#page=21)
 - **Ubicación de la cita**: Nota al pie 26, párrafo 49, apartado VI.2, "Contextualización y evolución de la inteligencia artificial", p. 19 de la sentencia (p. 21 del PDF).
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
 - **Citado como**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [en línea]. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [última fecha de consulta: 29 de octubre de 2024].*
