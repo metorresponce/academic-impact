@@ -537,6 +537,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Applicant**: Federal Executive Branch, through the Legal Counsel's Office
 - **Subject**: Challenge to Article 20 Bis of the Criminal Code for the State of Quintana Roo, concerning the use of artificial intelligence as a tool or means to commit criminal acts.
 - **Language**: Spanish
+- **Official listing**: [Suprema Corte de Justicia de la Nación](https://www2.scjn.gob.mx/juridica/engroses/3/2024/19/3_334447_7140_firmado.pdf#page=21)
 - **Citation location**: Footnote 26, paragraph 49, section VI.2, "Contextualization and evolution of artificial intelligence," printed p. 19 of the judgment (PDF p. 21).
 - **Citation evidence (PDF extract)**: [Download](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
 - **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
