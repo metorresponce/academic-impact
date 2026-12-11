@@ -661,7 +661,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Cargo profesional**: Jueza de la Cámara Civil, Comercial, Laboral, de Familia y Menores y de Minería de la Provincia de Catamarca, Argentina.
 - **Editorial/plataforma**: Ediciones de la Lenga
 - **Tipo**: Artículo jurídico doctrinal
-- **Fecha**: No indicada en el documento
+- **Fecha**: 2022-09
 - **Idioma**: Español
 - **Documento fuente (PDF)**: [Leer PDF original](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
