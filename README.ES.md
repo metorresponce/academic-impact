@@ -654,6 +654,22 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Nota**: Adaptación profesional del Trabajo de Fin de Grado *"La responsabilidad civil derivada del uso de la inteligencia artificial"* (Universidad de La Laguna, 2021, RIULL).
 - **País**: España
 
+### La prueba de inspección ocular virtual
+
+- **Obra citada**: *Informática Forense: El camino de la evidencia digital*
+- **Autora**: María G. Pérez Llano
+- **Cargo profesional**: Jueza de la Cámara Civil, Comercial, Laboral, de Familia y Menores y de Minería de la Provincia de Catamarca, Argentina.
+- **Editorial/plataforma**: Ediciones de la Lenga
+- **Tipo**: Artículo jurídico doctrinal
+- **Fecha**: No indicada en el documento
+- **Idioma**: Español
+- **Documento fuente (PDF)**: [Leer PDF original](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
+- **Ubicación de la cita**: Nota al pie 4, apartado III («Algunas cuestiones relativas a la valoración probatoria»), página 2 del PDF.
+- **Citado como**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital”, Ciencia y Técnica Administrativa (CyTA), 8 de noviembre de 2020.*
+- **Cita correcta (recomendada)**: *Torres Ponce, M. E. (2020). Informática forense: El camino de la evidencia digital. Ciencia y Técnica Administrativa, 19(1). https://doi.org/10.5281/zenodo.17508884*
+- **Contexto de la citación**: La autora cita el trabajo de Torres Ponce de 2020 al desarrollar la cadena de custodia como un registro detallado del movimiento de la evidencia, las actividades realizadas, las personas responsables y el momento y estado en que se encuentra. El pasaje vincula esa documentación con la identidad, integridad, preservación y continuidad de la prueba digital durante la etapa probatoria.
+- **País**: Argentina
+
 ---
 
 ## Menciones en prensa<a id="indice8"></a>
