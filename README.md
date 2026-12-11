@@ -652,6 +652,22 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Note**: Professional adaptation of the undergraduate thesis *"La responsabilidad civil derivada del uso de la inteligencia artificial"* (Universidad de La Laguna, 2021, RIULL).
 - **Country**: Spain
 
+### La prueba de inspección ocular virtual
+
+- **Cited work**: *Informática Forense: El camino de la evidencia digital*
+- **Author**: María G. Pérez Llano
+- **Professional position**: Judge of the Civil, Commercial, Labour, Family and Minors, and Mining Court of Appeals of the Province of Catamarca, Argentina.
+- **Publisher/platform**: Ediciones de la Lenga
+- **Type**: Legal doctrinal article
+- **Date**: Not stated in the document
+- **Language**: Spanish
+- **Source document (PDF)**: [Read original PDF](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
+- **Citation location**: Footnote 4, Section III (“Some Issues Relating to Evidentiary Assessment”), page 2 of the PDF.
+- **Cited as**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital,” Ciencia y Técnica Administrativa (CyTA), 8 November 2020.*
+- **Recommended citation**: *Torres Ponce, M. E. (2020). Informática forense: El camino de la evidencia digital. Ciencia y Técnica Administrativa, 19(1). https://doi.org/10.5281/zenodo.17508884*
+- **Citation context**: The author cites Torres Ponce’s 2020 work in her discussion of chain of custody, describing it as a detailed record of the movement of evidence, the activities performed, the persons responsible, and the evidence’s condition at each stage. The passage connects this documentation with the identity, integrity, preservation, and continuity of digital evidence throughout the evidentiary process.
+- **Country**: Argentina
+
 ---
 
 ## Press Mentions<a id="index8"></a>
