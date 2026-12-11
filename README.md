@@ -45,9 +45,9 @@ The publication strategy prioritizes established academic repositories and prese
 3. [Group Publications with Academic Internal Review (No Direct Authorship)](#index2-5)
 4. [SSRN eJournal Distribution](#index3)
 5. [External Academic Listings and Curated Scholarship Selections](#index3-5)
-6. [Book Chapters (as Cited Work)](#index4)
-7. [Academic Journals (as Cited Work)](#index5)
-8. [Judicial Decisions (as Cited Work)](#index5-5)
+6. [Judicial Decisions (as Cited Work)](#index3-6)
+7. [Book Chapters (as Cited Work)](#index4)
+8. [Academic Journals (as Cited Work)](#index5)
 9. [Theses, Student Papers & Institutional References (as Cited Work)](#index6)
 10. [Professional & Legal Media](#index7)
 11. [Press Mentions](#index8)
@@ -416,6 +416,25 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 
 ---
 
+## Judicial Decisions (as Cited Work)<a id="index3-6"></a>
+
+### Constitutional Action 104/2024 (Acción de inconstitucionalidad 104/2024)
+
+- **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
+- **Court**: Supreme Court of Justice of the Nation (SCJN), Plenary Chamber
+- **Case**: Constitutional Action 104/2024
+- **Date**: 2025-04-28
+- **Reporting Justice**: Loretta Ortiz Ahlf
+- **Applicant**: Federal Executive Branch, through the Legal Counsel's Office
+- **Subject**: Challenge to Article 20 Bis of the Criminal Code for the State of Quintana Roo, concerning the use of artificial intelligence as a tool or means to commit criminal acts.
+- **Language**: Spanish
+- **Official listing**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
+- **Citation location**: Footnote 26, paragraph 49, section VI.2, "Contextualization and evolution of artificial intelligence," printed p. 19 of the judgment (PDF p. 21).
+- **Citation evidence (PDF extract)**: [Download](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
+- **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
+- **Country**: Mexico
+
+---
 ## Book Chapters (as Cited Work)<a id="index4"></a>
 
 ### Derecho y Nuevas Tecnologías
@@ -522,26 +541,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Citation evidence (PDF extract)**: [Download](citations/2026-fabiyi-yeboah-failure-prevention-recovery-cloud-systems-extract.pdf)
 - **Cited as**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. Available at SSRN 5497878.*
 - **Country**: United States
-
----
-
-## Judicial Decisions (as Cited Work)<a id="index5-5"></a>
-
-### Constitutional Action 104/2024 (Acción de inconstitucionalidad 104/2024)
-
-- **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
-- **Court**: Supreme Court of Justice of the Nation (SCJN), Plenary Chamber
-- **Case**: Constitutional Action 104/2024
-- **Date**: 2025-04-28
-- **Reporting Justice**: Loretta Ortiz Ahlf
-- **Applicant**: Federal Executive Branch, through the Legal Counsel's Office
-- **Subject**: Challenge to Article 20 Bis of the Criminal Code for the State of Quintana Roo, concerning the use of artificial intelligence as a tool or means to commit criminal acts.
-- **Language**: Spanish
-- **Official listing**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
-- **Citation location**: Footnote 26, paragraph 49, section VI.2, "Contextualization and evolution of artificial intelligence," printed p. 19 of the judgment (PDF p. 21).
-- **Citation evidence (PDF extract)**: [Download](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
-- **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
-- **Country**: Mexico
 
 ---
 
