@@ -664,6 +664,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Fecha**: No indicada en el documento
 - **Idioma**: Español
 - **Documento fuente (PDF)**: [Leer PDF original](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
+- **Evidencia de citación (extracto PDF)**: [Descargar](citations/perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
 - **Ubicación de la cita**: Nota al pie 4, apartado III («Algunas cuestiones relativas a la valoración probatoria»), página 2 del PDF.
 - **Citado como**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital”, Ciencia y Técnica Administrativa (CyTA), 8 de noviembre de 2020.*
 - **Cita correcta (recomendada)**: *Torres Ponce, M. E. (2020). Informática forense: El camino de la evidencia digital. Ciencia y Técnica Administrativa, 19(1). https://doi.org/10.5281/zenodo.17508884*
