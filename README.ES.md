@@ -45,9 +45,9 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 3. [Publicaciones del grupo con revisión académica interna (sin autoría directa)](#indice2-5)
 4. [Distribución en eJournals de SSRN](#indice3)
 5. [Listados académicos externos y selecciones bibliográficas curadas](#indice3-5)
-6. [Capítulos de libro (como obra citada)](#indice4)
-7. [Revistas académicas (como obra citada)](#indice5)
-8. [Resoluciones judiciales (como obra citada)](#indice5-5)
+6. [Resoluciones judiciales (como obra citada)](#indice3-6)
+7. [Capítulos de libro (como obra citada)](#indice4)
+8. [Revistas académicas (como obra citada)](#indice5)
 9. [Tesis, trabajos estudiantiles y referencias institucionales (como obra citada)](#indice6)
 10. [Medios jurídicos y profesionales](#indice7)
 11. [Menciones en prensa](#indice8)
@@ -416,6 +416,26 @@ Para consultar los registros completos y actualizados de distribución editorial
 
 ---
 
+## Resoluciones judiciales (como obra citada)<a id="indice3-6"></a>
+
+### Acción de inconstitucionalidad 104/2024
+
+- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
+- **Órgano jurisdiccional**: Suprema Corte de Justicia de la Nación (SCJN), Tribunal Pleno
+- **Expediente**: Acción de inconstitucionalidad 104/2024
+- **Fecha**: 2025-04-28
+- **Ministra ponente**: Loretta Ortiz Ahlf
+- **Promovente**: Poder Ejecutivo Federal, por conducto de la Consejería Jurídica
+- **Materia**: Impugnación del artículo 20 Bis del Código Penal para el Estado Libre y Soberano de Quintana Roo, relativo al uso de inteligencia artificial como herramienta o medio para la realización de hechos constitutivos de delitos.
+- **Idioma**: Español
+- **Enlace oficial**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
+- **Ubicación de la cita**: Nota al pie 26, párrafo 49, apartado VI.2, "Contextualización y evolución de la inteligencia artificial", p. 19 de la sentencia (p. 21 del PDF).
+- **Evidencia de citación (extracto PDF)**: [Descargar](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
+- **Citado como**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [en línea]. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [última fecha de consulta: 29 de octubre de 2024].*
+- **País**: México
+
+---
+
 ## Capítulos de libro (como obra citada)<a id="indice4"></a>
 
 ### Derecho y Nuevas Tecnologías
@@ -522,26 +542,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-fabiyi-yeboah-failure-prevention-recovery-cloud-systems-extract.pdf)
 - **Citado como**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in Financial Services. Available at SSRN 5497878.*
 - **País**: Estados Unidos
-
----
-
-## Resoluciones judiciales (como obra citada)<a id="indice5-5"></a>
-
-### Acción de inconstitucionalidad 104/2024
-
-- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
-- **Órgano jurisdiccional**: Suprema Corte de Justicia de la Nación (SCJN), Tribunal Pleno
-- **Expediente**: Acción de inconstitucionalidad 104/2024
-- **Fecha**: 2025-04-28
-- **Ministra ponente**: Loretta Ortiz Ahlf
-- **Promovente**: Poder Ejecutivo Federal, por conducto de la Consejería Jurídica
-- **Materia**: Impugnación del artículo 20 Bis del Código Penal para el Estado Libre y Soberano de Quintana Roo, relativo al uso de inteligencia artificial como herramienta o medio para la realización de hechos constitutivos de delitos.
-- **Idioma**: Español
-- **Enlace oficial**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
-- **Ubicación de la cita**: Nota al pie 26, párrafo 49, apartado VI.2, "Contextualización y evolución de la inteligencia artificial", p. 19 de la sentencia (p. 21 del PDF).
-- **Evidencia de citación (extracto PDF)**: [Descargar](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
-- **Citado como**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [en línea]. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [última fecha de consulta: 29 de octubre de 2024].*
-- **País**: México
 
 ---
 
