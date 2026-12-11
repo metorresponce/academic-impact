@@ -659,7 +659,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Professional position**: Judge of the Civil, Commercial, Labour, Family and Minors, and Mining Court of Appeals of the Province of Catamarca, Argentina.
 - **Publisher/platform**: Ediciones de la Lenga
 - **Type**: Legal doctrinal article
-- **Date**: Not stated in the document
+- **Date**: 2022-09
 - **Language**: Spanish
 - **Source document (PDF)**: [Read original PDF](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
