@@ -14,6 +14,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "presentations" / "canva-manifest.json"
 DOI_PATTERN = re.compile(r"(?m)^- \*\*DOI\*\*:.*?https://doi\.org/(10\.[^\s\]\)]+)")
+AUTHOR_LINE = re.compile(r"(?m)^- \*\*(?:Autor(?:a|as|es)?|Authors?)\*\*: (.+)")
 HEADINGS = re.compile(r"(?m)^### ([^\r\n]+)")
 PRESENTATION = re.compile(
     r"(?m)^- \*\*(?:Presentación académica|Academic presentation)\*\*: "
@@ -96,7 +97,7 @@ def main() -> int:
             fail(f"{filename}: DOI mismatch; missing={missing}; extra={extra}")
         for doi, record in expected.items():
             entry = entries[doi]
-            authors = re.search(r"(?m)^- \*\*(?:Autor(?:es)?|Authors?)\*\*: (.+)", entry["block"])
+            authors = AUTHOR_LINE.search(entry["block"])
             if not authors or authors.group(1).strip() != record["authors"]:
                 fail(f"{doi} {lang}: README and manifest authors differ")
             validate_manifest_pdf_mapping(entry["block"], record.get("source_pdf"), doi, lang)

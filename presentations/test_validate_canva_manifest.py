@@ -53,5 +53,13 @@ class ValidationTests(unittest.TestCase):
             validator.validate_manifest_pdf_mapping(card, "papers/old.pdf", "10.1234/example", "en")
 
 
+    def test_author_labels_in_both_languages(self):
+        expected = "María Noel Arana; Romina Alejandra Torres; Sandra Susana Arroyo Giuliani"
+        for label in ("Autor", "Autora", "Autoras", "Autores", "Author", "Authors"):
+            with self.subTest(label=label):
+                match = validator.AUTHOR_LINE.search(f"- **{label}**: {expected}")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.group(1), expected)
+
 if __name__ == "__main__":
     unittest.main()
