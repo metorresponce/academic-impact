@@ -521,7 +521,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Copia pública**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
 - **Citado como**: *Mariano Enrique Torres Ponce. Cloud-native resilience: Devops and dora in financial services. Technical report, SSRN, 2025. Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
-- **Contexto de la citación**: El trabajo cita a Torres Ponce [6] de forma reiterada en la revisión de la literatura y en la evaluación experimental, incluyendo seguridad de la cadena de suministro de software mediante SLSA e in-toto, seguridad en Kubernetes, ingeniería del caos, observabilidad, el Regulatory-Technical Translation Framework (RTTF), comparación de métricas MTTR y métricas de cumplimiento de DORA. La obra citada también se utiliza para interpretar resultados experimentales y como marco de referencia para evaluar la cobertura SBOM, el escaneo automatizado en CI/CD y la ejecución de pruebas de ingeniería del caos.
 - **País**: Camerún
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos
@@ -534,7 +533,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Enlace oficial**: [Universidad de Córdoba – Repositorio Institucional Helvia](https://helvia.uco.es/bitstream/handle/10396/32648/2025000003055.pdf?sequence=1)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2025-almache-ia-derecho-ddhh-extract.pdf)
 - **Citado como**: *Torres, M. (2019). Derechos y desafíos de la Inteligencia Artificial. Buenos Aires: Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
-- **Contexto de la citación**: La tesis utiliza de forma reiterada a Torres (2019) a lo largo de su análisis sobre armas autónomas, clasificación de sistemas de inteligencia artificial y robots, responsabilidad civil, ética de la IA, regulación tecnológica e impacto de la automatización sobre el empleo. Asimismo, incluye una tabla elaborada expresamente a partir de Torres (2019).
 - **País**: España
 
 ### La Inteligencia Artificial frente a los Derechos Humanos: Retos y expectativas
@@ -559,7 +557,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Enlace oficial**: [Universidad de San Andrés – Repositorio Institucional](https://dspaceapi.live.udesa.edu.ar/server/api/core/bitstreams/495d9187-6099-43ab-9ac7-fb6f018fc5e5/content)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2022-riggio-ia-seleccion-personal-extract.pdf)
 - **Citado como**: *Torres, M. E. (2019). Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires.*
-- **Contexto de la citación**: La tesis cita a Torres (2019) dentro de su marco conceptual para explicar los métodos predominantes de aprendizaje en inteligencia artificial, específicamente machine learning y deep learning. La obra también se incluye en la bibliografía final.
 - **País**: Argentina
 
 ### La Responsabilidad Civil Derivada del Uso de la Inteligencia Artificial
@@ -584,7 +581,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Enlace oficial**: [Bartleby Research](https://www.bartleby.com/essay/What-Is-The-Ethical-Use-Of-AI-1FA1064E87602B0C)
 - **Evidencia de citación (captura de pantalla)**: [Ver imagen](citations/2026-01-26_bartleby_ethical_use_ai_healthcare_citation.png)
 - **Citado como**: *Enrique, Mariano, and Maria Noel Arana. "Artificial Intelligence in U.S. Healthcare: Legal Framework, Liability, and Ethical Challenges with Special Focus on Pediatric Care." SSRN Electronic Journal, RELX Group (Netherlands)*
-- **Contexto de la citación**: La referencia a SSRN es visible en la sección pública de bibliografía; el contenido completo está detrás de un muro de pago.
 - **País**: No especificado
 
 ---
@@ -601,7 +597,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Enlace oficial**: [SEHLAC](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Documento fuente (PDF)**: [Abrir PDF original](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
 - **Citado como**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
-- **Contexto de la citación**: En la sección II.2, las autoras adaptan la explicación de Torres Ponce sobre cómo la IA aplicada puede desarrollarse para realizar una o varias tareas específicas, con ejemplos como la traducción de texto en tiempo real y un chatbot que responde preguntas sobre información concreta. Se trata de una cita en un informe de una red de la sociedad civil, no de un artículo de revista ni de una resolución judicial.
 - **País**: México (SEHLAC México)
 
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
@@ -627,7 +622,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Documento fuente (PDF)**: [Leer PDF original](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
 - **Citado como**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital”, Ciencia y Técnica Administrativa (CyTA), 8 de noviembre de 2020.*
-- **Contexto de la citación**: La autora cita el trabajo de Torres Ponce de 2020 al desarrollar la cadena de custodia como un registro detallado del movimiento de la evidencia, las actividades realizadas, las personas responsables y el momento y estado en que se encuentra. El pasaje vincula esa documentación con la identidad, integridad, preservación y continuidad de la prueba digital durante la etapa probatoria.
 - **País**: Argentina
 
 ---

@@ -519,7 +519,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Public copy**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
 - **Cited as**: *Mariano Enrique Torres Ponce. "Cloud-native resilience: DevOps and DORA in financial services." Technical report, SSRN, 2025. Working Paper.*
-- **Citation context**: The report cites Torres Ponce [6] throughout its literature review and experimental evaluation, including software supply-chain security with SLSA and in-toto, Kubernetes security, chaos engineering, observability, the Regulatory-Technical Translation Framework (RTTF), MTTR benchmarking, and DORA compliance metrics. The cited work is also used to interpret experimental results and as a reference framework for evaluating SBOM coverage, automated CI/CD scanning, and chaos-engineering test completion.
 - **Country**: Cameroon
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos
@@ -532,7 +531,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Universidad de Córdoba – Helvia Institutional Repository](https://helvia.uco.es/bitstream/handle/10396/32648/2025000003055.pdf?sequence=1)
 - **Citation evidence (PDF extract)**: [Download](citations/2025-almache-ia-derecho-ddhh-extract.pdf)
 - **Cited as**: *Torres, M. (2019). Derechos y desafíos de la Inteligencia Artificial. Buenos Aires: Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
-- **Citation context**: The thesis relies repeatedly on Torres (2019) across its analysis of autonomous weapons, classifications of AI and robots, civil responsibility, AI ethics, technological regulation and employment impacts. It also includes a table explicitly prepared from Torres (2019).
 - **Country**: Spain
 
 ### La Inteligencia Artificial frente a los Derechos Humanos: Retos y expectativas
@@ -557,7 +555,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Universidad de San Andrés – Institutional Repository](https://dspaceapi.live.udesa.edu.ar/server/api/core/bitstreams/495d9187-6099-43ab-9ac7-fb6f018fc5e5/content)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-riggio-ia-seleccion-personal-extract.pdf)
 - **Cited as**: *Torres, M. E. (2019). Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires.*
-- **Citation context**: The thesis cites Torres (2019) in its conceptual framework to explain the predominant learning methods in artificial intelligence, specifically machine learning and deep learning. The work is also included in the final bibliography.
 - **Country**: Argentina
 
 ### La Responsabilidad Civil Derivada del Uso de la Inteligencia Artificial
@@ -582,7 +579,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Bartleby Research](https://www.bartleby.com/essay/What-Is-The-Ethical-Use-Of-AI-1FA1064E87602B0C)
 - **Citation evidence (screenshot)**: [View image](citations/2026-01-26_bartleby_ethical_use_ai_healthcare_citation.png)
 - **Cited as**: *Enrique, Mariano, and Maria Noel Arana. "Artificial Intelligence in U.S. Healthcare: Legal Framework, Liability, and Ethical Challenges with Special Focus on Pediatric Care." SSRN Electronic Journal, RELX Group (Netherlands)*
-- **Citation context**: The SSRN reference is visible in the public bibliography section; the full content is behind a paywall.
 - **Country**: Not specified
 
 ---
@@ -600,7 +596,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Source document (PDF)**: [Open original PDF](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
 - **Citation evidence (PDF extract)**: [Download](citations/2020-sehlac-armas-autonomas-derechos-humanos-extract.pdf)
 - **Cited as**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
-- **Citation context**: In Section II.2, the authors adapt Torres Ponce’s explanation that applied AI can be developed to perform one or more specific tasks, illustrated by real-time text translation and a chatbot answering questions about concrete information. This is a citation in a civil society network report, not a journal article or a judicial decision.
 - **Country**: Mexico
 
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
@@ -626,7 +621,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Source document (PDF)**: [Read original PDF](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
 - **Cited as**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital,” Ciencia y Técnica Administrativa (CyTA), 8 November 2020.*
-- **Citation context**: The author cites Torres Ponce’s 2020 work in her discussion of chain of custody, describing it as a detailed record of the movement of evidence, the activities performed, the persons responsible, and the evidence’s condition at each stage. The passage connects this documentation with the identity, integrity, preservation, and continuity of digital evidence throughout the evidentiary process.
 - **Country**: Argentina
 
 ---
