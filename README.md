@@ -626,9 +626,9 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Authors**: Wanda Muñoz; Ingrid Sada
 - **Publisher/organization**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
 - **Type**: Civil society network report
-- **Date**: 2020 (official SEHLAC listing)
+- **Date**: 2020
 - **Language**: Spanish
-- **Official listing**: [Read online](https://sehlac.org/armas-letales-aut%C3%B3nomas)
+- **Official listing**: [SEHLAC](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Source document (PDF)**: [Open original PDF](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
 - **Citation evidence (PDF extract)**: [Download](citations/2020-sehlac-armas-autonomas-derechos-humanos-extract.pdf)
 - **Citation location**: Section II.2 (“Weak and strong artificial intelligence”), printed p. 13 (callout 12); footnote 12, PDF pp. 31–32 (the source URL continues on p. 32).
@@ -644,7 +644,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Section**: Tribuna profesional
 - **Date**: 2022-07-01
 - **Language**: Spanish
-- **Official listing**: [Read online](https://elderecho.com/responsabilidad-civil-derivada-uso-inteligencia-artificial)
+- **Official listing**: [ElDerecho – Lefebvre](https://elderecho.com/responsabilidad-civil-derivada-uso-inteligencia-artificial)
 - **Cited as**: *ENRIQUE TORRES MARIANO, "Derechos y desafíos de la Inteligencia Artificial"*
 - **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Note**: Professional adaptation of the undergraduate thesis *"La responsabilidad civil derivada del uso de la inteligencia artificial"* (Universidad de La Laguna, 2021, RIULL).
@@ -677,7 +677,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Publisher**: Venezuela News – *Expediente.News*
 - **Date**: 2023-03-10
 - **Language**: Spanish
-- **Official listing (currently unavailable)**: [Read online](https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
+- **Official listing (currently unavailable)**: [Venezuela News](https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
 - **Preservation copy (Internet Archive – Wayback Machine)**: [Read archived](https://web.archive.org/web/20230310194252/https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
 - **Note**: Press mention including the line *"Como señala el investigador argentino, Mariano Enrique Torres…"*. This is a **media mention** (not a formal scholarly citation).
 - **Country**: Venezuela
