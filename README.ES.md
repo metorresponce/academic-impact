@@ -60,7 +60,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 ## Artículos publicados (revisados por pares)<a id="indice1"></a>
 
 ### Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2026-11
 - **Editorial**: Universitat Oberta de Catalunya (UOC)
@@ -74,7 +73,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/twJTRoTQC1LF_fT)
 
 ### From the Panopticon to the Datapoint: Operational power and governance by design
-
 - **Título traducido**: Del Panóptico al Datapoint: Poder operativo y gobernanza por diseño
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2026-04-15
@@ -91,7 +89,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/gmCKYmr6dGYmrN0)
 
 ### Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2025-10-15
 - **Editorial**: Ciencia y Técnica Administrativa (CyTA)
@@ -108,7 +105,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Material complementario**: [Demo interactiva: registro de auditoría encadenado por hash con descarga de un paquete reproducible en JSON](https://metorresponce.github.io/academic-impact/demos/cloud-native-evidence-pages-demo/)
 
 ### Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2025-07-15
 - **Editorial**: Ciencia y Técnica Administrativa (CyTA)
@@ -124,7 +120,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/RKfH8puppRH8_g_)
 
 ### Informática Forense: El camino de la evidencia digital
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2020-11-08
 - **Editorial**: Ciencia y Técnica Administrativa (CyTA)
@@ -140,7 +135,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/3j8pt6Poc8bxKUb)
 
 ### Derechos y Desafíos de la Inteligencia Artificial
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2019-12-15
 - **Editorial**: Ciencia y Técnica Administrativa (CyTA)
@@ -160,7 +154,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 ## Publicaciones en acceso abierto con DOI<a id="indice2"></a>
 
 ### Inteligencia Artificial en Salud Mental: Seguridad del paciente, ética y derecho
-
 - **Autores**: Sandra Susana Arroyo Giuliani; Mariano Enrique Torres Ponce
 - **Fecha**: 2026-06-03
 - **Licencia**: CC BY-NC-ND 4.0 – © 2026 Mariano Enrique Torres Ponce & Sandra Susana Arroyo Giuliani
@@ -172,7 +165,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/lF5dag8LYHGJ4n_)
 
 ### Detecting Is Not Understanding: Functional, audiovisual, and legal analysis of the algorithmic mediation of human movement
-
 - **Título traducido**: Detectar no es comprender: Análisis funcional, audiovisual y jurídico de la mediación algorítmica del movimiento humano
 - **Autores**: Mariano Enrique Torres Ponce; Pablo Daniel Moncho; Romina Alejandra Torres; Sandra Susana Arroyo Giuliani
 - **Fecha**: 2026-02-02
@@ -186,7 +178,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/CB92MbtQNIRldTU)
 
 ### Cloud-Native Resilience: DevOps and DORA in financial services
-
 - **Título traducido**: Resiliencia cloud-native: DevOps y DORA en servicios financieros
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2025-09-17
@@ -201,7 +192,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Ver en YouTube](https://youtu.be/oBbaKEvnpPA) / [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17423551/TorresPonce_2025_Cloud-Native-Resilience-DevOps-DORA_Explanatory-Video.mp4)
 
 ### Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security
-
 - **Título traducido**: Código abierto bajo el Reglamento de Ciberresiliencia: Automatización del cumplimiento y modelos de gobernanza para una seguridad sostenible
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2025-05-21
@@ -216,7 +206,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17479259/TorresPonce_2025_Open-Source-Under-the-Cyber-Resilience-Act_Explanatory-Video.mp4)
 
 ### Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
-
 - **Título traducido**: Inteligencia artificial en la salud de EE. UU.: Marco legal, responsabilidad y desafíos éticos con énfasis en el ámbito pediátrico
 - **Autores**: Mariano Enrique Torres Ponce; María Noel Arana
 - **Fecha**: 2024-12-20
@@ -231,7 +220,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17344639/TorresPonce_Arana_2024_AI-in-US-Healthcare_Explanatory-Video.mp4)
 
 ### Propiedad en Transición: SaaS y el nuevo régimen de acceso digital
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2024-07-24
 - **Licencia**: CC BY-NC-ND 4.0 – © 2024 Mariano Enrique Torres Ponce
@@ -244,7 +232,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/ljoP01ncD11TakK)
 
 ### The Thousand-Click Bureaucracy: The erosion of due process in digital administration
-
 - **Título traducido**: La burocracia de los mil clics: La erosión del debido proceso en la administración digital
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2024-03-14
@@ -260,7 +247,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Listado académico externo**: Incluido en el *Comparative Administrative Law Scholarship Corner*, edición de febrero de 2026, difundido a través de **Yale Journal on Regulation – Notice & Comment**. [Leer online](https://www.yalejreg.com/nc/comparative-administrative-law-new-scholarship-corner-february-2026/) / [PDF archivado](curation/external-academic-listings/yalejreg-comparative-administrative-law-new-scholarship-corner-february-2026.pdf) [(Ver listados académicos externos)](#indice3-5)
 
 ### El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2023-12-15
 - **Licencia**: CC BY-NC-ND 4.0 – © 2023 Mariano Enrique Torres Ponce
@@ -273,7 +259,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/BSjbWOE8yuUuunt)
 
 ### Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter
-
 - **Título traducido**: Sobrediagnóstico por saturación informativa: Autodiagnóstico, ansiedad en salud y la consulta clínica como encuentro de validación
 - **Autores**: María Noel Arana; Mariano Enrique Torres Ponce; Sandra Susana Arroyo Giuliani
 - **Fecha**: 2023-07-20
@@ -288,7 +273,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.18208838/TorresPonce_Arana_ArroyoGiuliani_2023_Overdiagnosis-Information-Overload_Explanatory-Video.mp4)
 
 ### SRE in the Law of Technological Risk: Reliability and responsibility
-
 - **Título traducido**: SRE en el derecho del riesgo tecnológico: Confiabilidad y responsabilidad
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2023-02-07
@@ -303,7 +287,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17363577/TorresPonce_2023_SRE-Law-Technological-Risk_Explanatory-Video.mp4)
 
 ### Football and the Architecture of Global Justice: Lex sportiva, technology and the rise of transnational governance
-
 - **Título traducido**: El fútbol y la arquitectura de la justicia global: Lex sportiva, tecnología y el auge de la gobernanza transnacional
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2022-11-18
@@ -317,7 +300,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/Cv0Paa09bwvrjht)
 
 ### Del Panóptico al Datapoint: Vigilancia y control por arquitectura
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2022-03-10
 - **Licencia**: CC BY-NC-ND 4.0 – © 2022 Mariano Enrique Torres Ponce
@@ -330,7 +312,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/tN2OvAlOqn0ahMy)
 
 ### Digital Medicine in Health Emergencies: Redefining clinical and legal responsibility
-
 - **Título traducido**: Medicina digital en emergencias sanitarias: Redefinición de la responsabilidad clínica y jurídica
 - **Autores**: María Noel Arana; Mariano Enrique Torres Ponce
 - **Fecha**: 2021-11-23
@@ -345,7 +326,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17506876/TorresPonce_Arana_2021_Digital-Medicine-in-Health-Emergencies_Explanatory-Video.mp4)
 
 ### Contratos Informáticos en Argentina: Continuidad operativa, depósito de código fuente y servicios de infraestructura
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2019-08-07
 - **Licencia**: CC BY-NC-ND 4.0 – © 2019 Mariano Enrique Torres Ponce
@@ -358,7 +338,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/UhU2j7MhBMMDvdc)
 
 ### Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida
-
 - **Autor**: Mariano Enrique Torres Ponce
 - **Fecha**: 2019-04-10
 - **Licencia**: CC BY-NC-ND 4.0 – © 2019 Mariano Enrique Torres Ponce
@@ -374,7 +353,6 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 ## Publicaciones del grupo con revisión académica interna (sin autoría directa)<a id="indice2-5"></a>
 
 ### Child Health and Functional Well-Being in Changing Social Contexts
-
 - **Título traducido**: Salud infantil y bienestar funcional en contextos sociales cambiantes
 - **Autoras**: María Noel Arana; Romina Alejandra Torres; Sandra Susana Arroyo Giuliani
 - **Fecha**: 2023-01-12
@@ -403,7 +381,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Listados académicos externos y selecciones bibliográficas curadas<a id="indice3-5"></a>
 
 ### Comparative Administrative Law Scholarship Corner — febrero de 2026
-
 - **Obra incluida**: *The Thousand-Click Bureaucracy: The erosion of due process in digital administration*
 - **Autor**: Mariano Enrique Torres Ponce
 - **Tipo**: Listado académico curado
@@ -419,7 +396,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Resoluciones judiciales (como obra citada)<a id="indice3-6"></a>
 
 ### Acción de inconstitucionalidad 104/2024
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Órgano jurisdiccional**: Suprema Corte de Justicia de la Nación (SCJN), Tribunal Pleno
 - **Expediente**: Acción de inconstitucionalidad 104/2024
@@ -438,7 +414,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Capítulos de libro (como obra citada)<a id="indice4"></a>
 
 ### Derecho y Nuevas Tecnologías
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Director**: Gonzalo Ana Dobratinich (dir.)
 - **Tipo**: Obra colectiva
@@ -456,7 +431,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Revistas académicas (como obra citada)<a id="indice5"></a>
 
 ### La inteligencia artificial y los derechos humanos en el entorno digital contemporáneo
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: Chris Andrés Macías Pita
 - **Publicado en**: LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades, Vol. 7, N.º 1, pp. 2311–2323
@@ -470,7 +444,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Paraguay
 
 ### الذكاء الاصطناعي في القطاع العام: بين ضمان التحول الرقمي وحماية الحقوق الدستورية
-
 - **Título traducido**: La inteligencia artificial en el sector público: Entre la garantía de la transformación digital y la protección de los derechos constitucionales
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autores**: Ibrahim Aitourigane; Hamza Elkoundi
@@ -484,7 +457,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Marruecos
 
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: José Heriberto García Peña
 - **Editorial**: Fundación de Cultura Universitaria
@@ -498,7 +470,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Uruguay
 
 ### Garantías Procesales Penales en la Evidencia Digital
-
 - **Obra citada**: Informática Forense: El camino de la evidencia digital
 - **Autora**: Gladys Liliana Gonzáles Obando
 - **Editorial**: Academia de la Magistratura
@@ -512,7 +483,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Perú
 
 ### From Code to Strategy: A Senior Technical Manager's Journey in Cloud Native Banking Systems
-
 - **Obra citada**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Autor**: Balkishan Arugula
 - **Publicado en**: International Journal of Computer Science and Engineering Innovations — Actas del congreso ICCSEMTI-2026, pp. 24–29
@@ -525,7 +495,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Internacional
 
 ### Failure Prevention and Recovery Techniques in Cloud-Based Systems
-
 - **Obra citada**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Autores**: Oluwafemi Oluwagboyega Fabiyi; Mary Magdalene Yeboah
 - **Publicado en**: Magna Scientia Advanced Research and Reviews, Vol. 17, N.º 1, pp. 394–405
@@ -542,7 +511,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Tesis, trabajos estudiantiles y referencias institucionales (como obra citada)<a id="indice6"></a>
 
 ### Analyse des Architectures Distribuées des Banques Numériques : Conteneurisation, Orchestration (Kubernetes), Résilience et Sécurité
-
 - **Obra citada**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Autores**: David Dountio Tchiofo; Cedric Djouyagueng Sade; Kerol Kafack Wamba
 - **Institución**: Université de Dschang – Faculté des Sciences – Département de Mathématiques et Informatique
@@ -557,7 +525,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Camerún
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: Juan Carlos Almache Barreiro
 - **Institución**: Universidad de Córdoba – Programa de Doctorado en Ciencias Sociales y Jurídicas
@@ -571,7 +538,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: España
 
 ### La Inteligencia Artificial frente a los Derechos Humanos: Retos y expectativas
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: Juan Andrés Meza Sánchez
 - **Institución**: Universidad Nacional Autónoma de México (UNAM) – Facultad de Derecho
@@ -584,7 +550,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: México
 
 ### Sesgos en la aplicación de IA en el proceso de Selección de Personal
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autora**: Yanina Riggio
 - **Institución**: Universidad de San Andrés – Escuela de Administración y Negocios
@@ -598,7 +563,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Argentina
 
 ### La Responsabilidad Civil Derivada del Uso de la Inteligencia Artificial
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autora**: María Patrizia Domingues Villarroel
 - **Institución**: Universidad de La Laguna (ULL) – Facultad de Derecho
@@ -611,7 +575,6 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: España
 
 ### What Is The Ethical Use Of AI In Healthcare
-
 - **Obra citada**: Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
 - **Autor**: No disponible públicamente (contenido alojado por la plataforma)
 - **Institución**: Bartleby Research (plataforma educativa de ensayos)
@@ -629,34 +592,31 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Medios jurídicos y profesionales<a id="indice7"></a>
 
 ### Armas Autónomas: es cuestión de derechos humanos, no de tecnología... y esto es lo que debes saber
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autoras**: Wanda Muñoz; Ingrid Sada
 - **Organización editora**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
 - **Tipo**: Informe de una red de la sociedad civil
 - **Fecha**: 2020 (ficha oficial de SEHLAC)
 - **Idioma**: Español
-- **Enlace oficial**: [Leer online](https://sehlac.org/armas-letales-aut%C3%B3nomas)
+- **Enlace oficial**: [SEHLAC](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Documento fuente (PDF)**: [Abrir PDF original](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
 - **Citado como**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
 - **Contexto de la citación**: En la sección II.2, las autoras adaptan la explicación de Torres Ponce sobre cómo la IA aplicada puede desarrollarse para realizar una o varias tareas específicas, con ejemplos como la traducción de texto en tiempo real y un chatbot que responde preguntas sobre información concreta. Se trata de una cita en un informe de una red de la sociedad civil, no de un artículo de revista ni de una resolución judicial.
 - **País**: México (SEHLAC México)
 
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autora**: María Patrizia Domingues Villarroel
 - **Editorial**: ElDerecho – Lefebvre
 - **Sección**: Tribuna profesional
 - **Fecha**: 2022-07-01
 - **Idioma**: Español
-- **Enlace oficial**: [Leer online](https://elderecho.com/responsabilidad-civil-derivada-uso-inteligencia-artificial)
+- **Enlace oficial**: [ElDerecho – Lefebvre](https://elderecho.com/responsabilidad-civil-derivada-uso-inteligencia-artificial)
 - **Citado como**: *ENRIQUE TORRES MARIANO, "Derechos y desafíos de la Inteligencia Artificial"*
 - **Nota**: Adaptación profesional del Trabajo de Fin de Grado *"La responsabilidad civil derivada del uso de la inteligencia artificial"* (Universidad de La Laguna, 2021, RIULL).
 - **País**: España
 
 ### La prueba de inspección ocular virtual
-
 - **Obra citada**: *Informática Forense: El camino de la evidencia digital*
 - **Autora**: María G. Pérez Llano
 - **Cargo profesional**: Jueza de la Cámara Civil, Comercial, Laboral, de Familia y Menores y de Minería de la Provincia de Catamarca, Argentina.
@@ -675,13 +635,12 @@ Para consultar los registros completos y actualizados de distribución editorial
 ## Menciones en prensa<a id="indice8"></a>
 
 ### Inteligencia Artificial: ¿Hacia un mundo feliz o distópico?
-
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: Daniel Córdova
 - **Editorial**: Venezuela News – *Expediente.News*
 - **Fecha**: 2023-03-10
 - **Idioma**: Español
-- **Enlace oficial (actualmente no disponible)**: [Leer online](https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
+- **Enlace oficial (actualmente no disponible)**: [Venezuela News](https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
 - **Copia de preservación (Internet Archive – Wayback Machine)**: [Leer archivado](https://web.archive.org/web/20230310194252/https://venezuela-news.com/expediente-news-inteligencia-artificial-mundo-feliz-o-distopico/)
 - **Nota**: Mención periodística que incluye la línea *"Como señala el investigador argentino, Mariano Enrique Torres…"*. Se trata de una **mención en medios** (no constituye una cita académica formal).
 - **País**: Venezuela
@@ -697,28 +656,24 @@ Se incluyen únicamente como referencia.
 La evidencia documental de citaciones no indexadas se mantiene en este repositorio.
 
 ### Derechos y Desafíos de la Inteligencia Artificial (2019)
-
 - **Citaciones**: 11 (a 2026-08)
 - **Citaciones seleccionadas**:
   - Porcelli, A. M. (2020). *La inteligencia artificial y la robótica: sus dilemas sociales, éticos y jurídicos.* Derecho Global – Estudios sobre Derecho y Justicia (SciELO México).
   - Sánchez Acevedo, M. E. (2022). *La inteligencia artificial en el sector público y sus límites frente a los derechos fundamentales.* Estudios Constitucionales (SciELO Chile).
 
 ### Informática Forense: El camino de la evidencia digital (2020)
-
 - **Citaciones**: 3 (a 2026-08)
 - **Citaciones seleccionadas**:
   - Leiner Mendoza, J. A. (2024). *Estrategia de recuperación de información con el uso de herramientas tecnológicas para el desarrollo de periciales.* Universidad Autónoma de Chihuahua.
   - Salazar Yamberla, A. B., & Mora Mejía, E. F. (2024). *Analizar todo el contenido presente en una imagen de dispositivo Android desde un estudio forense, usando la herramienta de software de pago.* Universidad Internacional del Ecuador.
 
 ### Cloud-Native Resilience: DevOps and DORA in financial services (2025)
-
 - **Citaciones**: 2 (a 2026-08)
 - **Citaciones seleccionadas**:
   - Crăciun, P.-C. (2026). *Adaptive Financial Infrastructure: A DevOps–Machine Learning Framework for Predictive Resource and Operational Optimization.* Systems, 14(5), 549. MDPI.
   - Arugula, B. (2026). *From Code to Strategy: A Senior Technical Manager's Journey in Cloud Native Banking Systems.* International Journal of Computer Science and Engineering Innovations (ICCSEMTI-2026).
 
 ### Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter (2023)
-
 - **Citaciones**: 1 (a 2026-08)
 - **Citaciones seleccionadas**:
   - Palacio, M. V. (2025). *Addiction Beyond Autobiographical Memory: Implicit Learning, Craving, Habit, and Psychosocial Continuity After Autobiographical Memory Loss.* SSRN 7149598.

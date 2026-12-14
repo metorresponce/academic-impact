@@ -60,7 +60,6 @@ The publication strategy prioritizes established academic repositories and prese
 ## Published Papers (Peer-Reviewed)<a id="index1"></a>
 
 ### Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital
-
 - **Translated title**: Evidence Not Produced for Proof: Technical records, automation, and the limits of digital evidence
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2026-11
@@ -75,7 +74,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/TwyhkhaCC66LTGN)
 
 ### From the Panopticon to the Datapoint: Operational power and governance by design
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2026-04-15
 - **Publisher**: Ciencia y Técnica Administrativa (CyTA)
@@ -91,7 +89,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/QMgAZ7QLehb0R6H)
 
 ### Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas
-
 - **Translated title**: Digital Evidence in Cloud Native Environments: Forensic procedures for distributed architectures
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2025-10-15
@@ -109,7 +106,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary material**: [Interactive demo: cloud-native forensic evidence handling and traceability](https://metorresponce.github.io/academic-impact/demos/cloud-native-evidence-pages-demo/)
 
 ### Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo
-
 - **Translated title**: Creations with Artificial Intelligence: Ownership criteria and regulatory framework
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2025-07-15
@@ -126,7 +122,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/0t7T-V-dp0u5xS1)
 
 ### Informática Forense: El camino de la evidencia digital
-
 - **Translated title**: Computer Forensics: The path of digital evidence
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2020-11-08
@@ -143,7 +138,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/B2410Svs1YuBHCA)
 
 ### Derechos y Desafíos de la Inteligencia Artificial
-
 - **Translated title**: Rights and Challenges of Artificial Intelligence
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2019-12-15
@@ -164,7 +158,6 @@ The publication strategy prioritizes established academic repositories and prese
 ## Open Access Publications with DOI<a id="index2"></a>
 
 ### Inteligencia Artificial en Salud Mental: Seguridad del paciente, ética y derecho
-
 - **Translated title**: Artificial Intelligence in Mental Health: Patient safety, ethics, and law
 - **Authors**: Sandra Susana Arroyo Giuliani; Mariano Enrique Torres Ponce
 - **Date**: 2026-06-03
@@ -387,7 +380,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## External Academic Listings and Curated Scholarship Selections<a id="index3-5"></a>
 
 ### Comparative Administrative Law Scholarship Corner — February 2026
-
 - **Included work**: *The Thousand-Click Bureaucracy: The erosion of due process in digital administration*
 - **Author**: Mariano Enrique Torres Ponce
 - **Type**: Curated academic scholarship listing
@@ -437,7 +429,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Academic Journals (as Cited Work)<a id="index5"></a>
 
 ### La inteligencia artificial y los derechos humanos en el entorno digital contemporáneo
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Chris Andrés Macías Pita
 - **Published in**: LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades, Vol. 7, No. 1, pp. 2311–2323
@@ -451,7 +442,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Paraguay
 
 ### الذكاء الاصطناعي في القطاع العام: بين ضمان التحول الرقمي وحماية الحقوق الدستورية
-
 - **Translated title**: Artificial Intelligence in the Public Sector: Between ensuring digital transformation and protecting constitutional rights
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Authors**: Ibrahim Aitourigane; Hamza Elkoundi
@@ -465,7 +455,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Morocco
 
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: José Heriberto García Peña
 - **Publisher**: Fundación de Cultura Universitaria
@@ -479,7 +468,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Uruguay
 
 ### Garantías Procesales Penales en la Evidencia Digital
-
 - **Cited work**: Informática Forense: El camino de la evidencia digital
 - **Author**: Gladys Liliana Gonzáles Obando
 - **Publisher**: Academia de la Magistratura
@@ -493,7 +481,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Peru
 
 ### From Code to Strategy: A Senior Technical Manager's Journey in Cloud Native Banking Systems
-
 - **Cited work**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Author**: Balkishan Arugula
 - **Published in**: International Journal of Computer Science and Engineering Innovations — ICCSEMTI-2026 Conference Proceedings, pp. 24–29
@@ -506,7 +493,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: International
 
 ### Failure Prevention and Recovery Techniques in Cloud-Based Systems
-
 - **Cited work**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Authors**: Oluwafemi Oluwagboyega Fabiyi; Mary Magdalene Yeboah
 - **Published in**: Magna Scientia Advanced Research and Reviews, Vol. 17, No. 1, pp. 394–405
@@ -523,7 +509,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Theses, Student Papers & Institutional References (as Cited Work)<a id="index6"></a>
 
 ### Analyse des Architectures Distribuées des Banques Numériques : Conteneurisation, Orchestration (Kubernetes), Résilience et Sécurité
-
 - **Cited work**: Cloud-Native Resilience: DevOps and DORA in financial services
 - **Authors**: David Dountio Tchiofo; Cedric Djouyagueng Sade; Kerol Kafack Wamba
 - **Institution**: Université de Dschang – Faculté des Sciences – Département de Mathématiques et Informatique
@@ -538,7 +523,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Cameroon
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Juan Carlos Almache Barreiro
 - **Institution**: Universidad de Córdoba – Programa de Doctorado en Ciencias Sociales y Jurídicas
@@ -552,7 +536,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Spain
 
 ### La Inteligencia Artificial frente a los Derechos Humanos: Retos y expectativas
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Juan Andrés Meza Sánchez
 - **Institution**: Universidad Nacional Autónoma de México (UNAM) – Facultad de Derecho
@@ -565,7 +548,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Mexico
 
 ### Sesgos en la aplicación de IA en el proceso de Selección de Personal
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Yanina Riggio
 - **Institution**: Universidad de San Andrés – School of Business and Administration
@@ -579,7 +561,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Argentina
 
 ### La Responsabilidad Civil Derivada del Uso de la Inteligencia Artificial
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: María Patrizia Domingues Villarroel
 - **Institution**: Universidad de La Laguna (ULL) – Facultad de Derecho
@@ -592,7 +573,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Spain
 
 ### What Is The Ethical Use Of AI In Healthcare
-
 - **Cited work**: Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
 - **Author**: Not publicly available (platform-hosted content)
 - **Institution**: Bartleby Research (educational research paper platform)
@@ -610,7 +590,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Professional & Legal Media<a id="index7"></a>
 
 ### Armas Autónomas: es cuestión de derechos humanos, no de tecnología... y esto es lo que debes saber
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Authors**: Wanda Muñoz; Ingrid Sada
 - **Publisher/organization**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
@@ -655,7 +634,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Press Mentions<a id="index8"></a>
 
 ### Inteligencia Artificial: ¿Hacia un mundo feliz o distópico?
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: Daniel Córdova
 - **Publisher**: Venezuela News – *Expediente.News*
@@ -677,28 +655,24 @@ They are provided for reference only.
 Documentary evidence of non-Scholar citations is maintained in this repository.
 
 ### Derechos y Desafíos de la Inteligencia Artificial (2019)
-
 - **Citations**: 11 (as of 2026-08)
 - **Selected citations**:
   - Porcelli, A. M. (2020). *La inteligencia artificial y la robótica: sus dilemas sociales, éticos y jurídicos.* Derecho Global – Estudios sobre Derecho y Justicia (SciELO México).
   - Sánchez Acevedo, M. E. (2022). *La inteligencia artificial en el sector público y sus límites frente a los derechos fundamentales.* Estudios Constitucionales (SciELO Chile).
 
 ### Informática Forense: El camino de la evidencia digital (2020)
-
 - **Citations**: 3 (as of 2026-08)
 - **Selected citations**:
   - Leiner Mendoza, J. A. (2024). *Estrategia de recuperación de información con el uso de herramientas tecnológicas para el desarrollo de periciales.* Universidad Autónoma de Chihuahua.
   - Salazar Yamberla, A. B., & Mora Mejía, E. F. (2024). *Analizar todo el contenido presente en una imagen de dispositivo Android desde un estudio forense, usando la herramienta de software de pago.* Universidad Internacional del Ecuador.
 
 ### Cloud-Native Resilience: DevOps and DORA in financial services (2025)
-
 - **Citations**: 2 (as of 2026-08)
 - **Selected citations**:
   - Crăciun, P.-C. (2026). *Adaptive Financial Infrastructure: A DevOps–Machine Learning Framework for Predictive Resource and Operational Optimization.* Systems, 14(5), 549. MDPI.
   - Arugula, B. (2026). *From Code to Strategy: A Senior Technical Manager's Journey in Cloud Native Banking Systems.* International Journal of Computer Science and Engineering Innovations (ICCSEMTI-2026).
 
 ### Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter (2023)
-
 - **Citations**: 1 (as of 2026-08)
 - **Selected citations**:
   - Palacio, M. V. (2025). *Addiction Beyond Autobiographical Memory: Implicit Learning, Craving, Habit, and Psychosocial Continuity After Autobiographical Memory Loss.* SSRN 7149598.
