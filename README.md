@@ -515,7 +515,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Institution**: Université de Dschang – Faculté des Sciences – Département de Mathématiques et Informatique
 - **Program**: Master 2 Informatique – Réseaux et Services Distribués
 - **Type**: Master 2 Academic Report / Scientific and Technological Review Report
-- **Date**: 2025–2026 (academic year)
+- **Date**: 2025–2026
 - **Language**: French
 - **Public copy**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
@@ -575,12 +575,12 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Author**: Not publicly available (platform-hosted content)
 - **Institution**: Bartleby Research (educational research paper platform)
 - **Type**: Online educational essay / student paper (paywalled content)
-- **Date**: Not publicly available (access restricted)
+- **Date**: Unknown
 - **Language**: English
 - **Official listing**: [Bartleby Research](https://www.bartleby.com/essay/What-Is-The-Ethical-Use-Of-AI-1FA1064E87602B0C)
 - **Citation evidence (screenshot)**: [View image](citations/2026-01-26_bartleby_ethical_use_ai_healthcare_citation.png)
 - **Cited as**: *Enrique, Mariano, and Maria Noel Arana. "Artificial Intelligence in U.S. Healthcare: Legal Framework, Liability, and Ethical Challenges with Special Focus on Pediatric Care." SSRN Electronic Journal, RELX Group (Netherlands)*
-- **Country**: Not specified
+- **Country**: Unknown
 
 ---
 

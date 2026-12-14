@@ -516,7 +516,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Institución**: Université de Dschang – Faculté des Sciences – Département de Mathématiques et Informatique
 - **Programa**: Master 2 Informatique – Réseaux et Services Distribués
 - **Tipo**: Trabajo académico de Master 2 / Informe de vigilancia científica y tecnológica
-- **Fecha**: 2025–2026 (curso académico)
+- **Fecha**: 2025–2026
 - **Idioma**: Francés
 - **Copia pública**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
@@ -576,12 +576,12 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Autor**: No disponible públicamente (contenido alojado por la plataforma)
 - **Institución**: Bartleby Research (plataforma educativa de ensayos)
 - **Tipo**: Ensayo educativo online / trabajo estudiantil (contenido de pago)
-- **Fecha**: No disponible públicamente (acceso restringido)
+- **Fecha**: Desconocida
 - **Idioma**: Inglés
 - **Enlace oficial**: [Bartleby Research](https://www.bartleby.com/essay/What-Is-The-Ethical-Use-Of-AI-1FA1064E87602B0C)
 - **Evidencia de citación (captura de pantalla)**: [Ver imagen](citations/2026-01-26_bartleby_ethical_use_ai_healthcare_citation.png)
 - **Citado como**: *Enrique, Mariano, and Maria Noel Arana. "Artificial Intelligence in U.S. Healthcare: Legal Framework, Liability, and Ethical Challenges with Special Focus on Pediatric Care." SSRN Electronic Journal, RELX Group (Netherlands)*
-- **País**: No especificado
+- **País**: Desconocido
 
 ---
 
