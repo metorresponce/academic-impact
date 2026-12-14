@@ -520,7 +520,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Idioma**: Francés
 - **Copia pública**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Evidencia de citación (extracto PDF)**: [Descargar](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
-- **Citado como**: *Mariano Enrique Torres Ponce. Cloud-native resilience: Devops and dora in financial services. Technical report, SSRN, 2025. Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
+- **Citado como**: *Mariano Enrique Torres Ponce. "Cloud-native resilience: DevOps and DORA in financial services." Technical report, SSRN, 2025. Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
 - **País**: Camerún
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos

@@ -406,7 +406,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Spanish
 - **Official listing**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
 - **Citation evidence (PDF extract)**: [Download](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
-- **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
+- **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [en línea]. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [última fecha de consulta: 29 de octubre de 2024].*
 - **Country**: Mexico
 
 ---
@@ -452,7 +452,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Arabic (title and abstract also provided in English)
 - **Official listing**: [International Articles Journal](https://iaj.ma/wp-content/uploads/2025/08/2-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A8%D9%8A%D9%86-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9.pdf)
 - **Citation evidence (full issue PDF, external)**: [Download](https://iaj.ma/wp-content/uploads/2025/08/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-5-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.pdf)
-- **Cited as**: *Torres, M. (2019). Derechos y desafíos de la inteligencia artificial.*
+- **Cited as**: *Torres, M. (2019). Derechos y desafíos de la inteligencia artificial. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm.*
 - **Country**: Morocco
 
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
@@ -519,7 +519,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: French
 - **Public copy**: [Scribd](https://es.scribd.com/document/1019731680/Rapport-Veille-Scientifique)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-university-dschang-cloud-native-banking-report-extract.pdf)
-- **Cited as**: *Mariano Enrique Torres Ponce. "Cloud-native resilience: DevOps and DORA in financial services." Technical report, SSRN, 2025. Working Paper.*
+- **Cited as**: *Mariano Enrique Torres Ponce. "Cloud-native resilience: DevOps and DORA in financial services." Technical report, SSRN, 2025. Working Paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878*
 - **Country**: Cameroon
 
 ### Inteligencia Artificial y Derecho: Incidencia en los Derechos Humanos
@@ -621,7 +621,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Spanish
 - **Source document (PDF)**: [Read original PDF](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
-- **Cited as**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital,” Ciencia y Técnica Administrativa (CyTA), 8 November 2020.*
+- **Cited as**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital”, Ciencia y Técnica Administrativa (CyTA), 8 de noviembre de 2020.*
 - **Country**: Argentina
 
 ---
