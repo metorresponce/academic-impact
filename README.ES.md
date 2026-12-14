@@ -592,10 +592,11 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Autoras**: Wanda Muñoz; Ingrid Sada
 - **Organización editora**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
 - **Tipo**: Informe de una red de la sociedad civil
-- **Fecha**: 2020 (ficha oficial de SEHLAC)
+- **Fecha**: 2020
 - **Idioma**: Español
 - **Enlace oficial**: [SEHLAC](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Documento fuente (PDF)**: [Abrir PDF original](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
+- **Evidencia de citación (extracto PDF)**: [Descargar](citations/2020-sehlac-armas-autonomas-derechos-humanos-extract.pdf)
 - **Citado como**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
 - **País**: México
 
