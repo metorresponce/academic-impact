@@ -245,7 +245,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/uz2V7q45gTUnt1k)
 - **Supplementary video**: [Watch on YouTube](https://youtu.be/kmcBfIewVN4) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17873281/TorresPonce_2024_Thousand-Click-Bureaucracy_Explanatory-Video.mp4)
-- **External academic listing**: Included in the *Comparative Administrative Law Scholarship Corner*, February 2026 edition, distributed through **Yale Journal on Regulation – Notice & Comment**. [Read online](https://www.yalejreg.com/nc/comparative-administrative-law-new-scholarship-corner-february-2026/) / [Archived PDF](curation/external-academic-listings/yalejreg-comparative-administrative-law-new-scholarship-corner-february-2026.pdf) [(See external academic listings)](#index3-5)
+
 
 ### El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID
 - **Translated title**: The Impact of Kubernetes and GitOps Adoption on Change Governance: An analysis from the post-COVID paradigm

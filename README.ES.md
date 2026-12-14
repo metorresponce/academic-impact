@@ -244,7 +244,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/c8qKPoq8LlQMyjC)
 - **Vídeo complementario**: [Ver en YouTube](https://youtu.be/kmcBfIewVN4) / [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17873281/TorresPonce_2024_Thousand-Click-Bureaucracy_Explanatory-Video.mp4)
-- **Listado académico externo**: Incluido en el *Comparative Administrative Law Scholarship Corner*, edición de febrero de 2026, difundido a través de **Yale Journal on Regulation – Notice & Comment**. [Leer online](https://www.yalejreg.com/nc/comparative-administrative-law-new-scholarship-corner-february-2026/) / [PDF archivado](curation/external-academic-listings/yalejreg-comparative-administrative-law-new-scholarship-corner-february-2026.pdf) [(Ver listados académicos externos)](#indice3-5)
+
 
 ### El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID
 - **Autor**: Mariano Enrique Torres Ponce
