@@ -112,7 +112,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **ISSN**: 1666-1680
 - **Licencia**: CC BY 4.0 – © 2025 Ciencia y Técnica Administrativa (CyTA)
 - **Idioma**: Español
-- **Resumen**: Analiza el impacto de la IA generativa en autoría, originalidad y fijación, mediante una revisión comparada de marcos normativos y casos relevantes.
+- **Resumen**: Examina la autoría y la titularidad en las obras asistidas por IA, analizando estándares jurídicos comparados y la transición desde la creatividad humana hacia la coautoría algorítmica.
 - **DOI**: [10.5281/zenodo.17575998](https://doi.org/10.5281/zenodo.17575998)
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=240302)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17575998)
