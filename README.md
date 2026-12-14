@@ -177,7 +177,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/Bx85Tzg-ivNQR1p)
 
 ### Detecting Is Not Understanding: Functional, audiovisual, and legal analysis of the algorithmic mediation of human movement
-
 - **Authors**: Mariano Enrique Torres Ponce; Pablo Daniel Moncho; Romina Alejandra Torres; Sandra Susana Arroyo Giuliani
 - **Date**: 2026-02-02
 - **License**: CC BY-NC-ND 4.0 – © 2026 Mariano Enrique Torres Ponce, Pablo Daniel Moncho, Romina Alejandra Torres & Sandra Susana Arroyo Giuliani
@@ -190,7 +189,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/AD3ri9bsK8ifFJs)
 
 ### Cloud-Native Resilience: DevOps and DORA in financial services
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2025-09-17
 - **License**: CC BY-NC-ND 4.0 – © 2025 Mariano Enrique Torres Ponce
@@ -204,7 +202,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Watch on YouTube](https://youtu.be/oBbaKEvnpPA) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17423551/TorresPonce_2025_Cloud-Native-Resilience-DevOps-DORA_Explanatory-Video.mp4)
 
 ### Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2025-05-21
 - **License**: CC BY-NC-ND 4.0 – © 2025 Mariano Enrique Torres Ponce
@@ -218,7 +215,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17479259/TorresPonce_2025_Open-Source-Under-the-Cyber-Resilience-Act_Explanatory-Video.mp4)
 
 ### Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
-
 - **Authors**: Mariano Enrique Torres Ponce; María Noel Arana
 - **Date**: 2024-12-20
 - **License**: CC BY-NC-ND 4.0 – © 2024 Mariano Enrique Torres Ponce & María Noel Arana
@@ -232,7 +228,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17344639/TorresPonce_Arana_2024_AI-in-US-Healthcare_Explanatory-Video.mp4)
 
 ### Propiedad en Transición: SaaS y el nuevo régimen de acceso digital
-
 - **Translated title**: Property in Transition: SaaS and the new regime of digital access
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2024-07-24
@@ -246,7 +241,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/CeaV4GJJE31fpxA)
 
 ### The Thousand-Click Bureaucracy: The erosion of due process in digital administration
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2024-03-14
 - **License**: CC BY-NC-ND 4.0 – © 2024 Mariano Enrique Torres Ponce
@@ -258,10 +252,8 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/uz2V7q45gTUnt1k)
 - **Supplementary video**: [Watch on YouTube](https://youtu.be/kmcBfIewVN4) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17873281/TorresPonce_2024_Thousand-Click-Bureaucracy_Explanatory-Video.mp4)
-- **External academic listing**: Included in the *Comparative Administrative Law Scholarship Corner*, February 2026 edition, disseminated through **Yale Journal on Regulation – Notice & Comment**. [Read online](https://www.yalejreg.com/nc/comparative-administrative-law-new-scholarship-corner-february-2026/) / [Archived PDF](curation/external-academic-listings/yalejreg-comparative-administrative-law-new-scholarship-corner-february-2026.pdf) [(See External Academic Listings)](#index3-5)
 
 ### El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID
-
 - **Translated title**: The Impact of Kubernetes and GitOps Adoption on Change Governance: An analysis from the post-COVID paradigm
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2023-12-15
@@ -275,7 +267,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/nuYUqB1u5xEnzVg)
 
 ### Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter
-
 - **Authors**: María Noel Arana; Mariano Enrique Torres Ponce; Sandra Susana Arroyo Giuliani
 - **Date**: 2023-07-20
 - **License**: CC BY-NC-ND 4.0 – © 2023 María Noel Arana, Mariano Enrique Torres Ponce & Sandra Susana Arroyo Giuliani
@@ -289,7 +280,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.18208838/TorresPonce_Arana_ArroyoGiuliani_2023_Overdiagnosis-Information-Overload_Explanatory-Video.mp4)
 
 ### SRE in the Law of Technological Risk: Reliability and responsibility
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2023-02-07
 - **License**: CC BY-NC-ND 4.0 – © 2023 Mariano Enrique Torres Ponce
@@ -303,7 +293,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17363577/TorresPonce_2023_SRE-Law-Technological-Risk_Explanatory-Video.mp4)
 
 ### Football and the Architecture of Global Justice: Lex sportiva, technology and the rise of transnational governance
-
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2022-11-18
 - **License**: CC BY-NC-ND 4.0 – © 2022 Mariano Enrique Torres Ponce
@@ -316,7 +305,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/IcawV4W625kAd_o)
 
 ### Del Panóptico al Datapoint: Vigilancia y control por arquitectura
-
 - **Translated title**: From the Panopticon to the Datapoint: Surveillance and control by design
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2022-03-10
@@ -330,7 +318,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/TooNB8WWHj-awee)
 
 ### Digital Medicine in Health Emergencies: Redefining clinical and legal responsibility
-
 - **Authors**: María Noel Arana; Mariano Enrique Torres Ponce
 - **Date**: 2021-11-23
 - **License**: CC BY-NC-ND 4.0 – © 2021 María Noel Arana & Mariano Enrique Torres Ponce
@@ -344,7 +331,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17506876/TorresPonce_Arana_2021_Digital-Medicine-in-Health-Emergencies_Explanatory-Video.mp4)
 
 ### Contratos Informáticos en Argentina: Continuidad operativa, depósito de código fuente y servicios de infraestructura
-
 - **Translated title**: IT Contracting in Argentina: Business continuity, source code escrow and infrastructure provision
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2019-08-07
@@ -358,7 +344,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/rJ1a8Tu5f6XB9Es)
 
 ### Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida
-
 - **Translated title**: Institutional Responsibility in Information Security: Documentary evidence and due diligence
 - **Author**: Mariano Enrique Torres Ponce
 - **Date**: 2019-04-10
@@ -375,7 +360,6 @@ The publication strategy prioritizes established academic repositories and prese
 ## Group Publications with Academic Internal Review (No Direct Authorship)<a id="index2-5"></a>
 
 ### Child Health and Functional Well-Being in Changing Social Contexts
-
 - **Authors**: María Noel Arana; Romina Alejandra Torres; Sandra Susana Arroyo Giuliani
 - **Date**: 2023-01-12
 - **License**: CC BY-NC-ND 4.0 – © 2023 María Noel Arana, Romina Alejandra Torres & Sandra Susana Arroyo Giuliani
@@ -419,7 +403,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Judicial Decisions (as Cited Work)<a id="index3-6"></a>
 
 ### Constitutional Action 104/2024 (Acción de inconstitucionalidad 104/2024)
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Court**: Supreme Court of Justice of the Nation (SCJN), Plenary Chamber
 - **Case**: Constitutional Action 104/2024
@@ -438,7 +421,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 ## Book Chapters (as Cited Work)<a id="index4"></a>
 
 ### Derecho y Nuevas Tecnologías
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Editor**: Gonzalo Ana Dobratinich (dir.)
 - **Type**: Collective volume
@@ -652,10 +634,9 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Cited as**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
 - **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1). https://doi.org/10.5281/zenodo.17508689*
 - **Citation context**: In Section II.2, the authors adapt Torres Ponce’s explanation that applied AI can be developed to perform one or more specific tasks, illustrated by real-time text translation and a chatbot answering questions about concrete information. This is a citation in a civil society network report, not a journal article or a judicial decision.
-- **Country**: Mexico (SEHLAC México)
+- **Country**: Mexico
 
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
-
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: María Patrizia Domingues Villarroel
 - **Publisher**: ElDerecho – Lefebvre
@@ -669,7 +650,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Country**: Spain
 
 ### La prueba de inspección ocular virtual
-
 - **Cited work**: *Informática Forense: El camino de la evidencia digital*
 - **Author**: María G. Pérez Llano
 - **Professional position**: Judge of the Civil, Commercial, Labour, Family and Minors, and Mining Court of Appeals of the Province of Catamarca, Argentina.
