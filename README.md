@@ -412,7 +412,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Subject**: Challenge to Article 20 Bis of the Criminal Code for the State of Quintana Roo, concerning the use of artificial intelligence as a tool or means to commit criminal acts.
 - **Language**: Spanish
 - **Official listing**: [Suprema Corte de Justicia de la Nación](https://bj.scjn.gob.mx/documento/sentencias_pub/232705)
-- **Citation location**: Footnote 26, paragraph 49, section VI.2, "Contextualization and evolution of artificial intelligence," printed p. 19 of the judgment (PDF p. 21).
 - **Citation evidence (PDF extract)**: [Download](citations/2025-scjn-mexico-accion-inconstitucionalidad-104-2024-citation-extract.pdf)
 - **Cited as**: *TORRES, M., "Derechos y desafíos de la Inteligencia Artificial", en Ciencia y Técnica Administrativa. Informes Científicos y Técnicos [online]. Available at: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294454 [last accessed: 29 October 2024].*
 - **Country**: Mexico
@@ -449,7 +448,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [LATAM Revista Latinoamericana de Ciencias Sociales y Humanidades](https://revistalatam.redilat.org/index.php/lt/article/view/inteligencia-artificial-derechos-humanos-entorno-digital)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-macias-pita-human-rights-ai-citation-extract.pdf)
 - **Cited as**: *Torres, M. (2021). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Country**: Paraguay
 
 ### الذكاء الاصطناعي في القطاع العام: بين ضمان التحول الرقمي وحماية الحقوق الدستورية
@@ -464,7 +462,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [International Articles Journal](https://iaj.ma/wp-content/uploads/2025/08/2-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A8%D9%8A%D9%86-%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9.pdf)
 - **Citation evidence (full issue PDF, external)**: [Download](https://iaj.ma/wp-content/uploads/2025/08/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-5-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.pdf)
 - **Cited as**: *Torres, M. (2019). Derechos y desafíos de la inteligencia artificial.*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Country**: Morocco
 
 ### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
@@ -479,7 +476,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [FCU Publications](https://revistas.fcu.edu.uy/index.php/informaticayderecho/article/view/3046)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-deteccion-delitos-extract.pdf)
 - **Cited as**: *TORRES, Mariano E., Derechos y desafíos de la Inteligencia Artificial (2019).*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Country**: Uruguay
 
 ### Garantías Procesales Penales en la Evidencia Digital
@@ -494,7 +490,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [AMag Publications](https://revistas.amag.edu.pe/index.php/amag/issue/view/6)
 - **Citation evidence (PDF extract)**: [Download](citations/2021-garantias-procesales-extract.pdf)
 - **Cited as**: *Torres, M. (2020). Informática forense y el camino de la Evidencia digital. Ciencia y Técnica Administrativa.*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2020). Informática forense: El camino de la evidencia digital. Ciencia y Técnica Administrativa, 19(1).*
 - **Country**: Peru
 
 ### From Code to Strategy: A Senior Technical Manager's Journey in Cloud Native Banking Systems
@@ -508,7 +503,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [International Journal SSRP](https://internationaljournalssrp.org/index.php/ijcsei/article/view/215/145)
 - **Citation evidence (PDF extract)**: [Download](citations/2026-from-code-to-strategy-extract.pdf)
 - **Cited as**: *Torres Ponce, Mariano Enrique. "Cloud-Native Resilience and DORA Compliance: A DevOps Implementation Framework for Financial Services." Available at SSRN 5541800 (2025).*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2025). Cloud-Native Resilience: DevOps and DORA in financial services. SSRN. https://doi.org/10.2139/ssrn.5497878*
 - **Country**: International
 
 ### Failure Prevention and Recovery Techniques in Cloud-Based Systems
@@ -554,7 +548,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Universidad de Córdoba – Helvia Institutional Repository](https://helvia.uco.es/bitstream/handle/10396/32648/2025000003055.pdf?sequence=1)
 - **Citation evidence (PDF extract)**: [Download](citations/2025-almache-ia-derecho-ddhh-extract.pdf)
 - **Cited as**: *Torres, M. (2019). Derechos y desafíos de la Inteligencia Artificial. Buenos Aires: Ciencia y Técnica Administrativa Informes Científicos y Técnicos.*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Citation context**: The thesis relies repeatedly on Torres (2019) across its analysis of autonomous weapons, classifications of AI and robots, civil responsibility, AI ethics, technological regulation and employment impacts. It also includes a table explicitly prepared from Torres (2019).
 - **Country**: Spain
 
@@ -569,7 +562,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Repositorio UNAM de la Dirección General de Bibliotecas (RU-DGB)](https://ru.dgb.unam.mx/server/api/core/bitstreams/2369db04-0a30-4e67-a103-f98be21324ef/content)
 - **Citation evidence (PDF extract)**: [Download](citations/2023-ia-ddhh-extract.pdf)
 - **Cited as**: *MARIANO TORRES, Enrique, Derechos y desafíos de la Inteligencia Artificial*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Country**: Mexico
 
 ### Sesgos en la aplicación de IA en el proceso de Selección de Personal
@@ -583,7 +575,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Universidad de San Andrés – Institutional Repository](https://dspaceapi.live.udesa.edu.ar/server/api/core/bitstreams/495d9187-6099-43ab-9ac7-fb6f018fc5e5/content)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-riggio-ia-seleccion-personal-extract.pdf)
 - **Cited as**: *Torres, M. E. (2019). Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires.*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Citation context**: The thesis cites Torres (2019) in its conceptual framework to explain the predominant learning methods in artificial intelligence, specifically machine learning and deep learning. The work is also included in the final bibliography.
 - **Country**: Argentina
 
@@ -598,7 +589,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Repositorio Institucional (RIULL)](https://riull.ull.es/xmlui/handle/915/25652)
 - **Citation evidence (PDF extract)**: [Download](citations/2021-responsabilidad-civil-extract.pdf)
 - **Cited as**: *ENRIQUE TORRES MARIANO, "Derechos y desafíos de la Inteligencia Artificial"*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Country**: Spain
 
 ### What Is The Ethical Use Of AI In Healthcare
@@ -612,7 +602,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [Bartleby Research](https://www.bartleby.com/essay/What-Is-The-Ethical-Use-Of-AI-1FA1064E87602B0C)
 - **Citation evidence (screenshot)**: [View image](citations/2026-01-26_bartleby_ethical_use_ai_healthcare_citation.png)
 - **Cited as**: *Enrique, Mariano, and Maria Noel Arana. "Artificial Intelligence in U.S. Healthcare: Legal Framework, Liability, and Ethical Challenges with Special Focus on Pediatric Care." SSRN Electronic Journal, RELX Group (Netherlands)*
-- **Correct citation (recommended)**: *Torres Ponce, M. E., & Arana, M. N. (2024). Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on pediatric care. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.5468846*
 - **Citation context**: The SSRN reference is visible in the public bibliography section; the full content is behind a paywall.
 - **Country**: Not specified
 
@@ -631,9 +620,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Official listing**: [SEHLAC](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Source document (PDF)**: [Open original PDF](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
 - **Citation evidence (PDF extract)**: [Download](citations/2020-sehlac-armas-autonomas-derechos-humanos-extract.pdf)
-- **Citation location**: Section II.2 (“Weak and strong artificial intelligence”), printed p. 13 (callout 12); footnote 12, PDF pp. 31–32 (the source URL continues on p. 32).
 - **Cited as**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1). https://doi.org/10.5281/zenodo.17508689*
 - **Citation context**: In Section II.2, the authors adapt Torres Ponce’s explanation that applied AI can be developed to perform one or more specific tasks, illustrated by real-time text translation and a chatbot answering questions about concrete information. This is a citation in a civil society network report, not a journal article or a judicial decision.
 - **Country**: Mexico
 
@@ -646,7 +633,6 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Spanish
 - **Official listing**: [ElDerecho – Lefebvre](https://elderecho.com/responsabilidad-civil-derivada-uso-inteligencia-artificial)
 - **Cited as**: *ENRIQUE TORRES MARIANO, "Derechos y desafíos de la Inteligencia Artificial"*
-- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1).*
 - **Note**: Professional adaptation of the undergraduate thesis *"La responsabilidad civil derivada del uso de la inteligencia artificial"* (Universidad de La Laguna, 2021, RIULL).
 - **Country**: Spain
 
@@ -660,9 +646,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Spanish
 - **Source document (PDF)**: [Read original PDF](https://www.delalenga.com.ar/wp-content/uploads/2022/09/LA-PRUEBA-DE-INSPECCION-OCULAR-VIRTUAL.pdf)
 - **Citation evidence (PDF extract)**: [Download](citations/2022-perez-llano-prueba-inspeccion-ocular-virtual-extract.pdf)
-- **Citation location**: Footnote 4, Section III (“Some Issues Relating to Evidentiary Assessment”), page 2 of the PDF.
 - **Cited as**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital,” Ciencia y Técnica Administrativa (CyTA), 8 November 2020.*
-- **Recommended citation**: *Torres Ponce, M. E. (2020). Informática forense: El camino de la evidencia digital. Ciencia y Técnica Administrativa, 19(1). https://doi.org/10.5281/zenodo.17508884*
 - **Citation context**: The author cites Torres Ponce’s 2020 work in her discussion of chain of custody, describing it as a detailed record of the movement of evidence, the activities performed, the persons responsible, and the evidence’s condition at each stage. The passage connects this documentation with the identity, integrity, preservation, and continuity of digital evidence throughout the evidentiary process.
 - **Country**: Argentina
 
