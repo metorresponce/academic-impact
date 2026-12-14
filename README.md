@@ -638,6 +638,22 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 
 ## Professional & Legal Media<a id="index7"></a>
 
+### Armas Autónomas: es cuestión de derechos humanos, no de tecnología... y esto es lo que debes saber
+
+- **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
+- **Authors**: Wanda Muñoz; Ingrid Sada
+- **Publisher/organization**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
+- **Type**: Civil society network report
+- **Date**: 2020 (official SEHLAC listing)
+- **Language**: Spanish
+- **Official listing**: [Read online](https://sehlac.org/armas-letales-aut%C3%B3nomas)
+- **Source document (PDF)**: [Open original PDF](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
+- **Citation location**: Section II.2 (“Weak and strong artificial intelligence”), printed p. 13 (callout 12); footnote 12, PDF pp. 31–32 (the source URL continues on p. 32).
+- **Cited as**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
+- **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1). https://doi.org/10.5281/zenodo.17508689*
+- **Citation context**: In Section II.2, the authors adapt Torres Ponce’s explanation that applied AI can be developed to perform one or more specific tasks, illustrated by real-time text translation and a chatbot answering questions about concrete information. This is a citation in a civil society network report, not a journal article or a judicial decision.
+- **Country**: Mexico (SEHLAC México)
+
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
 
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial

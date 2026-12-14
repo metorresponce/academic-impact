@@ -640,6 +640,22 @@ Para consultar los registros completos y actualizados de distribución editorial
 
 ## Medios jurídicos y profesionales<a id="indice7"></a>
 
+### Armas Autónomas: es cuestión de derechos humanos, no de tecnología... y esto es lo que debes saber
+
+- **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
+- **Autoras**: Wanda Muñoz; Ingrid Sada
+- **Organización editora**: SEHLAC — Seguridad Humana en Latinoamérica y el Caribe
+- **Tipo**: Informe de una red de la sociedad civil
+- **Fecha**: 2020 (ficha oficial de SEHLAC)
+- **Idioma**: Español
+- **Enlace oficial**: [Leer online](https://sehlac.org/armas-letales-aut%C3%B3nomas)
+- **Documento fuente (PDF)**: [Abrir PDF original](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
+- **Ubicación de la cita**: Sección II.2 («Inteligencia artificial débil e inteligencia artificial fuerte»), p. impresa 13 (llamada 12); nota 12, pp. 31–32 del PDF (el enlace de la fuente continúa en p. 32).
+- **Citado como**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
+- **Cita correcta (recomendada)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1). https://doi.org/10.5281/zenodo.17508689*
+- **Contexto de la citación**: En la sección II.2, las autoras adaptan la explicación de Torres Ponce sobre cómo la IA aplicada puede desarrollarse para realizar una o varias tareas específicas, con ejemplos como la traducción de texto en tiempo real y un chatbot que responde preguntas sobre información concreta. Se trata de una cita en un informe de una red de la sociedad civil, no de un artículo de revista ni de una resolución judicial.
+- **País**: México (SEHLAC México)
+
 ### La Responsabilidad Civil Derivada del Uso de Inteligencia Artificial
 
 - **Obra citada**: Derechos y Desafíos de la Inteligencia Artificial
