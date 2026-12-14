@@ -630,6 +630,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Language**: Spanish
 - **Official listing**: [Read online](https://sehlac.org/armas-letales-aut%C3%B3nomas)
 - **Source document (PDF)**: [Open original PDF](https://img1.wsimg.com/blobby/go/98c6dc90-096f-4389-9309-f1a33c0cad73/downloads/SEHLAC%20AWS%20a%20question%20of%20human%20rights.pdf?ver=1747173925755)
+- **Citation evidence (PDF extract)**: [Download](citations/2020-sehlac-armas-autonomas-derechos-humanos-extract.pdf)
 - **Citation location**: Section II.2 (“Weak and strong artificial intelligence”), printed p. 13 (callout 12); footnote 12, PDF pp. 31–32 (the source URL continues on p. 32).
 - **Cited as**: *12. Adaptado de TORRES, M. (2019) Derechos y desafíos de la Inteligencia Artificial. Universidad de Buenos Aires. http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm#_Toc27294463*
 - **Correct citation (recommended)**: *Torres Ponce, M. E. (2019). Derechos y desafíos de la inteligencia artificial. Ciencia y Técnica Administrativa, 18(1). https://doi.org/10.5281/zenodo.17508689*
