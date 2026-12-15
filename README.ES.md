@@ -626,7 +626,7 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **País**: Argentina
 
 ### La protection qui hiérarchise
-- **Obra citada**: Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security (SSRN 5552760)
+- **Obra citada**: Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security
 - **Autor**: Alexandre Berge
 - **Editorial**: Élegartech
 - **Tipo**: Crónica profesional en línea
