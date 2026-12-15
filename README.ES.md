@@ -625,6 +625,17 @@ Para consultar los registros completos y actualizados de distribución editorial
 - **Citado como**: *Torres, Mariano E., “Informática forense: el camino de la evidencia digital”, Ciencia y Técnica Administrativa (CyTA), 8 de noviembre de 2020.*
 - **País**: Argentina
 
+### La protection qui hiérarchise
+- **Obra citada**: Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security (SSRN 5552760)
+- **Autor**: Alexandre Berge
+- **Editorial**: Élegartech
+- **Tipo**: Crónica profesional en línea
+- **Fecha**: 2026-04-16
+- **Idioma**: Francés
+- **Enlace oficial**: [Élegartech](https://elegartech.fr/articles/la-protection-qui-hierarchise#sources-7)
+- **Citado como**: *Torres Ponce, M. E. (2025), « Open Source Under the Cyber Resilience Act : Compliance automation and governance models for sustainable security », SSRN : https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552760*
+- **País**: Francia
+
 ---
 
 ## Menciones en prensa<a id="indice8"></a>
