@@ -455,7 +455,7 @@ For complete and up-to-date distribution records, see the SSRN Author Pages (IDs
 - **Cited as**: *Torres, M. (2019). Derechos y desafíos de la inteligencia artificial. Disponible en: http://www.cyta.com.ar/biblioteca/bddoc/bdlibros/derechos_ia/derechos_ia_torres.htm.*
 - **Country**: Morocco
 
-### La Aplicación de Técnicas de Investigación en la Detección y Persecución de Delitos Económicos
+### ¿Un abogado/a digital o un/una cyber jurista? Los chatbots en el sector legal: del dilema a la realidad
 - **Cited work**: Derechos y Desafíos de la Inteligencia Artificial
 - **Author**: José Heriberto García Peña
 - **Publisher**: Fundación de Cultura Universitaria
