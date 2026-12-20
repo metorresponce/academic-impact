@@ -62,7 +62,7 @@ The publication strategy prioritizes established academic repositories and prese
 ### Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital
 - **Translated title**: Evidence Not Produced for Proof: Technical records, automation, and the limits of digital evidence
 - **Author**: Mariano Enrique Torres Ponce
-- **Date**: 2026-11
+- **Date**: 2026-11-09
 - **Publisher**: Universitat Oberta de Catalunya (UOC)
 - **Published in**: IDP. Revista de Internet, Derecho y Política, No. 46 (2026)
 - **ISSN**: 1699-8154
