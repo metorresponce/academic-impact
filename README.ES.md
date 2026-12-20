@@ -61,7 +61,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 
 ### Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital
 - **Autor**: Mariano Enrique Torres Ponce
-- **Fecha**: 2026-11
+- **Fecha**: 2026-11-09
 - **Editorial**: Universitat Oberta de Catalunya (UOC)
 - **Publicado en**: IDP. Revista de Internet, Derecho y Política, N.º 46 (2026)
 - **ISSN**: 1699-8154
