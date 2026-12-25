@@ -51,3 +51,10 @@ Se contrastó el contenido textual de ambas presentaciones con el PDF y se revis
 Los borradores se conservan sin cambios en su carpeta de prepublicación. Se basaban en el resumen y no en el PDF definitivo; no corresponden a enlaces finales. Sus metadatos íntegros se registran en prepublication_presentations. El DOI de la publicación definitiva es el indicado arriba, no el identificador de prepublicación que aparecía en las portadas previas.
 
 Resultado: 22 artículos publicados, 44 diseños V7 enlazados, dos borradores históricos preservados, sin alterar los demás registros bibliográficos.
+
+## Verificación posterior a la actualización de GitHub
+
+- El 26 de diciembre de 2026 se abrió el README principal renderizado de GitHub y se pulsó el enlace del artículo: el visor inglés cargó correctamente con 12 páginas y el ID DAHexzuP7K8.
+- Se repitió la prueba desde README.ES.md renderizado: el visor español cargó con 12 páginas y el ID DAHex5W80rM.
+- Ambas pruebas usaron la sesión Canva autenticada; no constituyen una prueba de navegación anónima.
+- El workflow de GitHub Actions `Validate academic Canva registry` finalizó correctamente para el commit `871335700c6c5ea6e37d7262df0f7ce903059ed3` (run 51863402138). La validación estática no acredita acceso anónimo.
