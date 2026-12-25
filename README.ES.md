@@ -86,7 +86,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=250203)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18237585)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_From-Panopticon-Datapoint.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/gmCKYmr6dGYmrN0)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ktxgxlz2jz6a5up)
 
 ### Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas
 - **Autor**: Mariano Enrique Torres Ponce
@@ -101,7 +101,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=240402)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17575262)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Evidencia-Digital-Cloud-Native.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/ABM-6Nm-GNuu03L)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/4idj3w0trjri3p8)
 - **Material complementario**: [Demo interactiva: registro de auditoría encadenado por hash con descarga de un paquete reproducible en JSON](https://metorresponce.github.io/academic-impact/demos/cloud-native-evidence-pages-demo/)
 
 ### Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo
@@ -117,7 +117,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=240302)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17575998)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Creaciones-con-IA-y-Titularidad.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/RKfH8puppRH8_g_)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/x1n1mmolzc1k18d)
 
 ### Informática Forense: El camino de la evidencia digital
 - **Autor**: Mariano Enrique Torres Ponce
@@ -132,7 +132,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/biblioteca/bddoc/bdlibros/informatica_forence.htm)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17508884)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Informatica-Forense-Evidencia-Digital.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/3j8pt6Poc8bxKUb)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/86aj4ki6uyznu26)
 
 ### Derechos y Desafíos de la Inteligencia Artificial
 - **Autor**: Mariano Enrique Torres Ponce
@@ -146,7 +146,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **DOI**: [10.5281/zenodo.17508689](https://doi.org/10.5281/zenodo.17508689)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17508689)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Derechos-y-Desafios-de-la-IA.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/eNM0t_OaAcVHuzM)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/xdclwbsda2gtaa7)
 - **Vídeo complementario**: [Ver en YouTube](https://youtu.be/-ZJk3SwtEu0) / [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17508689/TorresPonce_2019_Derechos-y-Desafios-de-la-IA_Explanatory-Video.mp4)
 
 ---
@@ -162,7 +162,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **DOI**: [10.5281/zenodo.17297095](https://doi.org/10.5281/zenodo.17297095)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17297095)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_ArroyoGiuliani_IA-Salud-Mental.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/lF5dag8LYHGJ4n_)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/gfc562qkk1tubur)
 
 ### Detecting Is Not Understanding: Functional, audiovisual, and legal analysis of the algorithmic mediation of human movement
 - **Título traducido**: Detectar no es comprender: Análisis funcional, audiovisual y jurídico de la mediación algorítmica del movimiento humano
@@ -175,7 +175,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6168410) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6168410)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18463145)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/CB92MbtQNIRldTU)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/isdikfc4f2fupqp)
 
 ### Cloud-Native Resilience: DevOps and DORA in financial services
 - **Título traducido**: Resiliencia cloud-native: DevOps y DORA en servicios financieros
@@ -188,7 +188,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497878) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5497878) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17423551)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Cloud-Native-Resilience-DevOps-DORA.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/xw5Vwd2fAfqDsdU)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/k2bxmfb6pa6tayc)
 - **Vídeo complementario**: [Ver en YouTube](https://youtu.be/oBbaKEvnpPA) / [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17423551/TorresPonce_2025_Cloud-Native-Resilience-DevOps-DORA_Explanatory-Video.mp4)
 
 ### Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security
@@ -202,7 +202,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5552760) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5552760) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17479259)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Open-Source-Under-the-Cyber-Resilience-Act.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/eTJoDVZzmomzgTc)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/9w8hvo82cg07261)
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17479259/TorresPonce_2025_Open-Source-Under-the-Cyber-Resilience-Act_Explanatory-Video.mp4)
 
 ### Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
@@ -216,7 +216,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5468846) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5468846) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17344639)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_AI-in-US-Healthcare.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/Ptz2Jj_OZspP_6W)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/bbd0670drwy6eus)
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17344639/TorresPonce_Arana_2024_AI-in-US-Healthcare_Explanatory-Video.mp4)
 
 ### Propiedad en Transición: SaaS y el nuevo régimen de acceso digital
@@ -229,7 +229,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5687822) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5687822)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17278111)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Propiedad-en-Transicion.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/ljoP01ncD11TakK)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ytt58mbwycuasq1)
 
 ### The Thousand-Click Bureaucracy: The erosion of due process in digital administration
 - **Título traducido**: La burocracia de los mil clics: La erosión del debido proceso en la administración digital
@@ -242,7 +242,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5895782) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5895782) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17873281)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/c8qKPoq8LlQMyjC)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ntttq0gj4mpr3yu)
 - **Vídeo complementario**: [Ver en YouTube](https://youtu.be/kmcBfIewVN4) / [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17873281/TorresPonce_2024_Thousand-Click-Bureaucracy_Explanatory-Video.mp4)
 
 
@@ -256,7 +256,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5603512) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5603512)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17350239)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Kubernetes-GitOps-Gobernanza.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/BSjbWOE8yuUuunt)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ed01awsnkyd8fi3)
 
 ### Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter
 - **Título traducido**: Sobrediagnóstico por saturación informativa: Autodiagnóstico, ansiedad en salud y la consulta clínica como encuentro de validación
@@ -269,7 +269,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6056414) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6056414) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18208838)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/mSsMStlLvKuiu5T)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/b7ki8b8q5hwki05)
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.18208838/TorresPonce_Arana_ArroyoGiuliani_2023_Overdiagnosis-Information-Overload_Explanatory-Video.mp4)
 
 ### SRE in the Law of Technological Risk: Reliability and responsibility
@@ -283,7 +283,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5613230) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5613230)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17363577)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_SRE-Law-Technological-Risk.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/qQwhXKxSLr7h_qk)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/2jvffgiq46qbtab)
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17363577/TorresPonce_2023_SRE-Law-Technological-Risk_Explanatory-Video.mp4)
 
 ### Football and the Architecture of Global Justice: Lex sportiva, technology and the rise of transnational governance
@@ -297,7 +297,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5756542) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5756542) [(Ver distribución en eJournals)](#indice3)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17625619)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Football-Architecture-of-Global-Justice.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/Cv0Paa09bwvrjht)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/bbwn61i51bsu9mj)
 
 ### Del Panóptico al Datapoint: Vigilancia y control por arquitectura
 - **Autor**: Mariano Enrique Torres Ponce
@@ -309,7 +309,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5788802)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17438436)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Del-Panoptico-al-Datapoint.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/tN2OvAlOqn0ahMy)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/jbcwagwud5dy633)
 
 ### Digital Medicine in Health Emergencies: Redefining clinical and legal responsibility
 - **Título traducido**: Medicina digital en emergencias sanitarias: Redefinición de la responsabilidad clínica y jurídica
@@ -322,7 +322,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5695082) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5695082)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17506876)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Arana_Digital-Medicine-in-Health-Emergencies.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/E6RP9zqv9_vNs03)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/rwd8psi1u2sst2z)
 - **Vídeo complementario**: [Copia de preservación en Internet Archive](https://archive.org/download/zenodo.17506876/TorresPonce_Arana_2021_Digital-Medicine-in-Health-Emergencies_Explanatory-Video.mp4)
 
 ### Contratos Informáticos en Argentina: Continuidad operativa, depósito de código fuente y servicios de infraestructura
@@ -335,7 +335,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5877403) / [DOI de SSRN](https://doi.org/10.2139/ssrn.5877403)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17783388)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Contratos-Informaticos-Argentina.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/UhU2j7MhBMMDvdc)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/urdkwamvghdnfts)
 
 ### Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida
 - **Autor**: Mariano Enrique Torres Ponce
@@ -346,7 +346,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **DOI**: [10.5281/zenodo.17735815](https://doi.org/10.5281/zenodo.17735815)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17735815)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/TorresPonce_Responsabilidad-Seguridad-Informacion.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/iFaGd7yG7TypuOE)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/9ypttxcen5mr8e6)
 
 ---
 
@@ -363,7 +363,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Versión en SSRN**: [Registro en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6434180) / [DOI de SSRN](https://doi.org/10.2139/ssrn.6434180)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18528025)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](open-access/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/g0-GtgAc3vTUfQb)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/c0jsnekxgab4k7o)
 - **Rol**: Revisión académica interna y validación conceptual previa a la publicación.
 
 ---
