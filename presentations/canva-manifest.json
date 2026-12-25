@@ -8,16 +8,17 @@
   "active_folder": "https://www.canva.com/folder/FAHZU2lpzH4",
   "archive_folder": "https://www.canva.com/folder/FAHZbJhTDig",
   "prepublication_folder": "https://www.canva.com/folder/FAHZbIybvpc",
-  "access_policy": "On 2026-12-25 all 42 V7 Canva designs were configured or confirmed as Anyone with the link / View. Each V7 was then given a Canva Public view link; Canva explicitly marked each link Public and viewable by anyone with the link. All 42 shortlinks were resolved through Canva and match the original design ID and /view destination. The Burocracia ES link additionally opened the 12-slide viewer in the authenticated session; the Burocracia EN link opened its 12-slide viewer directly from the rendered root GitHub README in the same authenticated Canva session. Both README URLs and the manifest were updated. Independent anonymous browser opening remains unverified; historical 2026-11-01 login observations apply to the replaced URLs and remain in access_verification. The two prepublication-derived presentations, designs, historical materials and bibliographic metadata were preserved.",
+  "access_policy": "On 2026-12-25 all 42 V7 Canva designs were configured or confirmed as Anyone with the link / View. Each V7 was then given a Canva Public view link; Canva explicitly marked each link Public and viewable by anyone with the link. All 42 shortlinks were resolved through Canva and match the original design ID and /view destination. The Burocracia ES link additionally opened the 12-slide viewer in the authenticated session; the Burocracia EN link opened its 12-slide viewer directly from the rendered root GitHub README in the same authenticated Canva session. Both README URLs and the manifest were updated. Independent anonymous browser opening remains unverified; historical 2026-11-01 login observations apply to the replaced URLs and remain in access_verification. The two prepublication-derived presentations, designs, historical materials and bibliographic metadata were preserved. On 2026-12-26 the IDP article (DOI 10.7238/idp.v0i46.980000005517) received two new 12-slide definitive V7 designs based on its published full text; the previous two designs remain preserved as prepublication drafts. Both new public-view links were confirmed Public by Canva, resolved to the matching /view destination, and opened in the authenticated viewer. The current 44 V7 presentations cover 22 published articles. Independent anonymous opening remains unverified.",
   "articles_count": 22,
-  "reviewed_full_text_articles": 21,
+  "reviewed_full_text_articles": 22,
   "notes": [
     "Always pair ES presentation with README.ES.md and EN presentation with README.md, irrespective of source article language.",
     "Keep all authors intact. Academic review is not authorship.",
     "Do not delete historical Canva versions.",
     "Distinguish Canva-confirmed public view link and verified design resolution from independent anonymous-browser opening; do not claim independent anonymous access without testing.",
     "V7 cover: full literal original title first, full translation into the other language below, explanatory note identifying language of original and of each presentation, plus reference to alternative edition.",
-    "Author order for IA en Salud Mental, Digital Medicine, and Overdiagnosis checked against PDFs and aligned in the README files."
+    "Author order for IA en Salud Mental, Digital Medicine, and Overdiagnosis checked against PDFs and aligned in the README files.",
+    "2026-12-26: both IDP V7 editions are definitive; prior 10-slide prepublication designs and their metadata are preserved under prepublication_presentations and are not linked by the README files."
   ],
   "records": [
     {
@@ -28,6 +29,68 @@
       "relation_to_marianos_work": "author",
       "source_pdf": "papers/TorresPonce_Evidencia-No-Producida-Para-Probar.pdf",
       "presentations": {
+        "es": {
+          "canva_design_id": "DAHex5W80rM",
+          "readme": "README.ES.md",
+          "link": "https://canva.link/5qof8csaojh9y75",
+          "slides": 12,
+          "public_anonymous_access": "unverified",
+          "edition_standard": "V7",
+          "original_title_first": true,
+          "opposite_language_title_below": true,
+          "presentation_language": "es",
+          "original_language_disclosed": true,
+          "alternative_language_presentation_noted": true,
+          "public_view_link_verification": {
+            "checked_on": "2026-12-26",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver_and_authenticated_browser_viewer",
+            "previous_readme_url": "https://www.canva.com/d/twJTRoTQC1LF_fT",
+            "public_view_url": "https://canva.link/5qof8csaojh9y75",
+            "resolved_view_url": "https://www.canva.com/design/DAHex5W80rM/Lt0yp5TE-uZXy3DZudcJzg/view?utm_content=DAHex5W80rM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h207fa8a948",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "authenticated_viewer_opened": true,
+            "authenticated_viewer_page_count": 12,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+          }
+        },
+        "en": {
+          "canva_design_id": "DAHexzuP7K8",
+          "readme": "README.md",
+          "link": "https://canva.link/gbc4wwvdfkedwgz",
+          "slides": 12,
+          "public_anonymous_access": "unverified",
+          "edition_standard": "V7",
+          "original_title_first": true,
+          "opposite_language_title_below": true,
+          "presentation_language": "en",
+          "original_language_disclosed": true,
+          "alternative_language_presentation_noted": true,
+          "public_view_link_verification": {
+            "checked_on": "2026-12-26",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver_and_authenticated_browser_viewer",
+            "previous_readme_url": "https://www.canva.com/d/TwyhkhaCC66LTGN",
+            "public_view_url": "https://canva.link/gbc4wwvdfkedwgz",
+            "resolved_view_url": "https://www.canva.com/design/DAHexzuP7K8/PtuLJhX9VLn-EQ5_A8aw6A/view?utm_content=DAHexzuP7K8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h486de423f5",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "authenticated_viewer_opened": true,
+            "authenticated_viewer_page_count": 12,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+          }
+        }
+      },
+      "evidence_basis": "reviewed_full_text",
+      "editorial_note": "Ediciones V7 definitivas de 12 diapositivas, creadas y contrastadas con el texto completo publicado en noviembre de 2026. Piloto de estilo visual académico inspirado en la referencia proporcionada por el autor (DAHZWdHIG9Y). Los diseños previos de 10 diapositivas se conservan como borradores históricos y no se enlazan desde los README.",
+      "title": "Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital",
+      "source_language": "es",
+      "prepublication_presentations": {
         "es": {
           "canva_design_id": "DAHZWVO166I",
           "readme": "README.ES.md",
@@ -43,10 +106,9 @@
           "public_anonymous_access": "unverified"
         }
       },
-      "evidence_basis": "readme_abstract_only",
-      "editorial_note": "Presentaciones elaboradas antes de la publicación y basadas en el resumen del README; no consta revisión de su contenido contra el texto completo publicado.",
-      "title": "Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital",
-      "source_language": "es"
+      "prepublication_evidence_basis": "readme_abstract_only",
+      "prepublication_editorial_note": "Presentaciones elaboradas antes de la publicación y basadas en el resumen del README; no consta revisión de su contenido contra el texto completo publicado.",
+      "title_display_policy": "Original full bibliographic title first; complete opposite-language translation directly below."
     },
     {
       "doi": "10.5281/zenodo.18237585",
