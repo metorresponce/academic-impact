@@ -71,7 +71,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **DOI**: [10.7238/idp.v0i46.980000005517](https://doi.org/10.7238/idp.v0i46.980000005517)
 - **Publisher record**: [Read online](https://raco.cat/index.php/IDP/article/view/980000005517)
 - **Preserved PDF (author/group copy)**: [Download PDF](papers/TorresPonce_Evidencia-No-Producida-Para-Probar.pdf)
-- **Academic presentation**: [View presentation on Canva](https://www.canva.com/d/TwyhkhaCC66LTGN)
+- **Academic presentation**: [View presentation on Canva](https://canva.link/gbc4wwvdfkedwgz)
 
 ### From the Panopticon to the Datapoint: Operational power and governance by design
 - **Author**: Mariano Enrique Torres Ponce
