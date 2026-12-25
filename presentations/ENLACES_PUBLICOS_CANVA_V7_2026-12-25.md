@@ -6,7 +6,7 @@ El titular comunicó que las URL anteriores de los README seguían sin funcionar
 
 - 42/42 diseños V7 definitivos: enlace público único, identificado en la sesión autenticada mediante el título y el ID del diseño; Canva mostró «Público» y «Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo».
 - 42/42 URL cortas resueltas mediante la herramienta oficial de Canva: cada destino corresponde a `/design/{ID}/…/view` y coincide exactamente con el ID V7 del manifiesto.
-- La presentación Burocracia ES abrió además el visor de 12 diapositivas en la sesión autenticada.
+- La presentación Burocracia ES abrió además el visor de 12 diapositivas en la sesión autenticada. Tras publicar los cambios en GitHub, se abrió el README público de la raíz del repositorio y se hizo clic en el enlace de Burocracia EN: se abrió su visor de 12 diapositivas, con DOI 10.5281/zenodo.17873281 e ID DAHZbUZ1DjI. Canva seguía autenticado.
 - **Apertura independiente sin sesión: pendiente para las 42**. La declaración de Canva sobre la visibilidad y la resolución de URL no constituyen una prueba de navegación anónima independiente. Los estados `public_anonymous_access` conservan el valor `unverified`.
 - Se sustituyen únicamente las URL de las 42 V7 en los dos README y el manifiesto. No se modifican diapositivas, versiones históricas, las dos presentaciones derivadas de la etapa de prepublicación, fuentes PDF, DOI, fechas, títulos ni autorías.
 - La verificación previa de permisos y la observación histórica de las rutas originales del 01/11/2026 quedan conservadas. La URL anterior de cada V7 también se mantiene en `public_view_link_verification.previous_readme_url`.
