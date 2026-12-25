@@ -8,14 +8,14 @@
   "active_folder": "https://www.canva.com/folder/FAHZU2lpzH4",
   "archive_folder": "https://www.canva.com/folder/FAHZbJhTDig",
   "prepublication_folder": "https://www.canva.com/folder/FAHZbIybvpc",
-  "access_policy": "On 2026-12-25 the authenticated Canva sharing dialog was checked individually for all 42 V7 designs: 38 were configured and four already had Anyone with the link / View. These settings are confirmed; anonymous opening of the existing README URLs after configuration is unverified. Historical 2026-11-01 anonymous-login observations remain under access_verification. No URLs, designs, bibliographic metadata, or the two prepublication-derived presentations were changed.",
+  "access_policy": "On 2026-12-25 all 42 V7 Canva designs were configured or confirmed as Anyone with the link / View. Each V7 was then given a Canva Public view link; Canva explicitly marked each link Public and viewable by anyone with the link. All 42 shortlinks were resolved through Canva and match the original design ID and /view destination. The Burocracia ES link additionally opened the 12-slide viewer in the authenticated session. Both README URLs and the manifest were updated. Independent anonymous browser opening remains unverified; historical 2026-11-01 login observations apply to the replaced URLs and remain in access_verification. The two prepublication-derived presentations, designs, historical materials and bibliographic metadata were preserved.",
   "articles_count": 22,
   "reviewed_full_text_articles": 21,
   "notes": [
     "Always pair ES presentation with README.ES.md and EN presentation with README.md, irrespective of source article language.",
     "Keep all authors intact. Academic review is not authorship.",
     "Do not delete historical Canva versions.",
-    "Do not claim public read-only access without independent anonymous-browser validation.",
+    "Distinguish Canva-confirmed public view link and verified design resolution from independent anonymous-browser opening; do not claim independent anonymous access without testing.",
     "V7 cover: full literal original title first, full translation into the other language below, explanatory note identifying language of original and of each presentation, plus reference to alternative edition.",
     "Author order for IA en Salud Mental, Digital Medicine, and Overdiagnosis checked against PDFs and aligned in the README files."
   ],
@@ -59,7 +59,7 @@
         "es": {
           "canva_design_id": "DAHZbIxamho",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/gmCKYmr6dGYmrN0",
+          "link": "https://canva.link/ktxgxlz2jz6a5up",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -88,12 +88,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/gmCKYmr6dGYmrN0",
+            "public_view_url": "https://canva.link/ktxgxlz2jz6a5up",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbIxamho/ChPRnbjrKaAmf6Fvnunv5w/view?utm_content=DAHZbIxamho&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc194495ba7",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbB_jcAo",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/QMgAZ7QLehb0R6H",
+          "link": "https://canva.link/6p5d6btpcypgztu",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -122,6 +135,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/QMgAZ7QLehb0R6H",
+            "public_view_url": "https://canva.link/6p5d6btpcypgztu",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbB_jcAo/n8HJfb-bGppgRABqW7X53A/view?utm_content=DAHZbB_jcAo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hec5830543c",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -142,7 +168,7 @@
         "es": {
           "canva_design_id": "DAHZbJpejVs",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/ABM-6Nm-GNuu03L",
+          "link": "https://canva.link/4idj3w0trjri3p8",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -171,12 +197,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/ABM-6Nm-GNuu03L",
+            "public_view_url": "https://canva.link/4idj3w0trjri3p8",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbJpejVs/LRRUy8xIPqC-Ea2AwZ-aAg/view?utm_content=DAHZbJpejVs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8101471531",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbClxJdc",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/jhGw-Ty63lDEidE",
+          "link": "https://canva.link/n2oul5ufimezmdu",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -205,6 +244,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/jhGw-Ty63lDEidE",
+            "public_view_url": "https://canva.link/n2oul5ufimezmdu",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbClxJdc/NyEthn0EPvf19OC6FWrv2g/view?utm_content=DAHZbClxJdc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h21de06fe82",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -225,7 +277,7 @@
         "es": {
           "canva_design_id": "DAHZbJ4zb6c",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/RKfH8puppRH8_g_",
+          "link": "https://canva.link/x1n1mmolzc1k18d",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -254,12 +306,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/RKfH8puppRH8_g_",
+            "public_view_url": "https://canva.link/x1n1mmolzc1k18d",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbJ4zb6c/_ByhCSBA7xiAhlm5la6WDw/view?utm_content=DAHZbJ4zb6c&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8fecbe77e6",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbP8GPHo",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/0t7T-V-dp0u5xS1",
+          "link": "https://canva.link/3g1csu217yphs1u",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -288,6 +353,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/0t7T-V-dp0u5xS1",
+            "public_view_url": "https://canva.link/3g1csu217yphs1u",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbP8GPHo/jcGQtmAFmc__pWpfAluCOA/view?utm_content=DAHZbP8GPHo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hdd36a3a5da",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -308,7 +386,7 @@
         "es": {
           "canva_design_id": "DAHZbCER6t0",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/3j8pt6Poc8bxKUb",
+          "link": "https://canva.link/86aj4ki6uyznu26",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -337,12 +415,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/3j8pt6Poc8bxKUb",
+            "public_view_url": "https://canva.link/86aj4ki6uyznu26",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbCER6t0/hz8PIQykxKgbWGhoxRRr1g/view?utm_content=DAHZbCER6t0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7d6ec19b6b",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbGsULz4",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/B2410Svs1YuBHCA",
+          "link": "https://canva.link/onvik8931d4zw80",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -371,6 +462,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/B2410Svs1YuBHCA",
+            "public_view_url": "https://canva.link/onvik8931d4zw80",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbGsULz4/xGJzmkUs4XUvX9TraaWS6g/view?utm_content=DAHZbGsULz4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc0d6d971a4",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -391,7 +495,7 @@
         "es": {
           "canva_design_id": "DAHZbMfCPRA",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/eNM0t_OaAcVHuzM",
+          "link": "https://canva.link/xdclwbsda2gtaa7",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -420,12 +524,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/eNM0t_OaAcVHuzM",
+            "public_view_url": "https://canva.link/xdclwbsda2gtaa7",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbMfCPRA/3YWWJmd5hrkoV79KL5VVUA/view?utm_content=DAHZbMfCPRA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h353d7337a5",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbXGCYVg",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/DxqWJZvevcv_tgq",
+          "link": "https://canva.link/044964xp89929tb",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -454,6 +571,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/DxqWJZvevcv_tgq",
+            "public_view_url": "https://canva.link/044964xp89929tb",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbXGCYVg/H8is_F0hVxfhyfUn6QC0lA/view?utm_content=DAHZbXGCYVg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he596394d82",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -474,7 +604,7 @@
         "es": {
           "canva_design_id": "DAHZbKu8-Xo",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/CB92MbtQNIRldTU",
+          "link": "https://canva.link/isdikfc4f2fupqp",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -503,12 +633,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/CB92MbtQNIRldTU",
+            "public_view_url": "https://canva.link/isdikfc4f2fupqp",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbKu8-Xo/2trhdcY0hG2-6oifOaO46g/view?utm_content=DAHZbKu8-Xo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h791696bb63",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbdQZx_g",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/AD3ri9bsK8ifFJs",
+          "link": "https://canva.link/9s7k84sa4s6wkrh",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -537,6 +680,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/AD3ri9bsK8ifFJs",
+            "public_view_url": "https://canva.link/9s7k84sa4s6wkrh",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbdQZx_g/gOogXdSMzMmbF3kRAtRuUA/view?utm_content=DAHZbdQZx_g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he94cb14be1",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -557,7 +713,7 @@
         "es": {
           "canva_design_id": "DAHZba2B-OA",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/xw5Vwd2fAfqDsdU",
+          "link": "https://canva.link/k2bxmfb6pa6tayc",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -586,12 +742,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/xw5Vwd2fAfqDsdU",
+            "public_view_url": "https://canva.link/k2bxmfb6pa6tayc",
+            "resolved_view_url": "https://www.canva.com/design/DAHZba2B-OA/VHo_1WteUPQyB3RVVdx7zg/view?utm_content=DAHZba2B-OA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7735f2e525",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbWpWWw4",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/phHbrtwdL7qIZ6o",
+          "link": "https://canva.link/zxqxcmp15qwwly4",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -620,6 +789,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/phHbrtwdL7qIZ6o",
+            "public_view_url": "https://canva.link/zxqxcmp15qwwly4",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbWpWWw4/de3gYFHWC9swCTx4q2KWlA/view?utm_content=DAHZbWpWWw4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc28d71b3b3",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -640,7 +822,7 @@
         "es": {
           "canva_design_id": "DAHZbdvB4Ls",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/lF5dag8LYHGJ4n_",
+          "link": "https://canva.link/gfc562qkk1tubur",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -669,12 +851,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/lF5dag8LYHGJ4n_",
+            "public_view_url": "https://canva.link/gfc562qkk1tubur",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbdvB4Ls/ws1n9wM9voDtFXwbbk3Tng/view?utm_content=DAHZbdvB4Ls&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h2d43080ce5",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbbtGiec",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/Bx85Tzg-ivNQR1p",
+          "link": "https://canva.link/hw7duqxwo6qini7",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -703,6 +898,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/Bx85Tzg-ivNQR1p",
+            "public_view_url": "https://canva.link/hw7duqxwo6qini7",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbbtGiec/CGlPQWRJpD5k7k9kNcxqfw/view?utm_content=DAHZbbtGiec&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0755f3c047",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -723,7 +931,7 @@
         "es": {
           "canva_design_id": "DAHZbR1QmMY",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/eTJoDVZzmomzgTc",
+          "link": "https://canva.link/9w8hvo82cg07261",
           "slides": 14,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -752,12 +960,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/eTJoDVZzmomzgTc",
+            "public_view_url": "https://canva.link/9w8hvo82cg07261",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbR1QmMY/UDD4AiRhMRx7tgqOdmdMdw/view?utm_content=DAHZbR1QmMY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha5882716f5",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbbP5268",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/aOybwk4r6_snFSN",
+          "link": "https://canva.link/8pz115sxamb0bmy",
           "slides": 14,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -786,6 +1007,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/aOybwk4r6_snFSN",
+            "public_view_url": "https://canva.link/8pz115sxamb0bmy",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbbP5268/enLON3cH7XB5ZHxxWwPWWw/view?utm_content=DAHZbbP5268&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9429fc8a22",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -806,7 +1040,7 @@
         "es": {
           "canva_design_id": "DAHZbcm2Guk",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/Ptz2Jj_OZspP_6W",
+          "link": "https://canva.link/bbd0670drwy6eus",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -835,12 +1069,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/Ptz2Jj_OZspP_6W",
+            "public_view_url": "https://canva.link/bbd0670drwy6eus",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbcm2Guk/NBta1cjqECKq1Lun3cRkLA/view?utm_content=DAHZbcm2Guk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6d272faf84",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbZMf5jE",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/DwL8kFQRw8Lj4tg",
+          "link": "https://canva.link/zd20othb3o3zetw",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -869,6 +1116,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/DwL8kFQRw8Lj4tg",
+            "public_view_url": "https://canva.link/zd20othb3o3zetw",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbZMf5jE/0xCLGgnsC0KUSzAACQlldg/view?utm_content=DAHZbZMf5jE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7f5ac9a0ab",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -889,7 +1149,7 @@
         "es": {
           "canva_design_id": "DAHZbcr6RK0",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/ljoP01ncD11TakK",
+          "link": "https://canva.link/ytt58mbwycuasq1",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -918,12 +1178,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/ljoP01ncD11TakK",
+            "public_view_url": "https://canva.link/ytt58mbwycuasq1",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbcr6RK0/J4nTGrxtbRcZ2kcOAzMmeg/view?utm_content=DAHZbcr6RK0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4dd01831c4",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbbe1TPY",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/CeaV4GJJE31fpxA",
+          "link": "https://canva.link/vka9w4vih65xopp",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -952,6 +1225,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/CeaV4GJJE31fpxA",
+            "public_view_url": "https://canva.link/vka9w4vih65xopp",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbbe1TPY/pP17dQGSGLYiKroGorLGhA/view?utm_content=DAHZbbe1TPY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h75d02b7205",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -972,7 +1258,7 @@
         "es": {
           "canva_design_id": "DAHZbRFSDgc",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/c8qKPoq8LlQMyjC",
+          "link": "https://canva.link/ntttq0gj4mpr3yu",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1001,12 +1287,26 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/c8qKPoq8LlQMyjC",
+            "public_view_url": "https://canva.link/ntttq0gj4mpr3yu",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbRFSDgc/ev1_HvrJfYoJ7_u5xjxezA/view?utm_content=DAHZbRFSDgc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1a47b18a47",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
+            "authenticated_viewer_opening": "confirmed_12_slides"
           }
         },
         "en": {
           "canva_design_id": "DAHZbUZ1DjI",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/uz2V7q45gTUnt1k",
+          "link": "https://canva.link/ao49xal7nbohzkm",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1035,6 +1335,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/uz2V7q45gTUnt1k",
+            "public_view_url": "https://canva.link/ao49xal7nbohzkm",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbUZ1DjI/RCMGAZ3rs04YGbvKyhHtcQ/view?utm_content=DAHZbUZ1DjI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=habe779e914",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1055,7 +1368,7 @@
         "es": {
           "canva_design_id": "DAHZbR8gd-Q",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/BSjbWOE8yuUuunt",
+          "link": "https://canva.link/ed01awsnkyd8fi3",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1084,12 +1397,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/BSjbWOE8yuUuunt",
+            "public_view_url": "https://canva.link/ed01awsnkyd8fi3",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbR8gd-Q/5KoPMdus2-XVKxolX3QLTQ/view?utm_content=DAHZbR8gd-Q&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd9cc1402e1",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbZp99F8",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/nuYUqB1u5xEnzVg",
+          "link": "https://canva.link/zknsua7dcb86sug",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1118,6 +1444,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/nuYUqB1u5xEnzVg",
+            "public_view_url": "https://canva.link/zknsua7dcb86sug",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbZp99F8/U_hQ_4A5AiYqVUIBtpnUyw/view?utm_content=DAHZbZp99F8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he6d634bea4",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1138,7 +1477,7 @@
         "es": {
           "canva_design_id": "DAHZbVIEAJc",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/mSsMStlLvKuiu5T",
+          "link": "https://canva.link/b7ki8b8q5hwki05",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1167,12 +1506,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/mSsMStlLvKuiu5T",
+            "public_view_url": "https://canva.link/b7ki8b8q5hwki05",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbVIEAJc/IKUOYRiMWYwT7UrOjShZsg/view?utm_content=DAHZbVIEAJc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b9a418ecd",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbXgvBLs",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/TqPIYxkPBRjXMmh",
+          "link": "https://canva.link/ezjcjjpgjfsgdpb",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1201,6 +1553,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/TqPIYxkPBRjXMmh",
+            "public_view_url": "https://canva.link/ezjcjjpgjfsgdpb",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbXgvBLs/Xcmd9tU2z_IlAjCHgOvBmg/view?utm_content=DAHZbXgvBLs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hae722a5596",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1221,7 +1586,7 @@
         "es": {
           "canva_design_id": "DAHZbUOoXjY",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/qQwhXKxSLr7h_qk",
+          "link": "https://canva.link/2jvffgiq46qbtab",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1250,12 +1615,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/qQwhXKxSLr7h_qk",
+            "public_view_url": "https://canva.link/2jvffgiq46qbtab",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbUOoXjY/UqaOqpGQeGgenAFgLwmrQA/view?utm_content=DAHZbUOoXjY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4de4440660",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbQETq2c",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/8udojP4PF9AHhqo",
+          "link": "https://canva.link/lzb2b9c4j54mze2",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1284,6 +1662,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/8udojP4PF9AHhqo",
+            "public_view_url": "https://canva.link/lzb2b9c4j54mze2",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbQETq2c/Zs864MTyGaI6bMayDLlehw/view?utm_content=DAHZbQETq2c&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6842629244",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1304,7 +1695,7 @@
         "es": {
           "canva_design_id": "DAHZbVQuMZo",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/Cv0Paa09bwvrjht",
+          "link": "https://canva.link/bbwn61i51bsu9mj",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1333,12 +1724,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/Cv0Paa09bwvrjht",
+            "public_view_url": "https://canva.link/bbwn61i51bsu9mj",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbVQuMZo/VVdX-GQHIor5C2XiNxE9AA/view?utm_content=DAHZbVQuMZo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h03300b8a41",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbebHZ5I",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/IcawV4W625kAd_o",
+          "link": "https://canva.link/c9zihlt5p90eb66",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1367,6 +1771,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/IcawV4W625kAd_o",
+            "public_view_url": "https://canva.link/c9zihlt5p90eb66",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbebHZ5I/AI-R31NyVHsS37oOzqiVdg/view?utm_content=DAHZbebHZ5I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1672b5a92d",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1387,7 +1804,7 @@
         "es": {
           "canva_design_id": "DAHZbZMeImo",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/tN2OvAlOqn0ahMy",
+          "link": "https://canva.link/jbcwagwud5dy633",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1416,12 +1833,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/tN2OvAlOqn0ahMy",
+            "public_view_url": "https://canva.link/jbcwagwud5dy633",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbZMeImo/0xnu_F3Do_16FbAKMKNSqA/view?utm_content=DAHZbZMeImo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hee7583d323",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbTGuji0",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/TooNB8WWHj-awee",
+          "link": "https://canva.link/6cpoqrdbyj719qt",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1450,6 +1880,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/TooNB8WWHj-awee",
+            "public_view_url": "https://canva.link/6cpoqrdbyj719qt",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbTGuji0/5vM_oWBcsH4leVrp72Z4Hg/view?utm_content=DAHZbTGuji0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d75d8ff97",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1470,7 +1913,7 @@
         "es": {
           "canva_design_id": "DAHZbc8niKk",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/E6RP9zqv9_vNs03",
+          "link": "https://canva.link/rwd8psi1u2sst2z",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1499,12 +1942,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/E6RP9zqv9_vNs03",
+            "public_view_url": "https://canva.link/rwd8psi1u2sst2z",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbc8niKk/MkmGLGqhoN3nc17skXOrjg/view?utm_content=DAHZbc8niKk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1e0efb1d2f",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbS_t0UI",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/yilnLh9JH7kQUhn",
+          "link": "https://canva.link/cznvgs836kzw5db",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1533,6 +1989,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/yilnLh9JH7kQUhn",
+            "public_view_url": "https://canva.link/cznvgs836kzw5db",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbS_t0UI/02J7fIaa_HYsW0yehHp6nA/view?utm_content=DAHZbS_t0UI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hec1f01fac4",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1553,7 +2022,7 @@
         "es": {
           "canva_design_id": "DAHZbe0Ekck",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/UhU2j7MhBMMDvdc",
+          "link": "https://canva.link/urdkwamvghdnfts",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1582,12 +2051,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/UhU2j7MhBMMDvdc",
+            "public_view_url": "https://canva.link/urdkwamvghdnfts",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbe0Ekck/zfUpLKrsprbFUlsM3I4y_Q/view?utm_content=DAHZbe0Ekck&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb89b1348dc",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbcXUk10",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/rJ1a8Tu5f6XB9Es",
+          "link": "https://canva.link/lc1rqmoaqztv474",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1616,6 +2098,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/rJ1a8Tu5f6XB9Es",
+            "public_view_url": "https://canva.link/lc1rqmoaqztv474",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbcXUk10/DuzjGJhOTA9mDztGdJtisA/view?utm_content=DAHZbcXUk10&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1504e3ab1e",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1636,7 +2131,7 @@
         "es": {
           "canva_design_id": "DAHZbSRHBlM",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/iFaGd7yG7TypuOE",
+          "link": "https://canva.link/9ypttxcen5mr8e6",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1665,12 +2160,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/iFaGd7yG7TypuOE",
+            "public_view_url": "https://canva.link/9ypttxcen5mr8e6",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbSRHBlM/KTWDQI6gr_XaZjKPH_wMBw/view?utm_content=DAHZbSRHBlM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h79882760a6",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbXiqJx0",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/TANtGeo4YQfYsxX",
+          "link": "https://canva.link/crtrk0or6om6zx4",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1699,6 +2207,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/TANtGeo4YQfYsxX",
+            "public_view_url": "https://canva.link/crtrk0or6om6zx4",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbXiqJx0/F60MSSLHTnzhK3DpJ0z2jg/view?utm_content=DAHZbXiqJx0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb91da1c372",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
@@ -1719,7 +2240,7 @@
         "es": {
           "canva_design_id": "DAHZbXRw3U4",
           "readme": "README.ES.md",
-          "link": "https://www.canva.com/d/g0-GtgAc3vTUfQb",
+          "link": "https://canva.link/c0jsnekxgab4k7o",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1748,12 +2269,25 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/g0-GtgAc3vTUfQb",
+            "public_view_url": "https://canva.link/c0jsnekxgab4k7o",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbXRw3U4/B71S80w9TQXzngFsFrvI2A/view?utm_content=DAHZbXRw3U4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haf70d0d094",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         },
         "en": {
           "canva_design_id": "DAHZbbdNVsY",
           "readme": "README.md",
-          "link": "https://www.canva.com/d/DwzJ6KY3LE06SYs",
+          "link": "https://canva.link/s0mn7fd2z0d89va",
           "slides": 12,
           "public_anonymous_access": "unverified",
           "edition_standard": "V7",
@@ -1782,6 +2316,19 @@
             "observed_permission_label": "Ver",
             "anonymous_access_after_configuration": "not_tested",
             "scope": "Sharing settings verified in the owner's session. The README URL was not independently retested without authentication; existing 2026-11-01 anonymous access observation is retained under access_verification."
+          },
+          "public_view_link_verification": {
+            "checked_on": "2026-12-25",
+            "method": "authenticated_canva_public_view_link_dialog_and_canva_shortlink_resolver",
+            "previous_readme_url": "https://www.canva.com/d/DwzJ6KY3LE06SYs",
+            "public_view_url": "https://canva.link/s0mn7fd2z0d89va",
+            "resolved_view_url": "https://www.canva.com/design/DAHZbbdNVsY/1dehtTdBZHTYT_jmxmltWg/view?utm_content=DAHZbbdNVsY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9b3b57b91b",
+            "observed_public_label": "Público",
+            "observed_visibility": "Este diseño se compartió de forma pública. Cualquiera con el enlace puede verlo.",
+            "canva_design_id_match": true,
+            "view_only": true,
+            "independent_anonymous_opening": "not_tested",
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           }
         }
       },
