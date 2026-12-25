@@ -8,7 +8,7 @@
   "active_folder": "https://www.canva.com/folder/FAHZU2lpzH4",
   "archive_folder": "https://www.canva.com/folder/FAHZbJhTDig",
   "prepublication_folder": "https://www.canva.com/folder/FAHZbIybvpc",
-  "access_policy": "On 2026-12-25 all 42 V7 Canva designs were configured or confirmed as Anyone with the link / View. Each V7 was then given a Canva Public view link; Canva explicitly marked each link Public and viewable by anyone with the link. All 42 shortlinks were resolved through Canva and match the original design ID and /view destination. The Burocracia ES link additionally opened the 12-slide viewer in the authenticated session. Both README URLs and the manifest were updated. Independent anonymous browser opening remains unverified; historical 2026-11-01 login observations apply to the replaced URLs and remain in access_verification. The two prepublication-derived presentations, designs, historical materials and bibliographic metadata were preserved.",
+  "access_policy": "On 2026-12-25 all 42 V7 Canva designs were configured or confirmed as Anyone with the link / View. Each V7 was then given a Canva Public view link; Canva explicitly marked each link Public and viewable by anyone with the link. All 42 shortlinks were resolved through Canva and match the original design ID and /view destination. The Burocracia ES link additionally opened the 12-slide viewer in the authenticated session; the Burocracia EN link opened its 12-slide viewer directly from the rendered root GitHub README in the same authenticated Canva session. Both README URLs and the manifest were updated. Independent anonymous browser opening remains unverified; historical 2026-11-01 login observations apply to the replaced URLs and remain in access_verification. The two prepublication-derived presentations, designs, historical materials and bibliographic metadata were preserved.",
   "articles_count": 22,
   "reviewed_full_text_articles": 21,
   "notes": [
@@ -1347,7 +1347,8 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
+            "authenticated_viewer_opening": "confirmed_12_slides_from_rendered_public_github_readme"
           }
         }
       },
