@@ -70,7 +70,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **DOI**: [10.7238/idp.v0i46.980000005517](https://doi.org/10.7238/idp.v0i46.980000005517)
 - **Registro editorial**: [Leer online](https://raco.cat/index.php/IDP/article/view/980000005517)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Evidencia-No-Producida-Para-Probar.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://www.canva.com/d/twJTRoTQC1LF_fT)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/5qof8csaojh9y75)
 
 ### From the Panopticon to the Datapoint: Operational power and governance by design
 - **Título traducido**: Del Panóptico al Datapoint: Poder operativo y gobernanza por diseño
