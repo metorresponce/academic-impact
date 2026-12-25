@@ -86,7 +86,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Publisher record**: [Read online](https://www.cyta.com.ar/ta/article.php?id=250203)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.18237585)
 - **Preserved PDF (author/group copy)**: [Download PDF](papers/TorresPonce_From-Panopticon-Datapoint.pdf)
-- **Academic presentation**: [View presentation on Canva](https://canva.link/6p5d6btpcypgztu)
+- **Academic presentation**: [View presentation on Canva](https://canva.link/a3haityyx3mafzl)
 
 ### Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas
 - **Translated title**: Digital Evidence in Cloud Native Environments: Forensic procedures for distributed architectures
@@ -102,7 +102,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Publisher record**: [Read online](https://www.cyta.com.ar/ta/article.php?id=240402)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17575262)
 - **Preserved PDF (author/group copy)**: [Download PDF](papers/TorresPonce_Evidencia-Digital-Cloud-Native.pdf)
-- **Academic presentation**: [View presentation on Canva](https://canva.link/n2oul5ufimezmdu)
+- **Academic presentation**: [View presentation on Canva](https://canva.link/di608n4vnoccazl)
 - **Supplementary material**: [Interactive demo: cloud-native forensic evidence handling and traceability](https://metorresponce.github.io/academic-impact/demos/cloud-native-evidence-pages-demo/)
 
 ### Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo
@@ -119,7 +119,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Publisher record**: [Read online](https://www.cyta.com.ar/ta/article.php?id=240302)
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17575998)
 - **Preserved PDF (author/group copy)**: [Download PDF](papers/TorresPonce_Creaciones-con-IA-y-Titularidad.pdf)
-- **Academic presentation**: [View presentation on Canva](https://canva.link/3g1csu217yphs1u)
+- **Academic presentation**: [View presentation on Canva](https://canva.link/i9y3xat2wrxo9yk)
 
 ### Informática Forense: El camino de la evidencia digital
 - **Translated title**: Computer Forensics: The path of digital evidence
