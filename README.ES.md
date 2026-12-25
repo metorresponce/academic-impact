@@ -86,7 +86,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=250203)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.18237585)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_From-Panopticon-Datapoint.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ktxgxlz2jz6a5up)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/ozg7hazbgfni7z1)
 
 ### Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas
 - **Autor**: Mariano Enrique Torres Ponce
@@ -101,7 +101,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=240402)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17575262)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Evidencia-Digital-Cloud-Native.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://canva.link/4idj3w0trjri3p8)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/0gt1zq69nadr22i)
 - **Material complementario**: [Demo interactiva: registro de auditoría encadenado por hash con descarga de un paquete reproducible en JSON](https://metorresponce.github.io/academic-impact/demos/cloud-native-evidence-pages-demo/)
 
 ### Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo
@@ -117,7 +117,7 @@ La estrategia de publicación prioriza repositorios académicos consolidados y c
 - **Registro editorial**: [Leer online](https://www.cyta.com.ar/ta/article.php?id=240302)
 - **Copia de preservación (Internet Archive)**: [Ver en Internet Archive](https://archive.org/details/zenodo.17575998)
 - **PDF preservado (copia del autor/grupo)**: [Descargar PDF](papers/TorresPonce_Creaciones-con-IA-y-Titularidad.pdf)
-- **Presentación académica**: [Ver presentación en Canva](https://canva.link/x1n1mmolzc1k18d)
+- **Presentación académica**: [Ver presentación en Canva](https://canva.link/umbtarhbmal2tbg)
 
 ### Informática Forense: El camino de la evidencia digital
 - **Autor**: Mariano Enrique Torres Ponce
