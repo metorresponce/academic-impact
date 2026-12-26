@@ -19,7 +19,8 @@
     "V7 cover: full literal original title first, full translation into the other language below, explanatory note identifying language of original and of each presentation, plus reference to alternative edition.",
     "Author order for IA en Salud Mental, Digital Medicine, and Overdiagnosis checked against PDFs and aligned in the README files.",
     "2026-12-26: both IDP V7 editions are definitive; prior 10-slide prepublication designs and their metadata are preserved under prepublication_presentations and are not linked by the README files.",
-    "2026-12-26: six CyTA editorial redesigns retain the V7 bilingual title and language policy. Prior V7 pairs are preserved explicitly under historical_presentations. The design text and twelve-page overview were reviewed; independent full-size visual QA and anonymous access were not certified."
+    "2026-12-26: six CyTA editorial redesigns retain the V7 bilingual title and language policy. Prior V7 pairs are preserved explicitly under historical_presentations. The design text and twelve-page overview were reviewed; independent full-size visual QA and anonymous access were not certified.",
+    "2026-12-26: direct digital Canva PDF exports of all 44 active V7 designs and six replaced CyTA V7 designs are archived under presentations/pdf/. Larger PDFs were image-optimized; source designs preserved. Drafts are excluded from public PDF archive."
   ],
   "records": [
     {
@@ -56,6 +57,13 @@
             "authenticated_viewer_page_count": 12,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Evidencia-No-Producida-Para-Probar_ES_V7_DAHex5W80rM.pdf",
+            "sha256": "dbf2104dd30108b9685c9021490cabc00ba6cac289d931b9efb5e06d0fac37a4",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         },
         "en": {
@@ -84,6 +92,13 @@
             "authenticated_viewer_page_count": 12,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Evidencia-No-Producida-Para-Probar_EN_V7_DAHexzuP7K8.pdf",
+            "sha256": "ae10002c2e149f4d9c7bd68221c710f5488ab802d65584021b44364f16e84822",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         }
       },
@@ -144,6 +159,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/From-Panopticon-Datapoint_ES_V7_DAHex7MAZH8.pdf",
+            "sha256": "fdeea4262d4a02a72c10422337d87f6eb207e86dfb673a0a90313d7f62017dd4",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         },
         "en": {
@@ -171,6 +193,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/From-Panopticon-Datapoint_EN_V7_DAHex9TugAA.pdf",
+            "sha256": "a66b2af0f3bc41fc347bd7f3b1b3acaa06b391cb21dec95fe567bcbb5974b258",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         }
       },
@@ -229,6 +258,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/From-Panopticon-Datapoint_ES_V7_DAHZbIxamho.pdf",
+                "sha256": "3cda6d2e76a8ba2bce9db0afab8ade5efe82388ed86d4486f2d72a64eb839869",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             },
             "en": {
@@ -276,6 +312,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/From-Panopticon-Datapoint_EN_V7_DAHZbB_jcAo.pdf",
+                "sha256": "9066ba361cb44dad3df837f77443a7b3107b88940c62bbfc5fd763e96ebe0397",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             }
           }
@@ -315,6 +358,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Evidencia-Digital-Cloud-Native_ES_V7_DAHex8ga218.pdf",
+            "sha256": "857344972d6fc0766313cf0e1d192255ae47df1151740e30b48b6080193c68ba",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         },
         "en": {
@@ -342,6 +392,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Evidencia-Digital-Cloud-Native_EN_V7_DAHex08bqQo.pdf",
+            "sha256": "2c6092e67cfdc69af45aa5e14d2bfb5822b594fe5c8228917efe07d88b9c916f",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         }
       },
@@ -400,6 +457,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_ES_V7_DAHZbJpejVs.pdf",
+                "sha256": "1e1c677faa19ee627d649910a43355e92fb580cf428cb1ad9c067aafcd43d5e3",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             },
             "en": {
@@ -447,6 +511,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_EN_V7_DAHZbClxJdc.pdf",
+                "sha256": "898d4c9eb5d56cc2379ce13402519b940a929510a1c350d05b3bacec6741a2e8",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             }
           }
@@ -486,6 +557,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Creaciones-con-IA-y-Titularidad_ES_V7_DAHex0OBIkM.pdf",
+            "sha256": "2acd102404a0280b95d10c7c5243b93af288aa8df14cf07acb6222aac77d431a",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         },
         "en": {
@@ -513,6 +591,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Creaciones-con-IA-y-Titularidad_EN_V7_DAHexyJ1dMc.pdf",
+            "sha256": "4f6b49921443c61d8c011999ac8d879d89ae1af278ae92ac56283ef769b11c68",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": true
           }
         }
       },
@@ -571,6 +656,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_ES_V7_DAHZbJ4zb6c.pdf",
+                "sha256": "5f0ba27168b703bed2fb414a2cd0e1ec144856faa815eb2ddcb53f1ac8e83d35",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             },
             "en": {
@@ -618,6 +710,13 @@
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
                 "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+              },
+              "pdf_archive": {
+                "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_EN_V7_DAHZbP8GPHo.pdf",
+                "sha256": "f2005dae59fdbc0954cf5597bf9570817233b71f63d095871b361e978eb36804",
+                "exported_on": "2026-12-26",
+                "slides": 12,
+                "image_optimized": false
               }
             }
           }
@@ -677,6 +776,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Informatica-Forense-Evidencia-Digital_ES_V7_DAHZbCER6t0.pdf",
+            "sha256": "6fcd0a765eb56a6005a2cb672e43e0518e9dd3444b53ab722410bd3c647ec528",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -724,6 +830,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Informatica-Forense-Evidencia-Digital_EN_V7_DAHZbGsULz4.pdf",
+            "sha256": "38470097826dc1c3f28330e5f1f2602ef504c661d076cb6288e8b6bd405e9391",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -786,6 +899,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Derechos-y-Desafios-de-la-IA_ES_V7_DAHZbMfCPRA.pdf",
+            "sha256": "6e927ebd98a298aee1559dc5c87c660ef10fc17099ca7d575f307dde914fc169",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -833,6 +953,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Derechos-y-Desafios-de-la-IA_EN_V7_DAHZbXGCYVg.pdf",
+            "sha256": "71916d395155e8afc3ce000c367de10391aa16a525326b6e2b87859f6bd1e2db",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -895,6 +1022,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_ES_V7_DAHZbKu8-Xo.pdf",
+            "sha256": "12942ae60997823ed8aa247d36090d5c18ca0aea69e2c309b677e6a6e9a58ac7",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -942,6 +1076,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_EN_V7_DAHZbdQZx_g.pdf",
+            "sha256": "9cbf01384a61e96553592e79af81be72548d9a18333b2f8f7fa7db61001ebb34",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1004,6 +1145,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Cloud-Native-Resilience-DevOps-DORA_ES_V7_DAHZba2B-OA.pdf",
+            "sha256": "3f0710d1dbe8ac9916ea78e734b1cd08ee27870d367251f7ef30a6d510aea08b",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1051,6 +1199,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Cloud-Native-Resilience-DevOps-DORA_EN_V7_DAHZbWpWWw4.pdf",
+            "sha256": "c7294db3f4907b3699fcdc302eddbc205fa87f2d309c014008b6ee37da5ffcda",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1113,6 +1268,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/ArroyoGiuliani_IA-Salud-Mental_ES_V7_DAHZbdvB4Ls.pdf",
+            "sha256": "de684a9894d5e6dd367686b1c34a088fa8258fd2bcf5124f10f976a0f03c5e4b",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1160,6 +1322,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/ArroyoGiuliani_IA-Salud-Mental_EN_V7_DAHZbbtGiec.pdf",
+            "sha256": "c922249865c6d6b0e397716e8ad06d06b2daf435dc3d16dee46b65a20a5dddd9",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1222,6 +1391,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Open-Source-Under-the-Cyber-Resilience-Act_ES_V7_DAHZbR1QmMY.pdf",
+            "sha256": "7accf31fb7f5b1efca7df87dd8cbb598f9490b8b07eb24de182fbeb60cdced3c",
+            "exported_on": "2026-12-26",
+            "slides": 14,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1269,6 +1445,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Open-Source-Under-the-Cyber-Resilience-Act_EN_V7_DAHZbbP5268.pdf",
+            "sha256": "14bd50aba7d55607a8d8b95ee7a089b34f99bf43c2d7cf73a63953645010174b",
+            "exported_on": "2026-12-26",
+            "slides": 14,
+            "image_optimized": false
           }
         }
       },
@@ -1331,6 +1514,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_AI-in-US-Healthcare_ES_V7_DAHZbcm2Guk.pdf",
+            "sha256": "3b77b46126059d15c3b5e8f4c1103b68a533292d555cd4b63687d8f16fdaac2e",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1378,6 +1568,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_AI-in-US-Healthcare_EN_V7_DAHZbZMf5jE.pdf",
+            "sha256": "a22a6ee92360458aaed24a978d99b8754019cdcb75f23cb0741c2baed3f27990",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1440,6 +1637,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Propiedad-en-Transicion_ES_V7_DAHZbcr6RK0.pdf",
+            "sha256": "7b86281749a06ec1ec68ad435b718c4280a521be83420d937a559a1a418185d3",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1487,6 +1691,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Propiedad-en-Transicion_EN_V7_DAHZbbe1TPY.pdf",
+            "sha256": "87d338483753ddc6b8a55f16ceb7bbc500658a65bd9b8709749dddf9d32f447f",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1550,6 +1761,13 @@
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
             "authenticated_viewer_opening": "confirmed_12_slides"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Thousand-Click-Bureaucracy_ES_V7_DAHZbRFSDgc.pdf",
+            "sha256": "79aedbc3544903fab4792c70e07cfe91c970c445ddac13e4c7189e645e076547",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1598,6 +1816,13 @@
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
             "authenticated_viewer_opening": "confirmed_12_slides_from_rendered_public_github_readme"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Thousand-Click-Bureaucracy_EN_V7_DAHZbUZ1DjI.pdf",
+            "sha256": "05a6cf4a049ce76e637534625b2fa020ea9153f1f6e3857f92a016e344faae8b",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1660,6 +1885,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Kubernetes-GitOps-Gobernanza_ES_V7_DAHZbR8gd-Q.pdf",
+            "sha256": "d487537ae67c514a0c45025e4f09881bfe01b21cb664c6ab0f941e604eff649e",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1707,6 +1939,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Kubernetes-GitOps-Gobernanza_EN_V7_DAHZbZp99F8.pdf",
+            "sha256": "02a9f40a75a805e6196abdb6ae1c18b974bc6a5a3325d0b17537aa3f86872a84",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1769,6 +2008,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_ES_V7_DAHZbVIEAJc.pdf",
+            "sha256": "c6d5bb79052d0cd936eafba0b0713876e5622ad071d20ceb32f4dfe180595244",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1816,6 +2062,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_EN_V7_DAHZbXgvBLs.pdf",
+            "sha256": "dce551d724f16728696b86cff43deb7698623ff7d3e5c8f9be2f14b41004639f",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1878,6 +2131,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/SRE-Law-Technological-Risk_ES_V7_DAHZbUOoXjY.pdf",
+            "sha256": "32005fd0dc474b5982a1d320718f092477064c802ecc98ec94f2ea92f1c14698",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -1925,6 +2185,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/SRE-Law-Technological-Risk_EN_V7_DAHZbQETq2c.pdf",
+            "sha256": "94b4611e5e878931836caa53301ae4d6b8554c19050d600cf6f6668c00e54b73",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -1987,6 +2254,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Football-Architecture-of-Global-Justice_ES_V7_DAHZbVQuMZo.pdf",
+            "sha256": "fb70cc2cc98c2b37fde3db011ca31242951002965d52aad56e12d0f6a129e196",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2034,6 +2308,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Football-Architecture-of-Global-Justice_EN_V7_DAHZbebHZ5I.pdf",
+            "sha256": "bd0baaeca6bdccb47fe740fb1ea20ad6692bc9339dfab55e4e45156cd3172c1d",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -2096,6 +2377,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Del-Panoptico-al-Datapoint_ES_V7_DAHZbZMeImo.pdf",
+            "sha256": "51cb4c861c904aa3c35624dd475a1d8ccd7f2a7cc0fbd23175336259f6049a1f",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2143,6 +2431,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Del-Panoptico-al-Datapoint_EN_V7_DAHZbTGuji0.pdf",
+            "sha256": "24e72fe29b724672cca75c9a0826fa03d7836f2b4099053adcd95088e128f2f0",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -2205,6 +2500,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_Digital-Medicine-in-Health-Emergencies_ES_V7_DAHZbc8niKk.pdf",
+            "sha256": "56e0bf166fb3db097d5dd8fd7f92ee271cf01785ad1d26b743c4a249358dbe45",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2252,6 +2554,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_Digital-Medicine-in-Health-Emergencies_EN_V7_DAHZbS_t0UI.pdf",
+            "sha256": "e0842c89d8c3b681c735303534a7836a0d3b9a68d66ef557692e616d8d1fa8a0",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -2314,6 +2623,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Contratos-Informaticos-Argentina_ES_V7_DAHZbe0Ekck.pdf",
+            "sha256": "96ac5020f31eb7352b33027c852f7bc400e942f17533b88c03de381b26841680",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2361,6 +2677,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Contratos-Informaticos-Argentina_EN_V7_DAHZbcXUk10.pdf",
+            "sha256": "d1df7516c64903c82fb37fb457c84ff20676ab4fc67f0245721e504d6935292d",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -2423,6 +2746,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Responsabilidad-Seguridad-Informacion_ES_V7_DAHZbSRHBlM.pdf",
+            "sha256": "b55328276b041a87b81b1b703d0fb40d1ca30bfc406e7ffd5457adfd716f93b3",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2470,6 +2800,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Responsabilidad-Seguridad-Informacion_EN_V7_DAHZbXiqJx0.pdf",
+            "sha256": "c93690ca213086d7d8196bf911462b471fab47302d8fc5412257b5eb5b04a8ae",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
@@ -2532,6 +2869,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES_V7_DAHZbXRw3U4.pdf",
+            "sha256": "44f93c587819418640261413601f1037e60b5fe013dfa60aa55ca5b50c12ee94",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         },
         "en": {
@@ -2579,6 +2923,13 @@
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
             "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+          },
+          "pdf_archive": {
+            "path": "presentations/pdf/current/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN_V7_DAHZbbdNVsY.pdf",
+            "sha256": "26a1949dc73759742dc50311e1bf581e815c0d48d8cd6216e62b89e4bc2bf32a",
+            "exported_on": "2026-12-26",
+            "slides": 12,
+            "image_optimized": false
           }
         }
       },
