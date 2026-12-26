@@ -1,0 +1,82 @@
+name: Validate academic presentation links
+
+on:
+  push:
+    paths:
+      - 'README.md'
+      - 'README.ES.md'
+      - 'presentations/**'
+      - '.github/workflows/validate-academic-presentations.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'README.ES.md'
+      - 'presentations/**'
+      - '.github/workflows/validate-academic-presentations.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-presentations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate bilingual presentation links
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          from urllib.parse import unquote, urlsplit
+
+          root = Path.cwd()
+          present = root / 'presentations'
+          pdfs = {p.name for p in present.iterdir() if p.is_file() and p.suffix.lower() == '.pdf'}
+          if not pdfs or any(not p.is_file() or p.suffix.lower() != '.pdf' for p in present.iterdir()):
+              raise ValueError('presentations/ must contain only PDF files')
+          cards = {}
+          linked = set()
+
+          for filename, lang, label, action in (
+              ('README.md', 'EN', 'Academic presentation', 'View PDF'),
+              ('README.ES.md', 'ES', 'Presentación académica', 'Ver PDF'),
+          ):
+              text = (root / filename).read_text(encoding='utf-8')
+              if re.search(r'https?://(?:www\.)?canva(?:\.com|\.link)/', text, re.I):
+                  raise ValueError(f'{filename}: unexpected Canva link')
+              line = re.compile(r'^- \*\*' + re.escape(label) + r'\*\*: \[' + re.escape(action) + r'\]\((presentations/([^/)]+_' + lang + r'\.pdf))\)$', re.M)
+              entries = {}
+              for block in re.split(r'(?m)(?=^#{1,3} |^ {0,3}(?:-{3,}|\*{3,}|_{3,})\s*$)', text):
+                  matches = list(line.finditer(block))
+                  if not matches:
+                      continue
+                  doi = re.findall(r'(?m)^- \*\*DOI\*\*:.*?https://doi\.org/(10\.[^\s\])]+)', block)
+                  if not block.startswith('### ') or len(doi) != 1 or len(matches) != 1 or doi[0] in entries:
+                      raise ValueError(f'{filename}: invalid or duplicated article/presentation association')
+                  name = matches[0].group(2)
+                  if name not in pdfs or name in linked:
+                      raise ValueError(f'{filename}: missing or duplicate PDF {name}')
+                  with (present / name).open('rb') as pdf:
+                      if not pdf.read(5) == b'%PDF-':
+                          raise ValueError(f'{name}: invalid PDF header')
+                  entries[doi[0]] = name[:-7]
+                  linked.add(name)
+              expected_links = re.findall(r'\]\((presentations/[^)]+\.pdf)\)', text)
+              if len(entries) != len(expected_links):
+                  raise ValueError(f'{filename}: malformed or detached presentation link')
+              for target in re.findall(r'\[[^\]\n]*\]\(([^)]+)\)', text):
+                  url = urlsplit(target.strip().strip('<>'))
+                  if not url.scheme and not url.netloc and url.path.lower().endswith('.pdf'):
+                      if not (root / unquote(url.path)).is_file():
+                          raise ValueError(f'{filename}: missing local PDF {url.path}')
+              cards[lang] = entries
+
+          if not cards['EN'] or cards['EN'] != cards['ES'] or linked != pdfs:
+              raise ValueError('Bilingual DOI/filename coverage differs or unused PDF files exist')
+          print(f"OK: {len(cards['EN'])} articles, {len(linked)} bilingual presentation PDFs")
+          PY
