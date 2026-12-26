@@ -31,11 +31,9 @@
 | Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida ([DOI](https://doi.org/10.5281/zenodo.17735815)) | [PDF · 12 páginas](published/Responsabilidad-Seguridad-Informacion_ES.pdf) | [PDF · 12 pages](published/Responsabilidad-Seguridad-Informacion_EN.pdf) |
 | Child Health and Functional Well-Being in Changing Social Contexts ([DOI](https://doi.org/10.5281/zenodo.18528025)) | [PDF · 12 páginas](published/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES.pdf) | [PDF · 12 pages](published/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN.pdf) |
 
-[PDF inventory and checksums / Inventario y huellas digitales](published/inventory.json).
+## Historical presentations / Presentaciones históricas
 
-## Previous Canva presentations / Presentaciones anteriores de Canva
-
-Archived PDF versions (26 December 2026). [Archive inventory / Inventario histórico](inventory.json).
+Archived PDF versions (26 December 2026).
 
 Versiones PDF archivadas el 26 de diciembre de 2026.
 
@@ -64,10 +62,12 @@ Versiones PDF archivadas el 26 de diciembre de 2026.
 | Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida ([DOI](https://doi.org/10.5281/zenodo.17735815)) | [PDF · 12 páginas](historical/Responsabilidad-Seguridad-Informacion_ES_V7_DAHZbSRHBlM.pdf) | [PDF · 12 pages](historical/Responsabilidad-Seguridad-Informacion_EN_V7_DAHZbXiqJx0.pdf) |
 | Child Health and Functional Well-Being in Changing Social Contexts ([DOI](https://doi.org/10.5281/zenodo.18528025)) | [PDF · 12 páginas](historical/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES_V7_DAHZbXRw3U4.pdf) | [PDF · 12 pages](historical/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN_V7_DAHZbbdNVsY.pdf) |
 
-## Earlier CyTA presentations / Presentaciones anteriores de CyTA
+### Earlier CyTA presentations / Presentaciones anteriores de CyTA
 
 | DOI | Español | English |
 |---|---|---|
 | [10.5281/zenodo.18237585](https://doi.org/10.5281/zenodo.18237585) | [PDF](historical/From-Panopticon-Datapoint_ES_V7_DAHZbIxamho.pdf) | [PDF](historical/From-Panopticon-Datapoint_EN_V7_DAHZbB_jcAo.pdf) |
 | [10.5281/zenodo.17575262](https://doi.org/10.5281/zenodo.17575262) | [PDF](historical/Evidencia-Digital-Cloud-Native_ES_V7_DAHZbJpejVs.pdf) | [PDF](historical/Evidencia-Digital-Cloud-Native_EN_V7_DAHZbClxJdc.pdf) |
 | [10.5281/zenodo.17575998](https://doi.org/10.5281/zenodo.17575998) | [PDF](historical/Creaciones-con-IA-y-Titularidad_ES_V7_DAHZbJ4zb6c.pdf) | [PDF](historical/Creaciones-con-IA-y-Titularidad_EN_V7_DAHZbP8GPHo.pdf) |
+
+[Documentation and inventories / Documentación e inventarios](../documentation/)

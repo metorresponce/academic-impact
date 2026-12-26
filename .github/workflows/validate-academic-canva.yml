@@ -1,4 +1,4 @@
-name: Validate academic Canva registry
+name: Validate academic presentation archive
 
 on:
   push:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   verify-presentations:
-    name: Check paper / DOI / language / Canva mappings
+    name: Check paper / DOI / language / PDF mappings
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -30,8 +30,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify manifest against both README files
-        run: python presentations/validate_canva_manifest.py
+        run: python presentations/documentation/validation/validate_canva_manifest.py
 
       - name: Test README validation regressions
-        run: python -m unittest discover -s presentations -p 'test_*.py' -v
+        run: python -m unittest discover -s presentations/documentation/validation -p 'test_*.py' -v
 

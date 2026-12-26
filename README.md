@@ -14,8 +14,7 @@ Index-verified citations appear exclusively in my [Google Scholar profile](https
 - `citations/` — Documentary evidence of citations and references
 - `curation/` — Archived copies of external academic listings and curated scholarship selections
 - `demos/` — Interactive materials and technical prototypes linked to specific papers
-
-- [`presentations/pdf/`](presentations/pdf/) — Downloadable PDF copies of academic presentations (current and selected historical editions)
+- `presentations/` — Academic presentations in PDF (current and historical editions)
 
 ### External Academic Presence
 

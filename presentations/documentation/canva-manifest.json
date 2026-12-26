@@ -21,8 +21,9 @@
     "2026-12-26: both IDP V7 editions are definitive; prior 10-slide prepublication designs and their metadata are preserved under prepublication_presentations and are not linked by the README files.",
     "2026-12-26: six CyTA editorial redesigns retain the V7 bilingual title and language policy. Prior V7 pairs are preserved explicitly under historical_presentations. The design text and twelve-page overview were reviewed; independent full-size visual QA and anonymous access were not certified.",
     "2026-12-26: direct digital Canva PDF exports of all 44 active V7 designs and six replaced CyTA V7 designs are archived under presentations/pdf/. Larger PDFs were image-optimized; source designs preserved. Drafts are excluded from public PDF archive.",
-    "2026-12-26: the primary PDF presentation links in both README files now point to the 44 PowerPoint-derived PDF presentations in presentations/pdf/published/. The bilingual DOI-to-file mappings and SHA-256 checksums are recorded separately in presentations/pdf/published/inventory.json. All existing Canva mappings and Canva PDF archives are preserved; their access-verification states are unchanged.",
-    "2026-12-26: both root README files now link only to the published presentation PDFs. Canva links and access-verification history are retained in this registry. All 50 earlier Canva-exported PDFs are preserved under presentations/pdf/historical/; paths in this registry and the archive inventory were updated without changing their bytes."
+    "2026-12-26: the primary PDF presentation links in both README files now point to the 44 PowerPoint-derived PDF presentations in presentations/pdf/published/. The bilingual DOI-to-file mappings and SHA-256 checksums are recorded separately in the published PDF inventory (now presentations/documentation/published-pdf-inventory.json). All existing Canva mappings and Canva PDF archives are preserved; their access-verification states are unchanged.",
+    "2026-12-26: both root README files now link only to the published presentation PDFs. Canva links and access-verification history are retained in this registry. All 50 earlier Canva-exported PDFs are preserved under presentations/pdf/historical/; paths in this registry and the archive inventory were updated without changing their bytes.",
+    "2026-12-26: historical reports, registry, PDF inventories and validation tools were consolidated under presentations/documentation/. PDF paths, checksums, bibliographic metadata, draft designs and access-verification states are unchanged."
   ],
   "records": [
     {
@@ -58,7 +59,7 @@
             "authenticated_viewer_opened": true,
             "authenticated_viewer_page_count": 12,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+            "evidence_report": "presentations/documentation/EDICION_V7_IDP_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Evidencia-No-Producida-Para-Probar_ES_V7_DAHex5W80rM.pdf",
@@ -93,7 +94,7 @@
             "authenticated_viewer_opened": true,
             "authenticated_viewer_page_count": 12,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/EDICION_V7_IDP_2026-12-26.md"
+            "evidence_report": "presentations/documentation/EDICION_V7_IDP_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Evidencia-No-Producida-Para-Probar_EN_V7_DAHexzuP7K8.pdf",
@@ -160,7 +161,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/From-Panopticon-Datapoint_ES_V7_DAHex7MAZH8.pdf",
@@ -194,7 +195,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/From-Panopticon-Datapoint_EN_V7_DAHex9TugAA.pdf",
@@ -235,7 +236,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -259,7 +260,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/From-Panopticon-Datapoint_ES_V7_DAHZbIxamho.pdf",
@@ -289,7 +290,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -313,7 +314,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/From-Panopticon-Datapoint_EN_V7_DAHZbB_jcAo.pdf",
@@ -359,7 +360,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_ES_V7_DAHex8ga218.pdf",
@@ -393,7 +394,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_EN_V7_DAHex08bqQo.pdf",
@@ -434,7 +435,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -458,7 +459,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_ES_V7_DAHZbJpejVs.pdf",
@@ -488,7 +489,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -512,7 +513,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/Evidencia-Digital-Cloud-Native_EN_V7_DAHZbClxJdc.pdf",
@@ -558,7 +559,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_ES_V7_DAHex0OBIkM.pdf",
@@ -592,7 +593,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/REDISENO_CYTA_V7_2026-12-26.md"
+            "evidence_report": "presentations/documentation/REDISENO_CYTA_V7_2026-12-26.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_EN_V7_DAHexyJ1dMc.pdf",
@@ -633,7 +634,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -657,7 +658,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_ES_V7_DAHZbJ4zb6c.pdf",
@@ -687,7 +688,7 @@
                 "observed_heading": "Log in or sign up in seconds",
                 "view_only_permissions": "unverified",
                 "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-                "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+                "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
               },
               "sharing_settings_verification": {
                 "checked_on": "2026-12-25",
@@ -711,7 +712,7 @@
                 "canva_design_id_match": true,
                 "view_only": true,
                 "independent_anonymous_opening": "not_tested",
-                "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+                "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
               },
               "pdf_archive": {
                 "path": "presentations/pdf/historical/Creaciones-con-IA-y-Titularidad_EN_V7_DAHZbP8GPHo.pdf",
@@ -753,7 +754,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -777,7 +778,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Informatica-Forense-Evidencia-Digital_ES_V7_DAHZbCER6t0.pdf",
@@ -807,7 +808,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -831,7 +832,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Informatica-Forense-Evidencia-Digital_EN_V7_DAHZbGsULz4.pdf",
@@ -876,7 +877,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -900,7 +901,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Derechos-y-Desafios-de-la-IA_ES_V7_DAHZbMfCPRA.pdf",
@@ -930,7 +931,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -954,7 +955,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Derechos-y-Desafios-de-la-IA_EN_V7_DAHZbXGCYVg.pdf",
@@ -999,7 +1000,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1023,7 +1024,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_ES_V7_DAHZbKu8-Xo.pdf",
@@ -1053,7 +1054,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1077,7 +1078,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_EN_V7_DAHZbdQZx_g.pdf",
@@ -1122,7 +1123,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1146,7 +1147,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Cloud-Native-Resilience-DevOps-DORA_ES_V7_DAHZba2B-OA.pdf",
@@ -1176,7 +1177,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1200,7 +1201,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Cloud-Native-Resilience-DevOps-DORA_EN_V7_DAHZbWpWWw4.pdf",
@@ -1245,7 +1246,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1269,7 +1270,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/ArroyoGiuliani_IA-Salud-Mental_ES_V7_DAHZbdvB4Ls.pdf",
@@ -1299,7 +1300,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1323,7 +1324,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/ArroyoGiuliani_IA-Salud-Mental_EN_V7_DAHZbbtGiec.pdf",
@@ -1368,7 +1369,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1392,7 +1393,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Open-Source-Under-the-Cyber-Resilience-Act_ES_V7_DAHZbR1QmMY.pdf",
@@ -1422,7 +1423,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1446,7 +1447,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Open-Source-Under-the-Cyber-Resilience-Act_EN_V7_DAHZbbP5268.pdf",
@@ -1491,7 +1492,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1515,7 +1516,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_AI-in-US-Healthcare_ES_V7_DAHZbcm2Guk.pdf",
@@ -1545,7 +1546,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1569,7 +1570,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_AI-in-US-Healthcare_EN_V7_DAHZbZMf5jE.pdf",
@@ -1614,7 +1615,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1638,7 +1639,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Propiedad-en-Transicion_ES_V7_DAHZbcr6RK0.pdf",
@@ -1668,7 +1669,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1692,7 +1693,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Propiedad-en-Transicion_EN_V7_DAHZbbe1TPY.pdf",
@@ -1737,7 +1738,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1761,7 +1762,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
             "authenticated_viewer_opening": "confirmed_12_slides"
           },
           "pdf_archive": {
@@ -1792,7 +1793,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1816,7 +1817,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md",
             "authenticated_viewer_opening": "confirmed_12_slides_from_rendered_public_github_readme"
           },
           "pdf_archive": {
@@ -1862,7 +1863,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1886,7 +1887,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Kubernetes-GitOps-Gobernanza_ES_V7_DAHZbR8gd-Q.pdf",
@@ -1916,7 +1917,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -1940,7 +1941,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Kubernetes-GitOps-Gobernanza_EN_V7_DAHZbZp99F8.pdf",
@@ -1985,7 +1986,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2009,7 +2010,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_ES_V7_DAHZbVIEAJc.pdf",
@@ -2039,7 +2040,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2063,7 +2064,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_EN_V7_DAHZbXgvBLs.pdf",
@@ -2108,7 +2109,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2132,7 +2133,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/SRE-Law-Technological-Risk_ES_V7_DAHZbUOoXjY.pdf",
@@ -2162,7 +2163,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2186,7 +2187,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/SRE-Law-Technological-Risk_EN_V7_DAHZbQETq2c.pdf",
@@ -2231,7 +2232,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2255,7 +2256,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Football-Architecture-of-Global-Justice_ES_V7_DAHZbVQuMZo.pdf",
@@ -2285,7 +2286,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2309,7 +2310,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Football-Architecture-of-Global-Justice_EN_V7_DAHZbebHZ5I.pdf",
@@ -2354,7 +2355,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2378,7 +2379,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Del-Panoptico-al-Datapoint_ES_V7_DAHZbZMeImo.pdf",
@@ -2408,7 +2409,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2432,7 +2433,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Del-Panoptico-al-Datapoint_EN_V7_DAHZbTGuji0.pdf",
@@ -2477,7 +2478,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2501,7 +2502,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_Digital-Medicine-in-Health-Emergencies_ES_V7_DAHZbc8niKk.pdf",
@@ -2531,7 +2532,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2555,7 +2556,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_Digital-Medicine-in-Health-Emergencies_EN_V7_DAHZbS_t0UI.pdf",
@@ -2600,7 +2601,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2624,7 +2625,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Contratos-Informaticos-Argentina_ES_V7_DAHZbe0Ekck.pdf",
@@ -2654,7 +2655,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2678,7 +2679,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Contratos-Informaticos-Argentina_EN_V7_DAHZbcXUk10.pdf",
@@ -2723,7 +2724,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2747,7 +2748,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Responsabilidad-Seguridad-Informacion_ES_V7_DAHZbSRHBlM.pdf",
@@ -2777,7 +2778,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2801,7 +2802,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Responsabilidad-Seguridad-Informacion_EN_V7_DAHZbXiqJx0.pdf",
@@ -2846,7 +2847,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2870,7 +2871,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES_V7_DAHZbXRw3U4.pdf",
@@ -2900,7 +2901,7 @@
             "observed_heading": "Log in or sign up in seconds",
             "view_only_permissions": "unverified",
             "scope": "Observed behavior in the test browser; does not establish internal sharing settings or behavior in all browsers.",
-            "evidence_report": "presentations/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
+            "evidence_report": "presentations/documentation/VERIFICACION_ACCESO_ANONIMO_V7_2026-11-01.md"
           },
           "sharing_settings_verification": {
             "checked_on": "2026-12-25",
@@ -2924,7 +2925,7 @@
             "canva_design_id_match": true,
             "view_only": true,
             "independent_anonymous_opening": "not_tested",
-            "evidence_report": "presentations/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
+            "evidence_report": "presentations/documentation/ENLACES_PUBLICOS_CANVA_V7_2026-12-25.md"
           },
           "pdf_archive": {
             "path": "presentations/pdf/historical/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN_V7_DAHZbbdNVsY.pdf",

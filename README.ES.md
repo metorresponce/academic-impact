@@ -14,8 +14,7 @@ Las citas verificadas por índices aparecen exclusivamente en mi [perfil de Goog
 - `citations/` — Evidencia documental de citas y referencias
 - `curation/` — Copias archivadas de listados académicos externos y selecciones bibliográficas curadas
 - `demos/` — Materiales interactivos y prototipos técnicos vinculados a trabajos específicos
-
-- [`presentations/pdf/`](presentations/pdf/) — Copias PDF descargables de las presentaciones académicas (vigentes e históricas seleccionadas)
+- `presentations/` — Presentaciones académicas en PDF (ediciones vigentes e históricas)
 
 ### Presencia académica externa
 

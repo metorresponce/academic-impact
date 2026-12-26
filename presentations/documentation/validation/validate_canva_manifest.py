@@ -12,9 +12,9 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "presentations" / "canva-manifest.json"
-PUBLISHED_INVENTORY = ROOT / "presentations" / "pdf" / "published" / "inventory.json"
+ROOT = Path(__file__).resolve().parents[3]
+MANIFEST = ROOT / "presentations" / "documentation" / "canva-manifest.json"
+PUBLISHED_INVENTORY = ROOT / "presentations" / "documentation" / "published-pdf-inventory.json"
 DOI_PATTERN = re.compile(r"(?m)^- \*\*DOI\*\*:.*?https://doi\.org/(10\.[^\s\]\)]+)")
 AUTHOR_LINE = re.compile(r"(?m)^- \*\*(?:Autor(?:a|as|es)?|Authors?)\*\*: (.+)")
 HEADINGS = re.compile(r"(?m)^### ([^\r\n]+)")
@@ -111,7 +111,7 @@ def validate_published_presentations(expected: dict[str, dict]) -> None:
             if matches != [item["repo_path"]]:
                 fail(f"{doi} {lang}: primary presentation PDF link differs from inventory")
             pdf = ROOT / item["repo_path"]
-            if not pdf.is_file() or pdf.parent != PUBLISHED_INVENTORY.parent:
+            if not pdf.is_file() or pdf.parent != ROOT / "presentations" / "pdf" / "published":
                 fail(f"{doi} {lang}: invalid published PDF path")
             data = pdf.read_bytes()
             if not data.startswith(b"%PDF-") or len(data) != item["size_bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:

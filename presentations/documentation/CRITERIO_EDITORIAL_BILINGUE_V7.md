@@ -43,7 +43,7 @@ Si la presentación coincide con el idioma original, la nota debe decirlo expres
 - **42 portadas reemplazadas por versiones uniformes**.
 - **466 diapositivas de contenido interior preservadas**: comparación de la estructura/texto de las páginas 2–final respecto de las presentaciones fuente.
 - **21 enlaces actualizados en README.ES.md y 21 en README.md**, sin cambiar el enlace del manuscrito pendiente.
-- **Manifiesto**: `presentations/canva-manifest.json`, con IDs, URL, idioma original y los indicadores del estándar V7.
+- **Manifiesto**: `presentations/documentation/canva-manifest.json`, con IDs, URL, idioma original y los indicadores del estándar V7.
 - **Versiones sustituidas V2–V6** archivadas sin eliminación.
 - **Tres fichas bibliográficas** ajustadas al orden de autoría publicado: IA en Salud Mental; Digital Medicine in Health Emergencies; Overdiagnosis by Information Overload.
 
@@ -55,8 +55,8 @@ El manuscrito todavía no publicado sigue expresamente fuera de esta normalizaci
 
 ## Ubicaciones
 
-- [README español](../README.ES.md)
-- [README inglés](../README.md)
+- [README español](../../README.ES.md)
+- [README inglés](../../README.md)
 - [Manifiesto Canva](canva-manifest.json)
 - [Auditoría de inconsistencias previa](AUDITORIA_UNIFORMIDAD_EDITORIAL_2026-10-29.md)
 - [Carpeta Canva vigente](https://www.canva.com/folder/FAHZU2lpzH4)
