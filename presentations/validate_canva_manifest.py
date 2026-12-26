@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate bilingual Canva presentation mappings without requiring API credentials.
+"""Validate public bilingual PDF links and preserve historical Canva registry mappings.
 
 Static validation only: public/anonymous Canva access is NOT checked here.
 """
@@ -20,7 +20,7 @@ AUTHOR_LINE = re.compile(r"(?m)^- \*\*(?:Autor(?:a|as|es)?|Authors?)\*\*: (.+)")
 HEADINGS = re.compile(r"(?m)^### ([^\r\n]+)")
 PRESENTATION = re.compile(
     r"(?m)^- \*\*(?:Presentación académica|Academic presentation)\*\*: "
-    r"\[[^\]]+\]\((https://[^)]+)\)"
+    r"\[(?:Ver PDF|View PDF)\]\((presentations/pdf/published/[^)]+\.pdf)\)"
 )
 
 PDF_REFERENCE = re.compile(
@@ -34,6 +34,8 @@ def fail(message: str) -> None:
 
 
 def catalogue(text: str, filename: str) -> dict[str, dict[str, str]]:
+    if re.search(r"https?://(?:www\.)?canva(?:\.com|\.link)/", text, re.IGNORECASE):
+        fail(f"{filename}: Canva URLs belong only in the archive registry")
     boundaries = list(re.finditer(r"(?m)^(?:#{1,3} [^\r\n]+| {0,3}(?:-{3,}|\*{3,}|_{3,})[ \t]*$)", text))
     out: dict[str, dict[str, str]] = {}
     found = 0
@@ -97,7 +99,7 @@ def validate_published_presentations(expected: dict[str, dict]) -> None:
         fail("Repeated PDF path in published inventory")
     for lang, filename in (("es", "README.ES.md"), ("en", "README.md")):
         text = (ROOT / filename).read_text(encoding="utf-8")
-        label = "PDF de la presentación" if lang == "es" else "Presentation PDF"
+        label = "Presentación académica" if lang == "es" else "Academic presentation"
         for doi, entry in catalogue(text, filename).items():
             if (doi, lang) not in wanted:
                 continue
@@ -135,11 +137,13 @@ def main() -> int:
         source = (ROOT / filename).read_text(encoding="utf-8")
         validate_pdf_links(source, filename)
         entries = catalogue(source, filename)
-        if set(entries) != set(expected):
-            missing = sorted(set(expected) - set(entries))
-            extra = sorted(set(entries) - set(expected))
+        published = {doi for doi, record in expected.items() if record["status"] == "published"}
+        if set(entries) != published:
+            missing = sorted(published - set(entries))
+            extra = sorted(set(entries) - published)
             fail(f"{filename}: DOI mismatch; missing={missing}; extra={extra}")
-        for doi, record in expected.items():
+        for doi in sorted(published):
+            record = expected[doi]
             entry = entries[doi]
             authors = AUTHOR_LINE.search(entry["block"])
             if not authors or authors.group(1).strip() != record["authors"]:
@@ -148,10 +152,8 @@ def main() -> int:
             design = record["presentations"][lang]
             if design["readme"] != filename:
                 fail(f"{doi}: wrong README language mapping")
-            if entry["link"] != design["link"]:
-                fail(f"{doi} {lang}: README and manifest link differ")
-            if not re.fullmatch(r"https://(?:www\.canva\.com/d/|canva\.link/)[A-Za-z0-9_-]+", entry["link"]):
-                fail(f"{doi} {lang}: unexpected Canva link format")
+            if not re.fullmatch(r"https://(?:www\.canva\.com/d/|canva\.link/)[A-Za-z0-9_-]+", design["link"]):
+                fail(f"{doi} {lang}: unexpected archived Canva link format")
             if design.get("slides", 0) < 1:
                 fail(f"{doi} {lang}: no recorded slide count")
             if lang == "es" and record["title"] != entry["title"]:
@@ -192,10 +194,10 @@ def main() -> int:
                         fail(f"{doi} {edition_lang}: V7 original-title bilingual policy not recorded")
     validate_published_presentations(expected)
     print(
-        f"OK: {len(records)} papers, {total} bilingual Canva references, "
+        f"OK: {len(records)} registry records, {total} bilingual presentation PDF links, "
         "no DOI or URL discrepancies; PDF sources and authorship metadata checked."
     )
-    print("NOTE: anonymous public access and view-only permissions were not tested.")
+    print("NOTE: archived Canva anonymous access and view-only permissions were not tested.")
     return 0
 
 

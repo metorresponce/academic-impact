@@ -8,12 +8,22 @@ import validate_canva_manifest as validator
 
 
 CARD = "### Paper\n- **DOI**: [doi](https://doi.org/10.1234/example)\n"
-LINK = "- **Academic presentation**: [View](https://www.canva.com/d/example)\n"
+LINK = "- **Academic presentation**: [View PDF](presentations/pdf/published/Test_EN.pdf)\n"
 
 
 class ValidationTests(unittest.TestCase):
     def test_integrated_presentation(self):
         self.assertEqual(len(validator.catalogue(CARD + LINK, "README.md")), 1)
+
+    def test_spanish_presentation(self):
+        link = "- **Presentación académica**: [Ver PDF](presentations/pdf/published/Test_ES.pdf)\n"
+        self.assertEqual(validator.catalogue(CARD + link, "README.ES.md")["10.1234/example"]["link"],
+                         "presentations/pdf/published/Test_ES.pdf")
+
+    def test_canva_link_in_root_readme_rejected(self):
+        legacy = "- **Academic presentation**: [View](https://canva.link/example)\n"
+        with self.assertRaises(ValueError):
+            validator.catalogue(CARD + LINK + legacy, "README.md")
 
     def test_visual_boundaries_reject_detached_presentation(self):
         for boundary in ("## Section\n", "---\n", "***\n", "___\n"):
