@@ -20,7 +20,8 @@
     "Author order for IA en Salud Mental, Digital Medicine, and Overdiagnosis checked against PDFs and aligned in the README files.",
     "2026-12-26: both IDP V7 editions are definitive; prior 10-slide prepublication designs and their metadata are preserved under prepublication_presentations and are not linked by the README files.",
     "2026-12-26: six CyTA editorial redesigns retain the V7 bilingual title and language policy. Prior V7 pairs are preserved explicitly under historical_presentations. The design text and twelve-page overview were reviewed; independent full-size visual QA and anonymous access were not certified.",
-    "2026-12-26: direct digital Canva PDF exports of all 44 active V7 designs and six replaced CyTA V7 designs are archived under presentations/pdf/. Larger PDFs were image-optimized; source designs preserved. Drafts are excluded from public PDF archive."
+    "2026-12-26: direct digital Canva PDF exports of all 44 active V7 designs and six replaced CyTA V7 designs are archived under presentations/pdf/. Larger PDFs were image-optimized; source designs preserved. Drafts are excluded from public PDF archive.",
+    "2026-12-26: the primary PDF presentation links in both README files now point to the 44 PowerPoint-derived PDF presentations in presentations/pdf/published/. The bilingual DOI-to-file mappings and SHA-256 checksums are recorded separately in presentations/pdf/published/inventory.json. All existing Canva mappings and Canva PDF archives are preserved; their access-verification states are unchanged."
   ],
   "records": [
     {

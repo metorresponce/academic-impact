@@ -5,6 +5,7 @@ Static validation only: public/anonymous Canva access is NOT checked here.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -13,6 +14,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "presentations" / "canva-manifest.json"
+PUBLISHED_INVENTORY = ROOT / "presentations" / "pdf" / "published" / "inventory.json"
 DOI_PATTERN = re.compile(r"(?m)^- \*\*DOI\*\*:.*?https://doi\.org/(10\.[^\s\]\)]+)")
 AUTHOR_LINE = re.compile(r"(?m)^- \*\*(?:Autor(?:a|as|es)?|Authors?)\*\*: (.+)")
 HEADINGS = re.compile(r"(?m)^### ([^\r\n]+)")
@@ -76,6 +78,48 @@ def validate_pdf_links(text: str, filename: str) -> None:
             resolved = (ROOT / filename).parent / path
             if not resolved.is_file():
                 fail(f"{filename}: PDF link does not exist: {path}")
+
+
+def validate_published_presentations(expected: dict[str, dict]) -> None:
+    """Check primary PDF links, bilingual DOI mappings and file integrity."""
+    inventory = json.loads(PUBLISHED_INVENTORY.read_text(encoding="utf-8"))
+    items = inventory["items"]
+    keys = {(item["doi"], item["language"]) for item in items}
+    wanted = {(doi, lang) for doi, record in expected.items()
+              if record["status"] == "published" for lang in ("es", "en")}
+    if len(items) != len(keys) or keys != wanted:
+        fail("Published PDF inventory does not match the published DOI/language pairs")
+    if inventory["presentations"] != len(items) or inventory["articles"] * 2 != len(items):
+        fail("Published presentation inventory totals do not match entries")
+    mapping = {(item["doi"], item["language"]): item for item in items}
+    paths = {item["repo_path"] for item in items}
+    if len(paths) != len(items):
+        fail("Repeated PDF path in published inventory")
+    for lang, filename in (("es", "README.ES.md"), ("en", "README.md")):
+        text = (ROOT / filename).read_text(encoding="utf-8")
+        label = "PDF de la presentación" if lang == "es" else "Presentation PDF"
+        for doi, entry in catalogue(text, filename).items():
+            if (doi, lang) not in wanted:
+                continue
+            item = mapping[(doi, lang)]
+            record = expected[doi]
+            if any(item[field] != record[field] for field in ("title", "authors", "source_pdf")):
+                fail(f"{doi} {lang}: PDF inventory bibliographic metadata differs")
+            matches = re.findall(r"(?m)^- \*\*" + re.escape(label) + r"\*\*: \[[^\]]+\]\(([^)]+)\)", entry["block"])
+            if matches != [item["repo_path"]]:
+                fail(f"{doi} {lang}: primary presentation PDF link differs from inventory")
+            pdf = ROOT / item["repo_path"]
+            if not pdf.is_file() or pdf.parent != PUBLISHED_INVENTORY.parent:
+                fail(f"{doi} {lang}: invalid published PDF path")
+            data = pdf.read_bytes()
+            if not data.startswith(b"%PDF-") or len(data) != item["size_bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+                fail(f"{doi} {lang}: published PDF integrity mismatch")
+            if item["pages"] != inventory["pages_per_presentation"]:
+                fail(f"{doi} {lang}: inconsistent recorded page count")
+        linked = set(re.findall(r"\]\((presentations/pdf/published/[^)]+\.pdf)\)", text))
+        if linked != {item["repo_path"] for item in items if item["language"] == lang}:
+            fail(f"{filename}: primary presentation PDF coverage mismatch")
+    print(f"OK: {len(items)} published presentation PDF files, DOI/language links and SHA-256 verified.")
 
 
 def main() -> int:
@@ -146,6 +190,7 @@ def main() -> int:
                     )
                     if not expected_fields:
                         fail(f"{doi} {edition_lang}: V7 original-title bilingual policy not recorded")
+    validate_published_presentations(expected)
     print(
         f"OK: {len(records)} papers, {total} bilingual Canva references, "
         "no DOI or URL discrepancies; PDF sources and authorship metadata checked."

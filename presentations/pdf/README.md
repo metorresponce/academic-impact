@@ -1,14 +1,43 @@
-# Academic presentations — PDF archive / Presentaciones académicas — Archivo PDF
+# Academic presentations / Presentaciones académicas
 
-**2026-12-26:** 44 current presentations covering 22 published articles (ES and EN), plus six previous V7 CyTA designs. All source Canva designs remain preserved. The two prepublication drafts and other unlinked historical designs remain in Canva; not published here as definitive materials.
+44 PDF presentations for 22 published articles, in Spanish and English. Open or download the files directly from GitHub.
 
-**26/12/2026:** 44 presentaciones vigentes de 22 artículos publicados (ES y EN), más seis V7 anteriores de CyTA. Los diseños fuente siguen preservados en Canva. Los dos borradores de prepublicación y otros diseños históricos no enlazados permanecen en Canva; no se publican aquí como materiales definitivos.
+44 presentaciones en PDF de 22 artículos publicados, en español e inglés. Abrí o descargá los archivos directamente desde GitHub.
 
-PDFs are downloaded directly from Canva in digital mode. Larger files are optimized for screen reading (image recompression); text and page counts match the original exports, and link counts and visual rendering were compared. SHA-256 integrity and source design IDs are in [inventory.json](inventory.json). These are presentations, not the original articles.
+## Presentations / Presentaciones
 
-Los PDF se exportaron directamente de Canva en modo digital. Los archivos de mayor tamaño se optimizaron para lectura en pantalla (recompresión de imágenes); se comprobó el texto, número de páginas, número de enlaces y renderizado. Las huellas SHA-256 y los ID de Canva están en [inventory.json](inventory.json). Son presentaciones, no los artículos originales.
+| Article / Artículo (DOI) | Español | English |
+|---|---|---|
+| Evidencia que no fue producida para probar: Registros técnicos, automatización y límites de la prueba digital ([DOI](https://doi.org/10.7238/idp.v0i46.980000005517)) | [PDF · 12 páginas](published/Evidencia-No-Producida-Para-Probar_ES.pdf) | [PDF · 12 pages](published/Evidencia-No-Producida-Para-Probar_EN.pdf) |
+| From the Panopticon to the Datapoint: Operational power and governance by design ([DOI](https://doi.org/10.5281/zenodo.18237585)) | [PDF · 12 páginas](published/From-Panopticon-Datapoint_ES.pdf) | [PDF · 12 pages](published/From-Panopticon-Datapoint_EN.pdf) |
+| Evidencia Digital en Entornos Cloud Native: Procedimientos forenses para arquitecturas distribuidas ([DOI](https://doi.org/10.5281/zenodo.17575262)) | [PDF · 12 páginas](published/Evidencia-Digital-Cloud-Native_ES.pdf) | [PDF · 12 pages](published/Evidencia-Digital-Cloud-Native_EN.pdf) |
+| Creaciones con Inteligencia Artificial: Criterios de titularidad y marco normativo ([DOI](https://doi.org/10.5281/zenodo.17575998)) | [PDF · 12 páginas](published/Creaciones-con-IA-y-Titularidad_ES.pdf) | [PDF · 12 pages](published/Creaciones-con-IA-y-Titularidad_EN.pdf) |
+| Informática Forense: El camino de la evidencia digital ([DOI](https://doi.org/10.5281/zenodo.17508884)) | [PDF · 12 páginas](published/Informatica-Forense-Evidencia-Digital_ES.pdf) | [PDF · 12 pages](published/Informatica-Forense-Evidencia-Digital_EN.pdf) |
+| Derechos y Desafíos de la Inteligencia Artificial ([DOI](https://doi.org/10.5281/zenodo.17508689)) | [PDF · 12 páginas](published/Derechos-y-Desafios-de-la-IA_ES.pdf) | [PDF · 12 pages](published/Derechos-y-Desafios-de-la-IA_EN.pdf) |
+| Detecting Is Not Understanding: Functional, audiovisual, and legal analysis of the algorithmic mediation of human movement ([DOI](https://doi.org/10.5281/zenodo.18463145)) | [PDF · 12 páginas](published/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_ES.pdf) | [PDF · 12 pages](published/Moncho_Torres_ArroyoGiuliani_Detecting-Is-Not-Understanding_EN.pdf) |
+| Cloud-Native Resilience: DevOps and DORA in financial services ([DOI](https://doi.org/10.5281/zenodo.17423551)) | [PDF · 12 páginas](published/Cloud-Native-Resilience-DevOps-DORA_ES.pdf) | [PDF · 12 pages](published/Cloud-Native-Resilience-DevOps-DORA_EN.pdf) |
+| Inteligencia Artificial en Salud Mental: Seguridad del paciente, ética y derecho ([DOI](https://doi.org/10.5281/zenodo.17297095)) | [PDF · 12 páginas](published/ArroyoGiuliani_IA-Salud-Mental_ES.pdf) | [PDF · 12 pages](published/ArroyoGiuliani_IA-Salud-Mental_EN.pdf) |
+| Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security ([DOI](https://doi.org/10.5281/zenodo.17479259)) | [PDF · 12 páginas](published/Open-Source-Under-the-Cyber-Resilience-Act_ES.pdf) | [PDF · 12 pages](published/Open-Source-Under-the-Cyber-Resilience-Act_EN.pdf) |
+| Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care ([DOI](https://doi.org/10.5281/zenodo.17344639)) | [PDF · 12 páginas](published/Arana_AI-in-US-Healthcare_ES.pdf) | [PDF · 12 pages](published/Arana_AI-in-US-Healthcare_EN.pdf) |
+| Propiedad en Transición: SaaS y el nuevo régimen de acceso digital ([DOI](https://doi.org/10.5281/zenodo.17278111)) | [PDF · 12 páginas](published/Propiedad-en-Transicion_ES.pdf) | [PDF · 12 pages](published/Propiedad-en-Transicion_EN.pdf) |
+| The Thousand-Click Bureaucracy: The erosion of due process in digital administration ([DOI](https://doi.org/10.5281/zenodo.17873281)) | [PDF · 12 páginas](published/Thousand-Click-Bureaucracy_ES.pdf) | [PDF · 12 pages](published/Thousand-Click-Bureaucracy_EN.pdf) |
+| El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID ([DOI](https://doi.org/10.5281/zenodo.17350239)) | [PDF · 12 páginas](published/Kubernetes-GitOps-Gobernanza_ES.pdf) | [PDF · 12 pages](published/Kubernetes-GitOps-Gobernanza_EN.pdf) |
+| Overdiagnosis by Information Overload: Self-diagnosis, health anxiety, and the clinical visit as a validation encounter ([DOI](https://doi.org/10.5281/zenodo.18208838)) | [PDF · 12 páginas](published/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_ES.pdf) | [PDF · 12 pages](published/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_EN.pdf) |
+| SRE in the Law of Technological Risk: Reliability and responsibility ([DOI](https://doi.org/10.5281/zenodo.17363577)) | [PDF · 12 páginas](published/SRE-Law-Technological-Risk_ES.pdf) | [PDF · 12 pages](published/SRE-Law-Technological-Risk_EN.pdf) |
+| Football and the Architecture of Global Justice: Lex sportiva, technology and the rise of transnational governance ([DOI](https://doi.org/10.5281/zenodo.17625619)) | [PDF · 12 páginas](published/Football-Architecture-of-Global-Justice_ES.pdf) | [PDF · 12 pages](published/Football-Architecture-of-Global-Justice_EN.pdf) |
+| Del Panóptico al Datapoint: Vigilancia y control por arquitectura ([DOI](https://doi.org/10.5281/zenodo.17438436)) | [PDF · 12 páginas](published/Del-Panoptico-al-Datapoint_ES.pdf) | [PDF · 12 pages](published/Del-Panoptico-al-Datapoint_EN.pdf) |
+| Digital Medicine in Health Emergencies: Redefining clinical and legal responsibility ([DOI](https://doi.org/10.5281/zenodo.17506876)) | [PDF · 12 páginas](published/Arana_Digital-Medicine-in-Health-Emergencies_ES.pdf) | [PDF · 12 pages](published/Arana_Digital-Medicine-in-Health-Emergencies_EN.pdf) |
+| Contratos Informáticos en Argentina: Continuidad operativa, depósito de código fuente y servicios de infraestructura ([DOI](https://doi.org/10.5281/zenodo.17783388)) | [PDF · 12 páginas](published/Contratos-Informaticos-Argentina_ES.pdf) | [PDF · 12 pages](published/Contratos-Informaticos-Argentina_EN.pdf) |
+| Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida ([DOI](https://doi.org/10.5281/zenodo.17735815)) | [PDF · 12 páginas](published/Responsabilidad-Seguridad-Informacion_ES.pdf) | [PDF · 12 pages](published/Responsabilidad-Seguridad-Informacion_EN.pdf) |
+| Child Health and Functional Well-Being in Changing Social Contexts ([DOI](https://doi.org/10.5281/zenodo.18528025)) | [PDF · 12 páginas](published/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES.pdf) | [PDF · 12 pages](published/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN.pdf) |
 
-## Current / Vigentes
+[PDF inventory and checksums / Inventario y huellas digitales](published/inventory.json).
+
+## Previous Canva presentations / Presentaciones anteriores de Canva
+
+Archived Canva PDF exports (26 December 2026), including selected earlier designs. [Archive inventory / Inventario histórico](inventory.json).
+
+Exportaciones PDF de Canva archivadas el 26 de diciembre de 2026, incluidas versiones anteriores seleccionadas.
 
 | Article / Artículo (DOI) | Español | English |
 |---|---|---|
@@ -35,7 +64,7 @@ Los PDF se exportaron directamente de Canva en modo digital. Los archivos de may
 | Responsabilidad Institucional en Seguridad de la Información: Evidencia documental y diligencia debida ([DOI](https://doi.org/10.5281/zenodo.17735815)) | [PDF · 12 páginas](current/Responsabilidad-Seguridad-Informacion_ES_V7_DAHZbSRHBlM.pdf) | [PDF · 12 pages](current/Responsabilidad-Seguridad-Informacion_EN_V7_DAHZbXiqJx0.pdf) |
 | Child Health and Functional Well-Being in Changing Social Contexts ([DOI](https://doi.org/10.5281/zenodo.18528025)) | [PDF · 12 páginas](current/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_ES_V7_DAHZbXRw3U4.pdf) | [PDF · 12 pages](current/Arana_Torres_ArroyoGiuliani_Child-Health-Functional-Well-Being-Changing-Social-Contexts_EN_V7_DAHZbbdNVsY.pdf) |
 
-## Historical / Históricas — CyTA V7 replaced 2026-12-26
+## Earlier CyTA presentations / Presentaciones anteriores de CyTA
 
 | DOI | Español | English |
 |---|---|---|
