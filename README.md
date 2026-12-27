@@ -152,7 +152,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17508689)
 - **Preserved PDF (author/group copy)**: [Download PDF](papers/TorresPonce_Derechos-y-Desafios-de-la-IA.pdf)
 - **Academic presentation**: [View PDF](presentations/Derechos-y-Desafios-de-la-IA_EN.pdf)
-- **Supplementary video**: [Watch on YouTube](https://youtu.be/-ZJk3SwtEu0) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17508689/TorresPonce_2019_Derechos-y-Desafios-de-la-IA_Explanatory-Video.mp4)
+- **Supplementary video**: [Watch on YouTube](https://youtu.be/-ZJk3SwtEu0)
 
 ---
 
@@ -193,7 +193,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17423551)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Cloud-Native-Resilience-DevOps-DORA.pdf)
 - **Academic presentation**: [View PDF](presentations/Cloud-Native-Resilience-DevOps-DORA_EN.pdf)
-- **Supplementary video**: [Watch on YouTube](https://youtu.be/oBbaKEvnpPA) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17423551/TorresPonce_2025_Cloud-Native-Resilience-DevOps-DORA_Explanatory-Video.mp4)
+- **Supplementary video**: [Watch on YouTube](https://youtu.be/oBbaKEvnpPA)
 
 ### Open Source Under the Cyber Resilience Act: Compliance automation and governance models for sustainable security
 - **Author**: Mariano Enrique Torres Ponce
@@ -206,7 +206,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17479259)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Open-Source-Under-the-Cyber-Resilience-Act.pdf)
 - **Academic presentation**: [View PDF](presentations/Open-Source-Under-the-Cyber-Resilience-Act_EN.pdf)
-- **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17479259/TorresPonce_2025_Open-Source-Under-the-Cyber-Resilience-Act_Explanatory-Video.mp4)
 
 ### Artificial Intelligence in U.S. Healthcare: Legal framework, liability, and ethical challenges with special focus on Pediatric Care
 - **Authors**: Mariano Enrique Torres Ponce; María Noel Arana
@@ -219,7 +218,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17344639)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_AI-in-US-Healthcare.pdf)
 - **Academic presentation**: [View PDF](presentations/Arana_AI-in-US-Healthcare_EN.pdf)
-- **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17344639/TorresPonce_Arana_2024_AI-in-US-Healthcare_Explanatory-Video.mp4)
 
 ### Propiedad en Transición: SaaS y el nuevo régimen de acceso digital
 - **Translated title**: Property in Transition: SaaS and the new regime of digital access
@@ -245,7 +243,7 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17873281)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Thousand-Click-Bureaucracy.pdf)
 - **Academic presentation**: [View PDF](presentations/Thousand-Click-Bureaucracy_EN.pdf)
-- **Supplementary video**: [Watch on YouTube](https://youtu.be/kmcBfIewVN4) / [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17873281/TorresPonce_2024_Thousand-Click-Bureaucracy_Explanatory-Video.mp4)
+- **Supplementary video**: [Watch on YouTube](https://youtu.be/kmcBfIewVN4)
 
 
 ### El Impacto de la Adopción de Kubernetes y GitOps en la Gobernanza del Cambio: Un análisis desde el paradigma post-COVID
@@ -272,7 +270,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.18208838)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload.pdf)
 - **Academic presentation**: [View PDF](presentations/Arana_ArroyoGiuliani_Overdiagnosis-Information-Overload_EN.pdf)
-- **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.18208838/TorresPonce_Arana_ArroyoGiuliani_2023_Overdiagnosis-Information-Overload_Explanatory-Video.mp4)
 
 ### SRE in the Law of Technological Risk: Reliability and responsibility
 - **Author**: Mariano Enrique Torres Ponce
@@ -285,7 +282,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17363577)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_SRE-Law-Technological-Risk.pdf)
 - **Academic presentation**: [View PDF](presentations/SRE-Law-Technological-Risk_EN.pdf)
-- **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17363577/TorresPonce_2023_SRE-Law-Technological-Risk_Explanatory-Video.mp4)
 
 ### Football and the Architecture of Global Justice: Lex sportiva, technology and the rise of transnational governance
 - **Author**: Mariano Enrique Torres Ponce
@@ -323,7 +319,6 @@ The publication strategy prioritizes established academic repositories and prese
 - **Preservation copy (Internet Archive)**: [View on Internet Archive](https://archive.org/details/zenodo.17506876)
 - **Preserved PDF (author/group copy)**: [Download PDF](open-access/TorresPonce_Arana_Digital-Medicine-in-Health-Emergencies.pdf)
 - **Academic presentation**: [View PDF](presentations/Arana_Digital-Medicine-in-Health-Emergencies_EN.pdf)
-- **Supplementary video**: [Preservation copy on Internet Archive](https://archive.org/download/zenodo.17506876/TorresPonce_Arana_2021_Digital-Medicine-in-Health-Emergencies_Explanatory-Video.mp4)
 
 ### Contratos Informáticos en Argentina: Continuidad operativa, depósito de código fuente y servicios de infraestructura
 - **Translated title**: IT Contracting in Argentina: Business continuity, source code escrow and infrastructure provision
